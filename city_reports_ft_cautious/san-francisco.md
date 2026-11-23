@@ -1,33 +1,33 @@
 # San Francisco-Oakland-Fremont
 
-**Grade: C+ (Fair) | 47.1th percentile | November 2026**
+**Grade: B- (Below Average) | 50.8th percentile | November 2026**
 
 ---
 
-The San Francisco-Oakland-Fremont metro area has a C+ overall grade, with a score of 47.1 out of 100. This city's economy is defined by strong wage growth, with pay rising 5.6% over the past year. The area's high cost of living is a notable challenge.
+The San Francisco-Oakland-Fremont metro area has an overall grade of B-, scoring 50.8 out of 100. This city's economy is defined by strong job growth, with a 0.8% increase over the past year, and fast pay growth, at 6.5% over the past year. The city's strong hiring and pay growth are notable strengths.
 
 **Labor Demand**
-Job growth is 0.3% over the past year, about average for most metros. This means employers are hiring, but not at a rapid pace.
+The city has 0.8% job growth and 0.6% more weekly hours, better than most metros. This means people looking for work have a good chance of finding a job with decent hours.
 
 **Unemployment**
-The unemployment rate is 4.4%, higher than most metros. This makes it easier for employers to find workers, but also indicates weaker local consumer demand.
+The unemployment rate is 4.4%, higher than most metros. This makes it easier for businesses to hire, but also means local consumer demand may be weaker.
 
 **Wage Growth**
-Pay is growing 5.6% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
+Pay grew 6.5% over the past year, faster than most metros. This means employers face rising labor costs, but workers have more purchasing power.
 
 **Cost of Living**
-It takes 12.4 hours of pay to buy one square foot of home, with prices at $630/sqft and pay at $50.70/hr. This high cost of living makes it hard to attract and keep workers, and it's getting slightly more affordable as prices fall 3.5% over the past year.
+It takes 12.1 hours of pay to buy one square foot of home, at $630/sqft and $51.86/hr pay, less affordable than most metros. This makes it hard to attract and keep workers, and affordability is getting worse.
 
 **Labor Force Growth**
-The workforce is shrinking 1.4% over the past year, slower than most metros. This makes it harder for employers to find new hires.
+The workforce shrank 1.4% over the past year, slower than most metros. This makes it harder for employers to hire, as the labor pool is shrinking.
 
 **Building Permits**
-New home approvals are up 183.3% over the past year. This signals a strong increase in future housing supply, which should improve affordability.
+New home approvals rose 183.3% over the past year, stronger than most metros. This signals a future increase in housing supply, which could improve affordability.
 
 **Days on Market**
-Homes take 38 days to sell, down 9.5% from last year. This fast pace makes it tough for relocating workers to find a home, indicating a too-tight housing market.
+Homes sell in 38days, down 9.5% from last year, weaker than most metros. This is a too-tight housing market, making it hard for people to find a home.
 
 **Office Economy**
-The office-based workforce is about average for most metros. This suits businesses that need a mix of professional and other skills.
+The city's office-based workforce is smaller than most metros. This suits businesses that don't rely on a large pool of office workers, such as industrial or logistics companies.
 
-The city's biggest strength is its strong wage growth, driven by a highly skilled workforce. However, its biggest risk is the high cost of living, which can make it hard to attract and retain workers.
+The city's biggest strength is its fast pay growth, which gives workers more purchasing power. However, its biggest risk is its high cost of living, which makes it hard to attract and keep workers, and is getting worse.

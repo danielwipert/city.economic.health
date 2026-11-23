@@ -1,33 +1,33 @@
 # Philadelphia-Camden-Wilmington
 
-**Grade: A (Very Good) | 69.8th percentile | November 2026**
+**Grade: B+ (Above Average) | 64.0th percentile | November 2026**
 
 ---
 
-The city of Philadelphia-Camden-Wilmington earns an overall grade of A, with a score of 69.8. This city's economy is defined by strong hiring, with employment growth of 0.5% over the past year. The unemployment rate is also low, at 3.6%.
+Philadelphia-Camden-Wilmington earns a B+ grade, with an overall score of 64.0. The city's economy is defined by its low unemployment rate of 3.6%. Employment growth is slow, at 0.5% over the past year.
 
 **Labor Demand**
-The city has job growth of 0.5% and rising weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.
+The city's job growth is 0.5% over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.
 
 **Unemployment**
-The unemployment rate is 3.6%, lower than most metros. This makes hiring challenging for employers due to a tight labor market.
+The unemployment rate is 3.6%, lower than most metros. This makes hiring harder for employers, as there are fewer available workers.
 
 **Wage Growth**
-Pay is growing at 3.5% over the past year, about average for most metros. This means employers face moderate labor cost increases, while workers see decent pay raises.
+Pay growth is 3.9% over the past year, about average for the 50 metros. This means employers face moderate labor cost increases, while workers see decent pay raises.
 
 **Cost of Living**
-It takes 6.9 hours of local pay to buy one square foot of home, priced at $227 per square foot, with prices falling 1.3% over the past year, making it about average for most metros. This means the city is moderately attractive for workers, with affordability neither a major strength nor weakness.
+It takes 6.9 hours of local pay to buy one square foot of home, with prices at $227/sqft and pay at $32.80/hr. This affordability is about average for the 50 metros, making it neither a major draw nor a deterrent for workers.
 
 **Labor Force Growth**
-The workforce is growing at 1.0% over the past year, faster than most metros. This means employers have a growing pool of potential hires to choose from.
+The workforce grew 1.0% over the past year, faster than most metros. This means employers have a growing pool of potential workers to hire from.
 
 **Building Permits**
-New home approvals are up 11.5% over the past year. This signals a growing housing supply, which should help keep prices in check.
+New home approvals rose 11.5% over the past year. This signals a stronger future housing supply, which could improve affordability and attract more workers.
 
 **Days on Market**
-Homes take 48 days to sell, with sales slowing 11.6% over the past year. This indicates a healthy housing market, with buyers having a reasonable amount of time to find a home.
+Homes take 48 days to sell, up 11.6% from a year ago. This slower pace is still a relatively healthy housing market, giving buyers more time to find a home.
 
 **Office Economy**
-The city has a large office-based workforce, bigger than most metros. This makes it well-suited for businesses in tech, finance, and professional services.
+The city's office-based workforce is about average for the 50 metros. This suits businesses that need a mix of professional and other skills, but may not be ideal for those seeking a deep tech or finance talent pool.
 
-The city's biggest strength is its strong labor demand, driven by job growth and rising weekly hours. Its biggest risk is a tight labor market, which can drive up wages and make hiring challenging for employers.
+The city's biggest strength is its low unemployment rate, making it a competitive job market. Its biggest risk is slow employment growth, which may limit opportunities for workers and challenge employers looking to hire.

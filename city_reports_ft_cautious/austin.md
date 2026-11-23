@@ -1,33 +1,33 @@
 # Austin-Round Rock-San Marcos
 
-**Grade: A+ (Excellent) | 73.6th percentile | November 2026**
+**Grade: A+ (Excellent) | 73.0th percentile | November 2026**
 
 ---
 
-The city of Austin-Round Rock-San Marcos earns an overall grade of A+, with a score of 73.6 out of 100. This city's economy is defined by strong job growth, with a 1.1% increase in employment over the past year. The city's weekly hours are also up 0.9%, indicating a high demand for labor.
+The city of Austin-Round Rock-San Marcos earns an overall grade of A+, with a score of 73.0 out of 100. This city's economy is defined by strong job growth, with employment increasing by 1.8% over the past year. Weekly hours are also up by 1.3%, indicating a high demand for labor.
 
 **Labor Demand**
-The city's job growth is 1.1% over the past year, better than most metros. This means people looking for work have a good chance of finding a job, and employers are hiring at a strong pace.
+The city sees 1.8% job growth, better than most metros. This means people looking for work have a strong chance of finding a job.
 
 **Unemployment**
-The unemployment rate is 3.7%, about average for the 50 metros. This makes hiring neither very easy nor very hard, with a balanced labor market.
+The unemployment rate is 3.7%, about average for the 50 metros. This makes hiring neither very easy nor very hard for employers.
 
 **Wage Growth**
-Pay is growing 5.4% over the past year, faster than most metros. This means employers face rising labor costs, while workers see their paychecks increase.
+Pay growth is 4.8% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
 
 **Cost of Living**
-It takes 6.0 hours of pay to buy one square foot of home, at $226 per square foot and $37.91 per hour, more affordable than most metros. This attracts and keeps workers, as the cost of living is getting better, with home prices down 8.5% over the past year.
+It takes 6.0 hours of pay to buy one square foot of home, with prices at $226/sqft and pay at $37.81/hr, making it more affordable than most metros. This attracts and keeps workers, as the cost of living is getting better.
 
 **Labor Force Growth**
-The workforce is growing 1.0% over the past year, faster than most metros. This helps employers find the workers they need, as the labor pool is expanding.
+The workforce grows 1.0% over the past year, faster than most metros. This helps employers find the talent they need.
 
 **Building Permits**
-New home approvals are up 15.3% over the past year. This signals a growing housing supply, which should improve affordability and help keep prices in check.
+New home approvals rise 15.3% over the past year. This signals a future increase in housing supply, which should improve affordability.
 
 **Days on Market**
-Homes take 84 days to sell, up 6.3% from a year ago. This is a weaker housing market, making it harder for people to move here and find a home quickly.
+Homes take 84 days to sell, getting slower. This is a weak housing market, making it harder for people to move here.
 
 **Office Economy**
-The city's office-based workforce is larger than most metros. This suits businesses in tech, finance, and professional services, which can tap into a deep talent pool.
+The city has a large office-based workforce, better than most metros. This suits tech, finance, and professional services businesses.
 
-The city's biggest strength is its strong labor demand, driven by high job growth and rising weekly hours. However, its biggest risk is a softening housing market, with homes taking longer to sell, which could make it harder for people to relocate to the city.
+The city's biggest strength is its strong labor demand, driven by high job growth and rising weekly hours. However, its biggest risk is a softening housing market, with homes taking longer to sell, which can make it harder for people to relocate here.

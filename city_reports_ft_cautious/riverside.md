@@ -1,33 +1,33 @@
 # Riverside-San Bernardino-Ontario
 
-**Grade: C- (Critical) | 33.6th percentile | November 2026**
+**Grade: D (Emergency) | 27.2th percentile | November 2026**
 
 ---
 
-The Riverside-San Bernardino-Ontario metro area has an overall grade of C-, with a score of 33.6 out of 100. This city's economy is defined by slower job growth and higher unemployment, with 5.7% of the labor force unemployed. The city's pay is growing at 4.7% over the past year.
+The Riverside-San Bernardino-Ontario metro area has an overall grade of D, with a score of 27.2 out of 100. This city's economy is defined by weak hiring, with only 0.6% employment growth over the past year. The unemployment rate is 5.7%, higher than most metros.
 
 **Labor Demand**
-Job growth is 0.6% over the past year, about average for most metros. This means people looking for work may find some opportunities, but it's not booming.
+The city has 0.6% job growth, weaker than most metros. This means people looking for work face a tough job market.
 
 **Unemployment**
-The unemployment rate is 5.7%, higher than most metros. This makes it easier for businesses to hire, but it's a challenge for workers looking for jobs.
+The unemployment rate is 5.7%, higher than most metros. This makes it easier for employers to find staff, but weaker local consumer demand.
 
 **Wage Growth**
-Pay is growing at 4.7% over the past year, faster than most metros. This means workers are seeing bigger paychecks, but it's also a cost increase for employers.
+Wages are growing 4.0% over the past year, about average for most metros. This means employers face moderate labor cost pressure, while workers see some pay growth.
 
 **Cost of Living**
-It takes 9.3 hours of pay to buy one square foot of home, with a price of $330/sqft and pay of $35.36/hr, making it less affordable than most metros. This makes it harder to attract and keep workers, especially with prices only falling 2.1% over the past year.
+It takes 9.3 hours of pay to buy one square foot of home, at $330/sqft and $35.47/hr pay, less affordable than most metros. This makes it harder to attract workers, as the cost of living is high.
 
 **Labor Force Growth**
-The workforce is shrinking at 0.9% over the past year, slower than most metros. This means employers may struggle to find new hires, as the labor pool is getting smaller.
+The workforce is shrinking 0.9% over the past year, slower than most metros. This means employers face a shrinking labor pool, making hiring harder.
 
 **Building Permits**
-New home approvals are down 17.2% over the past year. This signals a potential housing supply squeeze, which could drive up prices and make it harder for people to afford homes.
+New home approvals are down 17.2% over the past year. This signals a future housing supply squeeze, making homes less affordable.
 
 **Days on Market**
-Homes are selling in 62days, down 1.6% from last year. This is a relatively healthy housing market, but it's not too tight, giving buyers some time to find a home.
+Homes take 62 days to sell, down 1.6% from last year. This is an average housing market, with homes selling at a moderate pace.
 
 **Office Economy**
-The city's office-based workforce is smaller than most metros. This makes it less suitable for businesses that rely on a deep pool of professional and tech talent.
+The city has a small office-based workforce, weaker than most metros. This suits industries like logistics, but not tech or finance.
 
-The city's biggest strength is its fast pay growth, which is good for workers but a challenge for employers. The biggest risk is its high unemployment and slow job growth, which makes it harder for workers to find jobs and for businesses to grow.
+The city's biggest weakness is its high cost of living, making it hard to attract workers. The biggest risk is the shrinking labor force, which will make hiring even harder for employers.

@@ -1,33 +1,33 @@
 # Louisville-Jefferson County
 
-**Grade: D (Emergency) | 22.0th percentile | November 2026**
+**Grade: C- (Critical) | 37.3th percentile | November 2026**
 
 ---
 
-Louisville-Jefferson County has an overall grade of D, with a score of 22.0 out of 100. The city's economy is defined by weak hiring, with employment growth at 0.0% over the past year. This slow growth is a major concern for the local job market.
+The city of Louisville-Jefferson County has an overall grade of C-, with a score of 37.3 out of 100. This city's economy is defined by slow employment growth, with only 0.3% more jobs added over the past year. The unemployment rate is also higher than most metros, at 4.4%.
 
 **Labor Demand**
-The city's job growth is 0.0% over the past year, weaker than most metros. This means people looking for work may struggle to find jobs, and employers may not be hiring as many new employees.
+The city added 0.3% more jobs over the past year, with weekly hours rising 1.7%, better than most metros. This means people looking for work have a relatively good chance of finding a job with decent hours.
 
 **Unemployment**
-The unemployment rate is 4.4%, higher than most metros. This makes it easier for employers to find workers, but it also means there is less pressure to raise wages.
+The unemployment rate is 4.4%, higher than most metros. This makes it easier for businesses to hire, but also means local consumer demand may be weaker.
 
 **Wage Growth**
-Pay growth is 1.4% over the past year, slower than most metros. This means employers may not face high labor costs, but workers may not see much increase in their paychecks.
+Pay grew 1.1% over the past year, slower than most metros. This means employers face relatively flat labor costs, but workers have limited bargaining power.
 
 **Cost of Living**
-It takes 5.7 hours of pay to buy one square foot of home, with a price of $177 per square foot and hourly pay of $31.18, making it less affordable than most metros. This makes it harder for the city to attract and keep workers, especially with prices not falling over the past year.
+It takes 5.7 hours of local pay to buy one square foot of home, at $177/sqft and $31.32/hr pay, less affordable than most metros. This makes it harder to attract and keep workers, especially as prices have only fallen 0.6% over the past year.
 
 **Labor Force Growth**
-The workforce is growing 0.2% over the past year, about average for the 50 metros. This means employers may not face a shrinking labor pool, but they also may not see a surge in new workers.
+The workforce grew 0.2% over the past year, near the middle of most metros. This means employers have a relatively stable pool of potential hires, but not a rapidly expanding one.
 
 **Building Permits**
-New home approvals are down 31.7% over the past year. This signals a potential supply squeeze in the future, which could drive up housing prices and make it harder for people to afford homes.
+New home approvals fell 31.7% over the past year, weaker than most metros. This signals a potential future housing supply squeeze, which could drive up prices and make the city less attractive.
 
 **Days on Market**
-Homes take 45 days to sell, up 9.8% from a year ago, making the housing market healthier than most metros. This means people moving to the city may have an easier time finding a home, and the market is not too tight.
+Homes take 45 days to sell, up 9.8% from last year, a healthier housing market than most metros. This means people moving to the city have a relatively good chance of finding a home, and the market is not too tight.
 
 **Office Economy**
-The city's office-based workforce is smaller than most metros. This makes it less suitable for businesses that rely on a deep pool of professional and technical talent.
+The city's office-based workforce is smaller than most metros. This makes it less suited for businesses that rely on a deep pool of tech, finance, or professional services talent.
 
-The city's biggest strength is its relatively healthy housing market, with homes taking a reasonable amount of time to sell. However, its biggest risk is the weak job market, with slow employment growth and limited opportunities for workers.
+The city's biggest strength is its relatively healthy housing market, with homes selling in a reasonable 45 days. However, its biggest risk is a potential future housing supply squeeze, driven by a sharp decline in new home approvals, which could drive up prices and make the city less attractive to workers and businesses.

@@ -1,33 +1,33 @@
 # Orlando-Kissimmee-Sanford
 
-**Grade: B+ (Above Average) | 61.0th percentile | November 2026**
+**Grade: B+ (Above Average) | 63.0th percentile | November 2026**
 
 ---
 
-Orlando-Kissimmee-Sanford earns a B+ grade. The city's economy is defined by strong hiring, with 1.0% job growth over the past year. Weekly hours are also up 0.6%.
+Orlando-Kissimmee-Sanford earns a B+ grade. The city's economy is defined by strong hiring, with 1.6% job growth over the past year. This growth is a key strength.
 
 **Labor Demand**
-The city sees 1.0% job growth and 0.6% more weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.
+The city sees 1.6% job growth and rising weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.
 
 **Unemployment**
-The unemployment rate is 4.2%, higher than most metros. This makes it easier for businesses to hire, but also signals weaker local consumer demand.
+The unemployment rate is 4.2%, higher than most metros. This makes it easier for businesses to hire, but also means weaker local consumer demand.
 
 **Wage Growth**
-Pay is growing 6.0% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
+Pay growth is 5.7% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
 
 **Cost of Living**
-It takes 6.6 hours of pay to buy one square foot of home, with prices at $222/sqft and pay at $33.42/hr, more affordable than most metros. This attracts workers, and affordability is improving as prices fall 2.6% over the past year.
+It takes 6.6 hours of pay to buy one square foot of home, with prices down 2.6% from last year, making it more affordable than most metros. This attracts and keeps workers, as the cost of living is getting better.
 
 **Labor Force Growth**
-The workforce is growing 0.7% over the past year, faster than most metros. This helps employers find new hires, as the labor pool expands.
+The workforce grows 0.7% over the past year, faster than most metros. This helps employers find new hires, as the labor pool is expanding.
 
 **Building Permits**
-New home approvals are down 12.2% over the past year. This signals a potential future housing supply squeeze, putting upward pressure on prices.
+New home approvals fall 12.2% over the past year, weaker than most metros. This signals a potential future housing supply squeeze, putting upward pressure on prices.
 
 **Days on Market**
-Homes sell in 78 days, down 3.7% from last year. This is a healthy housing market, with homes selling relatively quickly, making it easier for people to move here.
+Homes sell in 78 days, down 3.7% from last year, with homes selling faster. This is a healthy housing market, making it easier for people to move here and find a home.
 
 **Office Economy**
-The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which thrive in this environment.
+The city has a large office-based workforce, better than most metros. This suits tech, finance, and professional services businesses, which thrive in this environment.
 
-The city's biggest strength is its strong wage growth, making it attractive to workers. Its biggest risk is the decline in building permits, which may lead to a housing supply shortage and higher prices.
+The city's biggest strength is its strong labor demand, driven by 1.6% job growth. Its biggest risk is a potential housing supply squeeze, due to a 12.2% drop in new home approvals, which could drive up prices and make it harder for workers to afford homes.

@@ -1,33 +1,33 @@
 # Tampa-St. Petersburg-Clearwater
 
-**Grade: B- (Below Average) | 54.3th percentile | November 2026**
+**Grade: B- (Below Average) | 53.6th percentile | November 2026**
 
 ---
 
-Tampa-St. Petersburg-Clearwater earns a B- overall grade. The city's economy is defined by its affordable cost of living, with homes costing $232 per square foot, equivalent to 6.3 hours of pay. This affordability is a notable strength, especially since home prices have fallen 5.7% over the past year.
+The Tampa-St. Petersburg-Clearwater metro area has a below-average overall grade of B-. The city's economy is defined by strong hiring, with 1.2% employment growth over the past year. This growth is a notable strength.
 
 **Labor Demand**
-The city added 1.1% more jobs over the past year, with weekly hours slightly below average. This means employers can find workers, but may not see much upward pressure on wages or hours.
+The city has 1.2% job growth and 0.3% higher weekly hours, better than most metros. This means people looking for work have a good chance of finding a job with decent hours.
 
 **Unemployment**
-The unemployment rate is 4.3%, higher than most metros. This makes it easier for employers to hire, but also means local consumer demand may be weaker.
+The unemployment rate is 4.3%, higher than most metros. This makes it easier for businesses to find staff, but also means local consumer demand may be weaker.
 
 **Wage Growth**
-Pay grew 4.0% over the past year, about average for most metros. This means employers face moderate labor cost increases, while workers see some improvement in their paychecks.
+Pay growth is 2.2% over the past year, slower than most metros. This means employers have lower labor costs, but workers have less bargaining power.
 
 **Cost of Living**
-It takes 6.3 hours of local pay to buy one square foot of home, priced at $232 per square foot, making the city more affordable than most metros. This attracts and retains workers, as the cost of living is getting better due to falling home prices.
+It takes 6.3 hours of pay to buy one square foot of home, with prices at $232/sqft and pay at $36.98/hr, more affordable than most metros. This attracts and retains workers, and affordability is improving as prices fall 5.7% over the past year.
 
 **Labor Force Growth**
-The workforce grew 0.8% over the past year, faster than most metros. This helps employers find the talent they need, as the labor pool is expanding.
+The workforce grew 0.8% over the past year, faster than most metros. This helps employers find new hires and fills labor gaps.
 
 **Building Permits**
-New home approvals rose 3.7% over the past year, a moderate increase. This signals a steady future housing supply, which should help keep prices in check.
+New home approvals rose 3.7% over the past year, about average for the 50 metros. This signals a steady, but not booming, future housing supply.
 
 **Days on Market**
-Homes take 77 days to sell, down 2.5% from last year, indicating a relatively healthy market. This means people moving to the city can find a home without too much hassle, as the market is not too tight.
+Homes take 77 days to sell, down 2.5% from a year ago, about average for the 50 metros. This is a relatively healthy housing market, with homes selling fairly quickly.
 
 **Office Economy**
-The city has a large office-based workforce, bigger than most metros. This suits businesses in tech, finance, and professional services, which can tap into a deep talent pool.
+The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which thrive in this environment.
 
-The city's biggest strength is its affordable cost of living, making it attractive to workers and businesses alike. However, its higher unemployment rate poses a risk, as it may indicate weaker local consumer demand and slower economic growth.
+The city's biggest strength is its strong labor demand, driven by 1.2% job growth. Its biggest risk is slower wage growth, which may weaken worker purchasing power and local consumer demand.

@@ -1,33 +1,33 @@
 # Portland-Vancouver-Hillsboro
 
-**Grade: C+ (Fair) | 49.3th percentile | November 2026**
+**Grade: C+ (Fair) | 49.0th percentile | November 2026**
 
 ---
 
-The city of Portland-Vancouver-Hillsboro has a C+ overall grade, with a score of 49.3 out of 100. This city's economy is defined by slower hiring, with employment growth at -0.6% over the past year. The unemployment rate is 4.1%, lower than most metros.
+The city of Portland-Vancouver-Hillsboro has a C+ overall grade, with a score of 49.0 out of 100. This city's economy is defined by its low unemployment rate of 4.1% and strong wage growth of 5.8% over the past year. The cost of living is also relatively affordable, with homes costing $302 per square foot, which is down 2.3% from a year ago.
 
 **Labor Demand**
-The city's job growth is -0.6% over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.
+The city has -0.3% job growth over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.
 
 **Unemployment**
-The unemployment rate is 4.1%, lower than most metros. This makes hiring harder for employers, as there are fewer available workers.
+The unemployment rate is 4.1%, lower than most metros. This makes hiring harder for employers due to a tight labor market.
 
 **Wage Growth**
-Pay is growing at 5.7% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
+The city has 5.8% pay growth over the past year, faster than most metros. This means employers face rising labor costs, while workers see higher paychecks.
 
 **Cost of Living**
-It takes 7.1 hours of local pay to buy one square foot of home, at $302/sqft (down 2.3% from a year ago) and $42.38/hr pay, more affordable than most metros. This attracts workers, as the cost of living is relatively low and getting better.
+It takes 7.1 hours of local pay to buy one square foot of home, costing $302 per square foot, which is more affordable than most metros. This attracts workers and helps businesses retain talent.
 
 **Labor Force Growth**
-The workforce is growing at -0.6% over the past year, slower than most metros. This means employers may struggle to find new hires, as the labor pool is shrinking.
+The workforce has grown -0.6% over the past year, slower than most metros. This makes it harder for employers to find new hires.
 
 **Building Permits**
-New home approvals are up 20.1% over the past year. This signals a growing housing supply, which may improve affordability and attract more workers.
+New home approvals have increased 20.1% over the past year, stronger than most metros. This signals a future increase in housing supply and potentially lower prices.
 
 **Days on Market**
-Homes take 71 days to sell, about the same as a year ago. This is a relatively slow housing market, making it easier for people to find a home, but potentially softer than ideal.
+Homes take 71 days to sell, about the same as a year ago, which is weaker than most metros. This indicates a softening housing market, making it harder for people to move here.
 
 **Office Economy**
-The city's office-based workforce is smaller than most metros. This suits businesses that don't rely on a large pool of office workers, such as industrial or logistics companies.
+The city's office-based workforce is smaller than most metros. This suits businesses that are not heavily reliant on professional or tech services.
 
-The city's biggest strength is its fast pay growth, making it attractive to workers. However, its biggest risk is slower workforce growth, making it challenging for employers to hire new staff.
+The city's biggest strength is its strong wage growth, which benefits workers and attracts talent. However, its biggest risk is its slow labor force growth, which poses a challenge for employers trying to hire new staff.

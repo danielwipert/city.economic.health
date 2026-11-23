@@ -1,33 +1,33 @@
 # Las Vegas-Henderson-North Las Vegas
 
-**Grade: B (Average) | 59.8th percentile | November 2026**
+**Grade: B (Average) | 58.0th percentile | November 2026**
 
 ---
 
-Las Vegas earns a B grade, with an overall score of 59.8. The city's economy is defined by strong job growth, with a 1.7% increase over the past year. This growth is driven by a diverse range of industries.
+Las Vegas earns a B grade, with an overall score of 58.0. The city's economy is defined by strong hiring, with 1.9% employment growth over the past year. This growth is a notable strength.
 
 **Labor Demand**
-The city sees 1.7% job growth and 1.1% more weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.
+The city sees 1.9% job growth, better than most metros. This means people looking for work have a good chance of finding a job.
 
 **Unemployment**
-The unemployment rate is 4.8%, near the middle of the 50 metros. This makes hiring a bit challenging, but not extremely difficult.
+The unemployment rate is 4.8%, near the middle. This makes hiring a bit challenging, with some wage pressure.
 
 **Wage Growth**
-Pay grew 3.6% over the past year, about average for the metros. This means employers face moderate labor cost increases, while workers see some pay raises.
+Pay growth is 3.4% over the past year, about average. This means employers face moderate labor cost increases, while workers see some paycheck growth.
 
 **Cost of Living**
-It takes 7.8 hours of pay to buy one square foot of home, with prices at $258/sqft and pay at $32.90/hr, and prices are falling. This makes the city more attractive for workers, as affordability is improving.
+It takes 7.8 hours of local pay to buy one square foot of home, at $258/sqft, down 2.6% from a year ago. This affordability is about average, making it neither a major draw nor a deterrent for workers.
 
 **Labor Force Growth**
-The workforce shrank 0.6% over the past year, weaker than most metros. This makes it harder for employers to find new hires.
+The workforce shrinks 0.6% over the past year, among the weakest. This slowdown makes it harder for employers to find new hires.
 
 **Building Permits**
-New home approvals fell 4.9% over the past year. This signals a potential future housing supply shortage, which could drive up prices.
+New home approvals fall 4.9% over the past year. This decline signals a potential future housing supply squeeze.
 
 **Days on Market**
-Homes take 59 days to sell, up 1.7% from last year. This indicates a slightly softening housing market, giving buyers a bit more time to find a home.
+Homes take 59 days to sell, up 1.7% from a year ago. This slightly slower pace is a relatively healthy housing market, but homes are selling a bit slower.
 
 **Office Economy**
-The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which can tap into a deep talent pool.
+The city has a large office-based workforce, better than most metros. This suits businesses like tech, finance, and professional services.
 
-The city's biggest strength is its strong job growth, driven by a diverse range of industries. However, its biggest risk is a shrinking workforce, which could make it harder for employers to find new hires.
+The city's biggest strength is its strong hiring, with 1.9% employment growth. However, its biggest risk is a shrinking workforce, making it harder for employers to find new talent.

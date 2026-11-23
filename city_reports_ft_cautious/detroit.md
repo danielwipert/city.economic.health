@@ -1,33 +1,33 @@
 # Detroit-Warren-Dearborn
 
-**Grade: D (Emergency) | 24.5th percentile | November 2026**
+**Grade: D (Emergency) | 28.5th percentile | November 2026**
 
 ---
 
-The Detroit-Warren-Dearborn metro area has an overall grade of D, with a score of 24.5 out of 100. This city's economy is currently defined by slow job growth, with a -0.2% change over the past year. The unemployment rate is 5.6%, higher than most metros.
+The city of Detroit-Warren-Dearborn has an overall grade of D, with a score of 28.5 out of 100. This city's economy is defined by slower hiring, with only 0.4% employment growth over the past year. The unemployment rate is 5.6%, higher than most metros.
 
 **Labor Demand**
-Job growth is -0.2% over the past year, weaker than most metros. This means people looking for work may struggle to find jobs.
+The city has 0.4% job growth and 0.6% more weekly hours. This means weaker hiring and fewer job opportunities.
 
 **Unemployment**
-The unemployment rate is 5.6%, higher than most metros. This makes it easier for businesses to hire, but also indicates weaker local consumer demand.
+The unemployment rate is 5.6%, higher than most metros. This makes it easier for businesses to hire, but weaker local consumer demand.
 
 **Wage Growth**
-Pay growth is 2.1% over the past year, slower than most metros. This means employers have lower labor costs, but workers have less bargaining power.
+Pay growth is 2.6% over the past year, slower than most metros. This means lower labor costs for employers, but weaker worker purchasing power.
 
 **Cost of Living**
-It takes 5.0 hours of pay to buy one square foot of home, with a price of $185/sqft and hourly pay of $36.96, making it less affordable than most metros. This makes it harder to attract and keep workers, and affordability is getting worse.
+It takes 5.0 hours of pay to buy one square foot of home, with a price of $185/sqft and $37.21/hr pay. This is less affordable than most metros, making it harder to attract workers.
 
 **Labor Force Growth**
-The workforce is growing 0.5% over the past year, faster than most metros. This means employers have a growing pool of potential hires.
+The workforce grew 0.5% over the past year, faster than most metros. This means a larger pool of potential employees for businesses.
 
 **Building Permits**
-New home approvals are down 35.8% over the past year. This signals a potential future housing supply squeeze and rising prices.
+New home approvals fell 35.8% over the past year. This signals a future housing supply squeeze and higher prices.
 
 **Days on Market**
-Homes take 45 days to sell, up 7.1% from last year. This is a relatively healthy housing market, but homes are selling slower, giving buyers more time to find a home.
+Homes take 45 days to sell, up 7.1% from last year. This is a healthier housing market, with more time for buyers to find homes.
 
 **Office Economy**
-The office-based workforce is about average compared to other metros. This suits businesses that need a mix of office and non-office workers.
+The city's office-based workforce is about average. This suits businesses that need a mix of office and other skills.
 
-The city's biggest strength is its growing workforce, making it easier for employers to hire. However, its biggest risk is its slow job growth, which may lead to a brain drain and weaker local consumer demand.
+The city's biggest strength is its growing workforce, making it easier for businesses to hire. However, its biggest risk is the less affordable cost of living, which may drive away workers and make it harder for businesses to attract talent.

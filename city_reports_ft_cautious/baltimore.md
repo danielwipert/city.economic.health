@@ -1,33 +1,33 @@
 # Baltimore-Columbia-Towson
 
-**Grade: A- (Good) | 64.7th percentile | November 2026**
+**Grade: A- (Good) | 67.3th percentile | November 2026**
 
 ---
 
-The city of Baltimore-Columbia-Towson earns an overall grade of A-, with a score of 64.7 out of 100. This city's economy is defined by its low unemployment rate of 3.5% and strong wage growth of 6.4% over the past year. The cost of living is also a notable strength, with homes costing $213 per square foot, equivalent to 5.6 hours of local pay.
+Baltimore-Columbia-Towson earns an A- grade. The city's economy is defined by low unemployment and strong wage growth. Wage growth is 6.8% over the past year.
 
 **Labor Demand**
-The city's job growth is -0.2% over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.
+The city added 0.4% more jobs over the past year. This is weaker hiring than most metros.
 
 **Unemployment**
-The unemployment rate is 3.5%, lower than most metros. This makes hiring harder for employers, as there are fewer available workers.
+Unemployment is 3.5%, lower than most metros. This makes hiring harder for employers.
 
 **Wage Growth**
-Pay is growing 6.4% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
+Pay grew 6.8% over the past year, faster than most metros. This means higher labor costs for employers.
 
 **Cost of Living**
-Homes cost $213 per square foot, or 5.6 hours of local pay, making the city more affordable than most metros. This attracts and retains workers, as the cost of living is decreasing, with home prices falling 2.7% over the past year.
+It takes 5.6 hours of pay to buy one square foot of home, priced at $213/sqft. This is more affordable than most metros.
 
 **Labor Force Growth**
-The workforce is growing 0.4% over the past year, faster than most metros. This helps employers find new hires, as the labor pool is expanding.
+The workforce grew 0.4% over the past year. This is faster growth than most metros.
 
 **Building Permits**
-New home approvals are down 2.8% over the past year. This signals a potential future housing supply squeeze, which could drive up prices.
+New home approvals fell 2.8% over the past year. This signals a potential supply squeeze ahead.
 
 **Days on Market**
-Homes take 46 days to sell, up 12.2% from last year. This indicates a healthier housing market, with more homes available for buyers, although it is getting slightly softer.
+Homes take 46 days to sell, up 12.2% from last year. This is a healthier housing market than most.
 
 **Office Economy**
-The city's office-based workforce is about average compared to other metros. This suits businesses that need a mix of professional and other skills, but may not be ideal for those seeking a deep tech or finance talent pool.
+The city's office-based workforce is about average. This suits businesses with mixed needs.
 
-The city's biggest strength is its low unemployment rate and strong wage growth, making it an attractive place for workers. However, its biggest risk is the potential housing supply squeeze, which could drive up prices and make it harder for people to afford homes.
+The city's biggest strength is its low unemployment, driven by strong wage growth. Its biggest risk is weaker job growth, making it harder for employers to hire.
