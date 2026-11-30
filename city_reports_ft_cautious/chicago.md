@@ -1,33 +1,33 @@
 # Chicago-Naperville-Elgin
 
-**Grade: C- (Critical) | 33.0th percentile | November 2026**
+**Grade: C- (Critical) | 35.8th percentile | November 2026**
 
 ---
 
-Chicago-Naperville-Elgin has a C- overall grade, with 33.0 out of 100. The city's economy is defined by slow job growth, at 0.6% over the past year. This slow growth is a major concern.
+Chicago-Naperville-Elgin has a C- overall grade, with 35.8 out of 100. The city's economy is defined by slower job growth, at 0.6% over the past year. This is near the middle compared to other metros.
 
 **Labor Demand**
-Job growth is 0.6% over the past year, about average. This means hiring is steady, but not booming.
+The city added 0.6% more jobs over the past year, with weekly hours also rising 0.6%. This means employers are hiring, but at a moderate pace.
 
 **Unemployment**
-The unemployment rate is 4.4%, higher than most metros. This makes hiring easier, but also signals weaker local consumer demand.
+The unemployment rate is 4.4%, higher than most metros. This makes it easier for employers to find staff, but also means weaker local consumer demand.
 
 **Wage Growth**
-Pay growth is 3.2% over the past year, slower than most metros. This means labor costs are not rising quickly, but worker paychecks are not growing fast either.
+Hourly earnings rose 3.2% over the past year, slower than most metros. This means lower labor costs for employers, but also weaker paychecks for workers.
 
 **Cost of Living**
-It takes 5.8 hours of pay to buy one square foot of home, at $219/sqft and $37.80/hr pay. This is less affordable than most metros, making it harder to attract and keep workers.
+It takes 5.8 hours of pay to buy one square foot of home, at $219 per square foot and $37.80 per hour. This is less affordable than most metros, making it harder to attract and keep workers.
 
 **Labor Force Growth**
-The workforce is shrinking 2.0% over the past year, slower than most metros. This makes hiring harder, as the labor pool is declining.
+The workforce shrank 2.0% over the past year, slower than most metros. This means employers face a shrinking labor pool, making hiring harder.
 
 **Building Permits**
-New home approvals are down 5.0% over the past year. This signals a potential future housing supply squeeze, which could drive up prices.
+New home approvals rose 6.9% over the past year, stronger than most metros. This signals growing developer confidence and a future increase in housing supply.
 
 **Days on Market**
-Homes take 37 days to sell, down 2.6% from last year. This is a relatively fast pace, but still a weaker housing market than most metros.
+Homes take 37 days to sell, down 2.6% from last year, selling faster. This is a weaker housing market, making it harder for people to move here.
 
 **Office Economy**
-The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which thrive in this environment.
+The city has a larger office-based workforce than most metros. This suits businesses in tech, finance, and professional services, which thrive in this environment.
 
-The city's biggest strength is its large office-based workforce, making it a hub for tech and finance businesses. However, its biggest risk is the slow labor force growth, which poses a structural headwind for hiring and business expansion.
+The city's biggest strength is its growing housing supply, driven by a 6.9% rise in new home approvals. Its biggest risk is a shrinking labor pool, with workforce growth 2.0% slower than most metros, making hiring harder for employers.

@@ -1,33 +1,33 @@
 # Tampa-St. Petersburg-Clearwater
 
-**Grade: B- (Below Average) | 53.6th percentile | November 2026**
+**Grade: B- (Below Average) | 50.7th percentile | November 2026**
 
 ---
 
-The Tampa-St. Petersburg-Clearwater metro area has a below-average overall grade of B-. The city's economy is defined by strong hiring, with 1.2% employment growth over the past year. This growth is a notable strength.
+The Tampa-St. Petersburg-Clearwater metro area has a below-average overall grade of B-. The city's economy is defined by its strong labor demand, with 1.2% job growth over the past year. This growth is a notable strength.
 
 **Labor Demand**
-The city has 1.2% job growth and 0.3% higher weekly hours, better than most metros. This means people looking for work have a good chance of finding a job with decent hours.
+The city has 1.2% job growth and rising weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.
 
 **Unemployment**
-The unemployment rate is 4.3%, higher than most metros. This makes it easier for businesses to find staff, but also means local consumer demand may be weaker.
+The unemployment rate is 4.3%, higher than most metros. This makes it easier for employers to find staff, but also indicates weaker local consumer demand.
 
 **Wage Growth**
-Pay growth is 2.2% over the past year, slower than most metros. This means employers have lower labor costs, but workers have less bargaining power.
+Pay is growing at 2.2% over the past year, slower than most metros. This means employers have a relatively flat cost environment, but workers have weak bargaining power.
 
 **Cost of Living**
-It takes 6.3 hours of pay to buy one square foot of home, with prices at $232/sqft and pay at $36.98/hr, more affordable than most metros. This attracts and retains workers, and affordability is improving as prices fall 5.7% over the past year.
+It takes 6.3 hours of pay to buy one square foot of home, with prices at $232/sqft and pay at $36.98/hr, making it more affordable than most metros. This is a talent attraction advantage, as workers can afford a better quality of life.
 
 **Labor Force Growth**
-The workforce grew 0.8% over the past year, faster than most metros. This helps employers find new hires and fills labor gaps.
+The workforce is growing at 0.8% over the past year, faster than most metros. This means employers have a expanding pool of potential hires.
 
 **Building Permits**
-New home approvals rose 3.7% over the past year, about average for the 50 metros. This signals a steady, but not booming, future housing supply.
+New home approvals are down 13.2% over the past year. This signals a potential future housing supply squeeze, which could drive up prices.
 
 **Days on Market**
-Homes take 77 days to sell, down 2.5% from a year ago, about average for the 50 metros. This is a relatively healthy housing market, with homes selling fairly quickly.
+Homes take 77 days to sell, down 2.5% from last year, making the market about average. This is a relatively healthy housing market, with homes selling at a moderate pace.
 
 **Office Economy**
-The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which thrive in this environment.
+The city has a large office-based workforce, better than most metros. This suits businesses in tech, finance, and professional services, which require a deep knowledge-economy talent pool.
 
-The city's biggest strength is its strong labor demand, driven by 1.2% job growth. Its biggest risk is slower wage growth, which may weaken worker purchasing power and local consumer demand.
+The city's biggest strength is its affordable cost of living, making it attractive to workers. However, its biggest risk is the slow wage growth, which may weaken consumer demand and make it harder for businesses to attract top talent.

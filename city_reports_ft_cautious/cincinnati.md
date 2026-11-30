@@ -1,33 +1,33 @@
 # Cincinnati
 
-**Grade: B- (Below Average) | 54.3th percentile | November 2026**
+**Grade: B (Average) | 55.0th percentile | November 2026**
 
 ---
 
-Cincinnati earns a B- overall grade, with a score of 54.3 out of 100. The city's economy is defined by slow job growth, at 0.3% over the past year. Wage growth is a bright spot, at 9.3% over the past year.
+Cincinnati earns a B grade, with an overall score of 55.0. The city's economy is defined by its low unemployment rate of 3.6% and strong wage growth of 9.3% over the past year. This suggests a competitive job market with rising pay.
 
 **Labor Demand**
-Job growth is 0.3% over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.
+The city's job growth is 0.3% over the past year, weaker than most metros. This means it may be harder for people to find new job opportunities.
 
 **Unemployment**
-The unemployment rate is 3.6%, lower than most metros. This makes hiring harder for employers due to a tight labor market.
+The unemployment rate is 3.6%, lower than most metros. This makes it harder for employers to hire, as there are fewer people looking for work.
 
 **Wage Growth**
 Pay growth is 9.3% over the past year, faster than most metros. This means employers face rising labor costs, while workers see bigger paychecks.
 
 **Cost of Living**
-It takes 5.1 hours of pay to buy one square foot of home, at $189/sqft and $36.73/hr pay, more affordable than most metros. This attracts and keeps workers, with affordability improving as home prices fall 0.5% over the past year.
+It takes 5.1 hours of local pay to buy one square foot of home, priced at $189/sqft, down 0.5% from a year ago. This affordability makes it easier to attract and keep workers.
 
 **Labor Force Growth**
-The workforce shrinks 1.2% over the past year, slower than most metros. This makes hiring harder for employers due to a shrinking labor pool.
+The workforce grew -1.2% over the past year, slower than most metros. This means employers may struggle to find new hires.
 
 **Building Permits**
-New home approvals fall 20.2% over the past year. This signals a future housing supply squeeze, putting upward pressure on prices.
+New home approvals fell 22.6% over the past year. This signals a potential housing supply squeeze, which could drive up prices.
 
 **Days on Market**
-Homes take 44 days to sell, up 15.8% from a year ago. This is a healthier housing market, with more homes available and more time for buyers.
+Homes take 44 days to sell, up 15.8% from a year ago. This slower pace is still a healthy housing market, giving buyers time to find a home.
 
 **Office Economy**
-The office-based workforce is smaller than most metros. This suits businesses with fewer specialized roles, such as industrial or logistics companies.
+The city's office-based workforce is smaller than most metros. This makes it less suitable for tech, finance, or professional services businesses.
 
-Cincinnati's biggest strength is its fast wage growth, making it attractive for workers. Its biggest risk is slow labor force growth, making it hard for employers to hire and expand.
+Cincinnati's biggest strength is its strong wage growth, making it attractive to workers. However, its biggest risk is its slow labor force growth, which may limit its ability to fill new job openings.
