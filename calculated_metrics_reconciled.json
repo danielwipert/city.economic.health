@@ -72,11 +72,10 @@
       "weighted_score": 33,
       "grade": {
         "letter": "C-",
-        "emoji": "\ud83d\udea8",
-        "description": "Critical",
+        "description": "Behind the pack",
         "percentile": 32.7
       },
-      "grade_display": "\ud83d\udea8 C-"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Los Angeles-Long Beach-Anaheim",
@@ -122,11 +121,10 @@
       "weighted_score": 54,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 54.1
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Chicago-Naperville-Elgin",
@@ -172,11 +170,10 @@
       "weighted_score": 36,
       "grade": {
         "letter": "C-",
-        "emoji": "\ud83d\udea8",
-        "description": "Critical",
+        "description": "Behind the pack",
         "percentile": 35.8
       },
-      "grade_display": "\ud83d\udea8 C-"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Dallas-Fort Worth-Arlington",
@@ -222,11 +219,10 @@
       "weighted_score": 63,
       "grade": {
         "letter": "B+",
-        "emoji": "\ud83d\udcc8",
-        "description": "Above Average",
+        "description": "Well ahead",
         "percentile": 63.0
       },
-      "grade_display": "\ud83d\udcc8 B+"
+      "grade_display": "B+"
     },
     {
       "metro_name": "Houston-Pasadena-The Woodlands",
@@ -272,11 +268,10 @@
       "weighted_score": 47,
       "grade": {
         "letter": "C+",
-        "emoji": "\ud83d\udcc9",
-        "description": "Fair",
+        "description": "Middle of the pack",
         "percentile": 47.3
       },
-      "grade_display": "\ud83d\udcc9 C+"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Miami-Fort Lauderdale-West Palm Beach",
@@ -322,11 +317,10 @@
       "weighted_score": 63,
       "grade": {
         "letter": "B+",
-        "emoji": "\ud83d\udcc8",
-        "description": "Above Average",
+        "description": "Well ahead",
         "percentile": 63.0
       },
-      "grade_display": "\ud83d\udcc8 B+"
+      "grade_display": "B+"
     },
     {
       "metro_name": "Washington-Arlington-Alexandria",
@@ -372,11 +366,10 @@
       "weighted_score": 52,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 52.0
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Atlanta-Sandy Springs-Roswell",
@@ -422,11 +415,10 @@
       "weighted_score": 44,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 43.8
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Philadelphia-Camden-Wilmington",
@@ -472,11 +464,10 @@
       "weighted_score": 64,
       "grade": {
         "letter": "B+",
-        "emoji": "\ud83d\udcc8",
-        "description": "Above Average",
+        "description": "Well ahead",
         "percentile": 63.9
       },
-      "grade_display": "\ud83d\udcc8 B+"
+      "grade_display": "B+"
     },
     {
       "metro_name": "Phoenix-Mesa-Chandler",
@@ -522,11 +513,10 @@
       "weighted_score": 45,
       "grade": {
         "letter": "C+",
-        "emoji": "\ud83d\udcc9",
-        "description": "Fair",
+        "description": "Middle of the pack",
         "percentile": 45.4
       },
-      "grade_display": "\ud83d\udcc9 C+"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Boston-Cambridge-Newton",
@@ -572,11 +562,10 @@
       "weighted_score": 41,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 41.2
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Riverside-San Bernardino-Ontario",
@@ -622,11 +611,10 @@
       "weighted_score": 29,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 29.0
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "San Francisco-Oakland-Fremont",
@@ -672,11 +660,10 @@
       "weighted_score": 50,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 50.5
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Detroit-Warren-Dearborn",
@@ -722,11 +709,10 @@
       "weighted_score": 30,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 29.8
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "Seattle-Tacoma-Bellevue",
@@ -772,11 +758,10 @@
       "weighted_score": 49,
       "grade": {
         "letter": "C+",
-        "emoji": "\ud83d\udcc9",
-        "description": "Fair",
+        "description": "Middle of the pack",
         "percentile": 49.1
       },
-      "grade_display": "\ud83d\udcc9 C+"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Minneapolis-St. Paul-Bloomington",
@@ -822,11 +807,10 @@
       "weighted_score": 38,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 38.3
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Tampa-St. Petersburg-Clearwater",
@@ -872,11 +856,10 @@
       "weighted_score": 51,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 50.7
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "San Diego-Chula Vista-Carlsbad",
@@ -922,11 +905,10 @@
       "weighted_score": 52,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 52.4
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Denver-Aurora-Centennial",
@@ -972,11 +954,10 @@
       "weighted_score": 13,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 13.2
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "Orlando-Kissimmee-Sanford",
@@ -1022,11 +1003,10 @@
       "weighted_score": 62,
       "grade": {
         "letter": "B+",
-        "emoji": "\ud83d\udcc8",
-        "description": "Above Average",
+        "description": "Well ahead",
         "percentile": 61.8
       },
-      "grade_display": "\ud83d\udcc8 B+"
+      "grade_display": "B+"
     },
     {
       "metro_name": "Charlotte-Concord-Gastonia",
@@ -1072,11 +1052,10 @@
       "weighted_score": 70,
       "grade": {
         "letter": "A",
-        "emoji": "\u2705",
-        "description": "Very Good",
+        "description": "Strong",
         "percentile": 69.9
       },
-      "grade_display": "\u2705 A"
+      "grade_display": "A"
     },
     {
       "metro_name": "Baltimore-Columbia-Towson",
@@ -1122,11 +1101,10 @@
       "weighted_score": 64,
       "grade": {
         "letter": "A-",
-        "emoji": "\ud83d\udc4d",
-        "description": "Good",
+        "description": "Solid",
         "percentile": 64.5
       },
-      "grade_display": "\ud83d\udc4d A-"
+      "grade_display": "A-"
     },
     {
       "metro_name": "St. Louis",
@@ -1172,11 +1150,10 @@
       "weighted_score": 80,
       "grade": {
         "letter": "A+",
-        "emoji": "\ud83d\ude80",
-        "description": "Excellent",
+        "description": "Leading",
         "percentile": 80.2
       },
-      "grade_display": "\ud83d\ude80 A+"
+      "grade_display": "A+"
     },
     {
       "metro_name": "San Antonio-New Braunfels",
@@ -1222,11 +1199,10 @@
       "weighted_score": 54,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 53.5
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Austin-Round Rock-San Marcos",
@@ -1272,11 +1248,10 @@
       "weighted_score": 73,
       "grade": {
         "letter": "A+",
-        "emoji": "\ud83d\ude80",
-        "description": "Excellent",
+        "description": "Leading",
         "percentile": 73.4
       },
-      "grade_display": "\ud83d\ude80 A+"
+      "grade_display": "A+"
     },
     {
       "metro_name": "Portland-Vancouver-Hillsboro",
@@ -1322,11 +1297,10 @@
       "weighted_score": 47,
       "grade": {
         "letter": "C+",
-        "emoji": "\ud83d\udcc9",
-        "description": "Fair",
+        "description": "Middle of the pack",
         "percentile": 46.7
       },
-      "grade_display": "\ud83d\udcc9 C+"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Sacramento-Roseville-Folsom",
@@ -1372,11 +1346,10 @@
       "weighted_score": 35,
       "grade": {
         "letter": "C-",
-        "emoji": "\ud83d\udea8",
-        "description": "Critical",
+        "description": "Behind the pack",
         "percentile": 35.3
       },
-      "grade_display": "\ud83d\udea8 C-"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Pittsburgh",
@@ -1422,11 +1395,10 @@
       "weighted_score": 57,
       "grade": {
         "letter": "B",
-        "emoji": "\u27a1\ufe0f",
-        "description": "Average",
+        "description": "Ahead",
         "percentile": 57.3
       },
-      "grade_display": "\u27a1\ufe0f B"
+      "grade_display": "B"
     },
     {
       "metro_name": "Las Vegas-Henderson-North Las Vegas",
@@ -1472,11 +1444,10 @@
       "weighted_score": 54,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 54.4
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Cincinnati",
@@ -1522,11 +1493,10 @@
       "weighted_score": 55,
       "grade": {
         "letter": "B",
-        "emoji": "\u27a1\ufe0f",
-        "description": "Average",
+        "description": "Ahead",
         "percentile": 55.0
       },
-      "grade_display": "\u27a1\ufe0f B"
+      "grade_display": "B"
     },
     {
       "metro_name": "Kansas City",
@@ -1572,11 +1542,10 @@
       "weighted_score": 66,
       "grade": {
         "letter": "A-",
-        "emoji": "\ud83d\udc4d",
-        "description": "Good",
+        "description": "Solid",
         "percentile": 65.5
       },
-      "grade_display": "\ud83d\udc4d A-"
+      "grade_display": "A-"
     },
     {
       "metro_name": "Columbus",
@@ -1622,11 +1591,10 @@
       "weighted_score": 58,
       "grade": {
         "letter": "B",
-        "emoji": "\u27a1\ufe0f",
-        "description": "Average",
+        "description": "Ahead",
         "percentile": 57.7
       },
-      "grade_display": "\u27a1\ufe0f B"
+      "grade_display": "B"
     },
     {
       "metro_name": "Indianapolis-Carmel-Greenwood",
@@ -1672,11 +1640,10 @@
       "weighted_score": 42,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 41.5
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Cleveland",
@@ -1722,11 +1689,10 @@
       "weighted_score": 55,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 54.6
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Nashville-Davidson--Murfreesboro--Franklin",
@@ -1772,11 +1738,10 @@
       "weighted_score": 54,
       "grade": {
         "letter": "B-",
-        "emoji": "\u26a0\ufe0f",
-        "description": "Below Average",
+        "description": "Slightly ahead",
         "percentile": 54.1
       },
-      "grade_display": "\u26a0\ufe0f B-"
+      "grade_display": "B-"
     },
     {
       "metro_name": "San Jose-Sunnyvale-Santa Clara",
@@ -1822,11 +1787,10 @@
       "weighted_score": 43,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 43.0
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Virginia Beach-Chesapeake-Norfolk",
@@ -1872,11 +1836,10 @@
       "weighted_score": 35,
       "grade": {
         "letter": "C-",
-        "emoji": "\ud83d\udea8",
-        "description": "Critical",
+        "description": "Behind the pack",
         "percentile": 35.2
       },
-      "grade_display": "\ud83d\udea8 C-"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Jacksonville",
@@ -1922,11 +1885,10 @@
       "weighted_score": 29,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 28.9
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "Providence-Warwick",
@@ -1972,11 +1934,10 @@
       "weighted_score": 39,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 38.9
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Milwaukee-Waukesha",
@@ -2022,11 +1983,10 @@
       "weighted_score": 39,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 39.1
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Raleigh-Cary",
@@ -2072,11 +2032,10 @@
       "weighted_score": 72,
       "grade": {
         "letter": "A+",
-        "emoji": "\ud83d\ude80",
-        "description": "Excellent",
+        "description": "Leading",
         "percentile": 72.4
       },
-      "grade_display": "\ud83d\ude80 A+"
+      "grade_display": "A+"
     },
     {
       "metro_name": "Oklahoma City",
@@ -2122,11 +2081,10 @@
       "weighted_score": 43,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 43.4
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Louisville-Jefferson County",
@@ -2172,11 +2130,10 @@
       "weighted_score": 38,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 38.1
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Richmond",
@@ -2222,11 +2179,10 @@
       "weighted_score": 23,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 23.3
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "Memphis",
@@ -2272,11 +2228,10 @@
       "weighted_score": 46,
       "grade": {
         "letter": "C+",
-        "emoji": "\ud83d\udcc9",
-        "description": "Fair",
+        "description": "Middle of the pack",
         "percentile": 46.1
       },
-      "grade_display": "\ud83d\udcc9 C+"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Salt Lake City-Murray",
@@ -2322,11 +2277,10 @@
       "weighted_score": 72,
       "grade": {
         "letter": "A+",
-        "emoji": "\ud83d\ude80",
-        "description": "Excellent",
+        "description": "Leading",
         "percentile": 72.0
       },
-      "grade_display": "\ud83d\ude80 A+"
+      "grade_display": "A+"
     },
     {
       "metro_name": "Birmingham",
@@ -2372,11 +2326,10 @@
       "weighted_score": 36,
       "grade": {
         "letter": "C-",
-        "emoji": "\ud83d\udea8",
-        "description": "Critical",
+        "description": "Behind the pack",
         "percentile": 36.1
       },
-      "grade_display": "\ud83d\udea8 C-"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Fresno",
@@ -2422,11 +2375,10 @@
       "weighted_score": 40,
       "grade": {
         "letter": "C",
-        "emoji": "\u26d4",
-        "description": "Very Poor",
+        "description": "Slightly behind",
         "percentile": 40.3
       },
-      "grade_display": "\u26d4 C"
+      "grade_display": "C"
     },
     {
       "metro_name": "Grand Rapids-Wyoming-Kentwood",
@@ -2472,11 +2424,10 @@
       "weighted_score": 25,
       "grade": {
         "letter": "D",
-        "emoji": "\ud83d\udca5",
-        "description": "Emergency",
+        "description": "Weakest",
         "percentile": 25.2
       },
-      "grade_display": "\ud83d\udca5 D"
+      "grade_display": "D"
     },
     {
       "metro_name": "Hartford-West Hartford-East Hartford",
@@ -2522,11 +2473,10 @@
       "weighted_score": 73,
       "grade": {
         "letter": "A+",
-        "emoji": "\ud83d\ude80",
-        "description": "Excellent",
+        "description": "Leading",
         "percentile": 72.6
       },
-      "grade_display": "\ud83d\ude80 A+"
+      "grade_display": "A+"
     }
   ]
 }

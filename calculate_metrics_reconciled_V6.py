@@ -498,25 +498,27 @@ def check_data_freshness(processed_data, allow_stale=False):
 # across 50 metros). Cutoffs are set so that, across past weekly runs, roughly
 # the top 15% of scores earn an A and fewer than half earn an A or B; the
 # typical metro lands at C+.
+# Labels describe rank among the 50 metros, not absolute conditions: every
+# week someone is "Weakest", even in a boom. (Changed 2026-12-05; see DECISIONS.md.)
 GRADE_SCALE = [
-    (72, "A+", "🚀", "Excellent"),
-    (68, "A",  "✅", "Very Good"),
-    (64, "A-", "👍", "Good"),
-    (60, "B+", "📈", "Above Average"),
-    (55, "B",  "➡️", "Average"),
-    (50, "B-", "⚠️", "Below Average"),
-    (44, "C+", "📉", "Fair"),
-    (38, "C",  "⛔", "Very Poor"),
-    (30, "C-", "🚨", "Critical"),
+    (72, "A+", "Leading"),
+    (68, "A",  "Strong"),
+    (64, "A-", "Solid"),
+    (60, "B+", "Well ahead"),
+    (55, "B",  "Ahead"),
+    (50, "B-", "Slightly ahead"),
+    (44, "C+", "Middle of the pack"),
+    (38, "C",  "Slightly behind"),
+    (30, "C-", "Behind the pack"),
 ]
 
 
 def assign_grade(weighted_percentile: float):
-    """Return (letter, emoji, description) for a weighted percentile score."""
-    for cutoff, letter, emoji, description in GRADE_SCALE:
+    """Return (letter, description) for a weighted percentile score."""
+    for cutoff, letter, description in GRADE_SCALE:
         if weighted_percentile >= cutoff:
-            return letter, emoji, description
-    return "D", "💥", "Emergency"
+            return letter, description
+    return "D", "Weakest"
 
 
 def calculate_metrics(allow_stale=False):
@@ -731,7 +733,7 @@ def calculate_metrics(allow_stale=False):
         weighted_percentile = sum(percentiles[code] * weights[code] for code in weights) / total_weight
         weighted_score = int(round(weighted_percentile))
         
-        grade_letter, emoji, description = assign_grade(weighted_percentile)
+        grade_letter, description = assign_grade(weighted_percentile)
         
         results.append({
             "metro_name": metro_name,
@@ -759,11 +761,10 @@ def calculate_metrics(allow_stale=False):
             "weighted_score": weighted_score,
             "grade": {
                 "letter": grade_letter,
-                "emoji": emoji,
                 "description": description,
                 "percentile": round(weighted_percentile, 1)
             },
-            "grade_display": f"{emoji} {grade_letter}"
+            "grade_display": grade_letter
         })
     
     print(f"✓ Calculated percentile scores for {len(results)} metros")

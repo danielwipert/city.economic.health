@@ -270,16 +270,16 @@ Across every weekly run the average metro scores about 48.5. The thresholds are 
 
 | Threshold | Grade | Description |
 |-----------|-------|-------------|
-| 72+ | A+ | Excellent |
-| 68+ | A | Very Good |
-| 64+ | A- | Good |
-| 60+ | B+ | Above Average |
-| 55+ | B | Average |
-| 50+ | B- | Below Average |
-| 44+ | C+ | Fair |
-| 38+ | C | Very Poor |
-| 30+ | C- | Critical |
-| Below 30 | D | Emergency |
+| 72+ | A+ | Leading |
+| 68+ | A | Strong |
+| 64+ | A- | Solid |
+| 60+ | B+ | Well ahead |
+| 55+ | B | Ahead |
+| 50+ | B- | Slightly ahead |
+| 44+ | C+ | Middle of the pack |
+| 38+ | C | Slightly behind |
+| 30+ | C- | Behind the pack |
+| Below 30 | D | Weakest |
 
 This keeps A and B grades meaningful and preserves separation at every grade level. Cities in the A range are genuinely performing well across most metrics; D-grade cities have meaningful weakness across the board.
 
