@@ -1082,6 +1082,8 @@ def prepare_city(metro: dict, rank: int) -> dict:
         'unemp':      fmt_pct(raw.get('101A_unemployment'), plus=False),
         'earnings':   fmt_pct(raw.get('103B_earnings_yoy')),
         'emp_growth': fmt_pct(emp_yoy),
+        'emp_yoy_raw':  emp_yoy,
+        'wh_dev_raw':   wh_dev,
         'lfp':        fmt_pct(raw.get('102A_clf_yoy'), plus=True),
         'permits':    fmt_pct(raw.get('200B_permits_yoy')),
         'dom':        dom_str,
@@ -1224,7 +1226,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
     median_score = cities[total // 2]['score']
     # Counts B or better ("Ahead" or higher); B- sits just above the typical metro.
     ab_count    = sum(1 for c in cities if c['grade'] in ['A+','A','A-','B+','B'])
-    strong_count = sum(1 for c in cities if c['scenario'] == 'STRONG')
     growing_count = sum(1 for c in cities if c['scenario'] in ['STRONG','GROWING'])
 
     # Grade distribution
@@ -1232,10 +1233,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
     for c in cities:
         g = c['grade']
         grade_counts[g] = grade_counts.get(g, 0) + 1
-
-    # Signal distribution
-    signal_order  = ['STRONG', 'GROWING', 'SQUEEZE', 'WEAK', 'N/A']
-    signal_counts = {s: sum(1 for c in cities if c['scenario'] == s) for s in signal_order}
 
     # PDF button
     pdf_btn = ''
@@ -1250,7 +1247,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
   <div class="hf-city">{top1['primary_city']}</div>
   <div class="hf-metro">{top1['metro_name']}</div>
   <div class="hf-score">Overall score {top1['score']:.1f}/100</div>
-  <div class="hf-signal">{top1['scenario'].title()}</div>
   <div class="hf-label">Click to view full analysis &rarr;</div>
 </a>'''
 
@@ -1260,7 +1256,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
 <a class="perf-card" href="metros/{city['slug']}.html" style="border-top-color:{city['grade_color']};">
   <div class="perf-rank-row">
     <span class="perf-rank-num">#{city['rank']}</span>
-    <span class="signal-mini" style="background:{city['scenario_color']};">{city['scenario'].title()}</span>
   </div>
   <div class="perf-name">{city['primary_city']}</div>
   <div class="perf-score-row">
@@ -1271,28 +1266,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
 
     top_cards    = '\n'.join(perf_card(c) for c in top7)
     bottom_cards = '\n'.join(perf_card(c) for c in bottom7)
-
-    # ── Signal distribution bars ──
-    max_sig = max(signal_counts.values()) or 1
-    signal_bars = ''
-    for sig in signal_order:
-        count = signal_counts[sig]
-        if sig == 'N/A' and count == 0:
-            continue  # no row for "no data" when every metro has data
-        color = SCENARIO_COLORS[sig]
-        pct   = int(count / max_sig * 100)
-        metros_label = 'metro' if count == 1 else 'metros'
-        signal_bars += f'''\
-<div class="signal-bar-row">
-  <div class="signal-bar-label" style="color:{color};">{'No data' if sig == 'N/A' else sig.title()}</div>
-  <div class="signal-bar-track">
-    <div class="signal-bar-fill" style="width:{pct}%;background:{color};">
-      <span class="signal-bar-fill-label">{count} {metros_label}</span>
-    </div>
-  </div>
-  <div class="signal-bar-count">{count}</div>
-</div>
-'''
 
     # ── Grade distribution blocks ──
     dist_blocks = ''
@@ -1376,35 +1349,6 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
       <a class="perf-section-link" href="rankings.html">See all 50 &rarr;</a>
     </div>
     <div class="perf-grid">{bottom_cards}</div>
-  </div>
-</div>
-
-<!-- SIGNAL DISTRIBUTION -->
-<div class="signal-dist-section">
-  <div class="content-wrap">
-    <div class="signal-dist-inner">
-      <div class="signal-dist-text">
-        <h2>Are Cities Adding Jobs?</h2>
-        <p>
-          We sort every metro by two things: whether it is adding or losing jobs, and
-          whether workers' weekly hours are rising or falling compared with their usual level.
-          Together they show whether hiring is healthy &mdash; or whether a city is cutting
-          jobs while the remaining workers put in longer hours.
-        </p>
-        <div class="signal-key">
-          <div><strong>Strong:</strong> jobs and weekly hours are both rising.</div>
-          <div><strong>Growing:</strong> jobs are rising while hours ease a little.</div>
-          <div><strong>Squeeze:</strong> jobs are being cut while remaining workers work longer.</div>
-          <div><strong>Weak:</strong> jobs and weekly hours are both falling.</div>
-        </div>
-        <p style="margin-top:12px;">
-          <a href="methodology.html">How this is calculated &rarr;</a>
-        </p>
-      </div>
-      <div class="signal-dist-bars">
-        {signal_bars}
-      </div>
-    </div>
   </div>
 </div>
 
@@ -1659,16 +1603,14 @@ def write_methodology(date: str, site_dir: Path):
 
     signal_rows = ''
     signal_data = [
-        ('STRONG',  '#059669', 'Employment growing &amp; hours above trend',  'Genuine demand confirmation. Employers are adding headcount <em>and</em> running existing workers above their normal hours — a double confirmation of labor demand.'),
-        ('GROWING', '#0284C7', 'Employment growing &amp; hours below trend',  'Healthy expansion with some moderation. Payrolls are rising but hours are softening, suggesting growth is broadening rather than concentrating on a shrinking workforce.'),
-        ('SQUEEZE', '#D97706', 'Employment falling &amp; hours above trend',  'Survivor squeeze. Payrolls are contracting while remaining workers carry elevated hours &mdash; a warning signal that the labor pool is thinning and demand may be masking layoffs.'),
-        ('WEAK',    '#DC2626', 'Employment falling &amp; hours below trend',  'Broad contraction. Both job counts and weekly hours are declining together, indicating generalized demand weakness rather than a transitional squeeze.'),
-        ('N/A',     '#9CA3AF', 'Insufficient data',                           'One or both underlying data series (employment growth or weekly hours deviation) were unavailable for this metro at the time of calculation.'),
+        ('STRONG',  '#059669', 'Employment growing &amp; hours above trend',  'Employers are adding headcount <em>and</em> running existing workers above their normal hours — a double confirmation of labor demand.'),
+        ('GROWING', '#0284C7', 'Employment growing &amp; hours below trend',  'Payrolls are rising but hours are softening, suggesting growth is broadening rather than concentrating on a shrinking workforce.'),
+        ('SQUEEZE', '#D97706', 'Employment falling &amp; hours above trend',  'Payrolls are contracting while remaining workers carry elevated hours &mdash; a warning signal that the labor pool is thinning and demand may be masking layoffs.'),
+        ('WEAK',    '#DC2626', 'Employment falling &amp; hours below trend',  'Both job counts and weekly hours are declining together, indicating generalized demand weakness rather than a transitional squeeze.'),
     ]
     for sig, color, condition, desc in signal_data:
         signal_rows += f'''\
 <tr>
-  <td><span class="signal-badge" style="background:{color};font-size:0.75rem;padding:2px 10px;">{sig}</span></td>
   <td>{condition}</td>
   <td>{desc}</td>
 </tr>
@@ -1944,19 +1886,18 @@ def write_methodology(date: str, site_dir: Path):
       total jobs and growing.
     </p>
 
-    <h2>Labor Market Signal</h2>
+    <h2>Reading Jobs and Hours Together</h2>
     <p>
-      Each metro page displays a <strong>Labor Market Signal</strong> &mdash; a classification
-      derived from two components of the Labor Demand metric: employment growth year-over-year
-      and weekly hours deviation from each city&rsquo;s own 12-month baseline. The signal captures
-      what employment growth alone cannot: whether strong hours reflect genuine demand or a
-      workforce being squeezed after layoffs.
+      The Labor Demand metric looks at two things side by side: employment growth from a
+      year ago, and weekly hours compared with each city&rsquo;s own 12-month baseline. Each
+      metro page states both numbers in plain words. Together they show what employment growth
+      alone cannot: whether longer hours reflect genuine demand or a workforce being squeezed
+      after layoffs.
     </p>
     <table class="meth-table">
       <thead>
         <tr>
-          <th>Signal</th>
-          <th>Condition</th>
+          <th>Situation</th>
           <th>Interpretation</th>
         </tr>
       </thead>
