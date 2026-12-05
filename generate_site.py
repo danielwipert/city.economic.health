@@ -17,6 +17,7 @@ Output:
 """
 
 import sys
+import html as html_lib
 import json
 import re
 import shutil
@@ -24,6 +25,7 @@ from pathlib import Path
 
 from report_dates import display_date
 import city_page
+import seo
 import site_style
 
 if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
@@ -1024,7 +1026,14 @@ def load_data():
     with open(METRICS_FILE, encoding='utf-8') as f:
         data = json.load(f)
     metros = sorted(data['metros'], key=lambda x: x['weighted_percentile'], reverse=True)
+    global ISO_DATE, UPDATED
+    ISO_DATE, UPDATED = seo.updated_dates(data)
     return metros, display_date(data)
+
+
+# When the data was last pulled: '2026-11-30' and 'Nov 30, 2026'. Set by load_data().
+ISO_DATE = ''
+UPDATED = ''
 
 
 def prepare_city(metro: dict, rank: int) -> dict:
@@ -1106,6 +1115,9 @@ def footer_html(date: str) -> str:
       (building permits) &middot; Realtor.com via FRED (home prices, days on market) &middot; {date}
     </div>
     <div class="footer-note">
+      {f"Data updated {UPDATED} &middot; " if UPDATED else ""}By <a href="{seo.AUTHOR_URL}">{seo.AUTHOR_NAME}</a>
+    </div>
+    <div class="footer-note">
       Scores reflect conditions at time of data collection. Not investment advice.
       &copy; U.S. Metro Economic Health Report
     </div>
@@ -1114,14 +1126,17 @@ def footer_html(date: str) -> str:
 
 
 def page_shell(title: str, css_path: str, nav: str, main_content: str, footer: str,
-               extra_head: str = '', body_class: str = '') -> str:
+               extra_head: str = '', body_class: str = '',
+               full_title: str = '', seo_head: str = '') -> str:
     body_attr = f' class="{body_class}"' if body_class else ''
+    page_title = full_title or f'{title} | U.S. Metro Economic Health Report'
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title} | U.S. Metro Economic Health Report</title>
+  <title>{html_lib.escape(page_title, quote=False)}</title>
+  {seo_head}
   <link rel="icon" href="{css_path}assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="{css_path}assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="{css_path}assets/apple-touch-icon.png">
@@ -1151,7 +1166,7 @@ def write_css(site_dir: Path):
     print('  ✓ city.css')
     (assets_dir / 'site.css').write_text(site_style.SITE_CSS, encoding='utf-8')
     print('  ✓ site.css')
-    for icon in ('favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'):
+    for icon in ('favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og-image.png'):
         shutil.copy2(SITE_ASSETS_SRC / icon, assets_dir / icon)
     print('  ✓ favicons')
 
@@ -1453,8 +1468,13 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
   </div>
 </div>'''
 
+    full_title = (f'U.S. Metro Economic Health Report: The 50 Largest Metros Graded '
+                  f'({seo.short_month(date)})')
     html = page_shell(
         title='Home',
+        full_title=full_title,
+        seo_head=seo.head_tags(full_title, seo.DEFAULT_DESCRIPTION, 'index.html',
+                               json_ld=[seo.website_ld()]),
         css_path='',
         nav=nav_html('', 'home'),
         main_content=main_content,
@@ -1514,8 +1534,16 @@ def write_rankings(cities: list, date: str, site_dir: Path):
   </table>
 </div>'''
 
+    full_title = (f'Best U.S. Metro Economies: All 50 Largest Metros Ranked '
+                  f'({seo.short_month(date)})')
+    description = (f'All 50 of the largest U.S. metro areas ranked by economic health: '
+                   f'jobs, wages, unemployment and housing. #1 this week: '
+                   f'{cities[0]["primary_city"]}. Updated weekly.')
     html = page_shell(
         title='Rankings',
+        full_title=full_title,
+        seo_head=seo.head_tags(full_title, description, 'rankings.html',
+                               json_ld=[seo.dataset_ld(ISO_DATE)]),
         css_path='',
         nav=nav_html('', 'rankings'),
         main_content=main_content,
@@ -1554,10 +1582,18 @@ def write_city(city: dict, all_cities: list, site_dir: Path, date: str, processe
     numbers = city_page.headline_numbers(city['raw'], proc)
 
     main_content = city_page.render_city_main(
-        city, total, date, brief, numbers, prev_link, next_link)
+        city, total, date, brief, numbers, prev_link, next_link,
+        updated=UPDATED, related_html=seo.similar_metros_html(city, all_cities))
 
+    path = f"metros/{city['slug']}.html"
+    full_title = seo.city_title(city, date)
+    description = seo.city_description(city, total)
     html = page_shell(
         title=city['primary_city'],
+        full_title=full_title,
+        seo_head=seo.head_tags(full_title, description, path, og_type='article',
+                               json_ld=seo.city_ld(city, full_title, description,
+                                                   path, ISO_DATE)),
         css_path='../',
         nav=nav_html('../', ''),
         main_content=main_content,
@@ -1994,8 +2030,13 @@ def write_methodology(date: str, site_dir: Path):
   </div>
 </div>'''
 
+    full_title = 'How We Grade U.S. Metro Economies: Methodology | U.S. Metro Economic Health Report'
+    description = ('How the U.S. Metro Economic Health Report scores 50 metros: the seven '
+                   'metrics, their weights, the data sources and the limits of the method.')
     html = page_shell(
         title='Methodology',
+        full_title=full_title,
+        seo_head=seo.head_tags(full_title, description, 'methodology.html'),
         css_path='',
         nav=nav_html('', 'methodology'),
         main_content=main_content,
@@ -2045,6 +2086,12 @@ def main():
     for city in all_cities:
         write_city(city, all_cities, SITE_DIR, calc_date, processed)
     print(f'  ✓ {len(all_cities)} metro pages written to site/metros/')
+
+    # Search engine files
+    print('→ Writing sitemap, robots.txt and CNAME...')
+    pages = ['index.html', 'rankings.html', 'methodology.html']
+    pages += [f"metros/{c['slug']}.html" for c in all_cities]
+    seo.write_site_files(SITE_DIR, pages, ISO_DATE)
 
     print(f'\n✓ Site written to: {SITE_DIR}')
     print(f'  Pages: index + rankings + methodology + {len(all_cities)} metros = {len(all_cities) + 3} total')

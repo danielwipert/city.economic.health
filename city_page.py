@@ -243,7 +243,8 @@ def _metric_section(code, name, weight, explainer, city, brief, numbers) -> str:
 
 
 def render_city_main(city: dict, total: int, date: str, brief: dict,
-                     numbers: dict, prev_link: str, next_link: str) -> str:
+                     numbers: dict, prev_link: str, next_link: str,
+                     updated: str = '', related_html: str = '') -> str:
     """Return the <main> contents for one city page."""
     sections = ''.join(
         _metric_section(code, name, weight, expl, city, brief, numbers)
@@ -258,11 +259,13 @@ def render_city_main(city: dict, total: int, date: str, brief: dict,
   <p>{_esc(brief["closing"])}</p>
 </section>'''
 
+    updated_note = f' &middot; Updated {updated}' if updated else ''
+
     return f'''\
 <article class="cp">
   <header class="cp-header">
     <div class="cp-header-text">
-      <div class="cp-kicker">Rank {city['rank']} of {total} &middot; {date}</div>
+      <div class="cp-kicker">Rank {city['rank']} of {total} &middot; {date}{updated_note}</div>
       <h1>{city['primary_city']}</h1>
       <div class="cp-metro">{city['metro_name']} metro area</div>
     </div>
@@ -286,6 +289,7 @@ def render_city_main(city: dict, total: int, date: str, brief: dict,
 
   {sections}
   {closing}
+  {related_html}
 
   <nav class="cp-pager">
     <div>{prev_link}</div>
@@ -416,6 +420,14 @@ CITY_CSS = """\
 /* Bottom line + pager */
 .cp-bottom { padding: 36px 0; border-bottom: 3px solid var(--cp-ink); }
 .cp-bottom p { font-size: 1.1rem; margin-top: 10px; max-width: 65ch; }
+
+/* Metros with similar scores */
+.cp-related { padding: 32px 0; border-bottom: 1px solid var(--cp-rule); }
+.cp-related p { color: var(--cp-muted); margin: 6px 0 14px; font-size: 0.95rem; }
+.cp-related ul { list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 24px; }
+.cp-related li { font-weight: 600; }
+.cp-related-meta { display: block; font-weight: 400; font-size: 0.82rem; color: var(--cp-muted); }
 .cp-pager {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
