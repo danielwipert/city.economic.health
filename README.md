@@ -238,16 +238,16 @@ The average metro's weighted score sits near 48.5. Thresholds are set so that, a
 
 | Grade | Threshold | Description |
 |-------|-----------|-------------|
-| A+ | ≥ 72 | Excellent |
-| A | ≥ 68 | Very Good |
-| A- | ≥ 64 | Good |
-| B+ | ≥ 60 | Above Average |
-| B | ≥ 55 | Average |
-| B- | ≥ 50 | Below Average |
-| C+ | ≥ 44 | Fair |
-| C | ≥ 38 | Very Poor |
-| C- | ≥ 30 | Critical |
-| D | < 30 | Emergency |
+| A+ | ≥ 72 | Leading |
+| A | ≥ 68 | Strong |
+| A- | ≥ 64 | Solid |
+| B+ | ≥ 60 | Well ahead |
+| B | ≥ 55 | Ahead |
+| B- | ≥ 50 | Slightly ahead |
+| C+ | ≥ 44 | Middle of the pack |
+| C | ≥ 38 | Slightly behind |
+| C- | ≥ 30 | Behind the pack |
+| D | < 30 | Weakest |
 
 ---
 

@@ -42,9 +42,10 @@ GRADE_COLORS = {
 }
 
 GRADE_DESCRIPTIONS = {
-    'A+': 'Excellent', 'A': 'Very Good', 'A-': 'Good',
-    'B+': 'Above Average', 'B': 'Average', 'B-': 'Below Average',
-    'C+': 'Fair', 'C': 'Very Poor', 'C-': 'Critical', 'D': 'Emergency',
+    # Labels describe rank among the 50 metros, not absolute conditions.
+    'A+': 'Leading', 'A': 'Strong', 'A-': 'Solid',
+    'B+': 'Well ahead', 'B': 'Ahead', 'B-': 'Slightly ahead',
+    'C+': 'Middle of the pack', 'C': 'Slightly behind', 'C-': 'Behind the pack', 'D': 'Weakest',
 }
 
 # Grade distribution groupings for cover page

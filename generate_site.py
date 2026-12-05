@@ -51,9 +51,10 @@ GRADE_COLORS = {
 }
 
 GRADE_DESCRIPTIONS = {
-    'A+': 'Excellent', 'A': 'Very Good', 'A-': 'Good',
-    'B+': 'Above Average', 'B': 'Average', 'B-': 'Below Average',
-    'C+': 'Fair', 'C': 'Very Poor', 'C-': 'Critical', 'D': 'Emergency',
+    # Labels describe rank among the 50 metros, not absolute conditions.
+    'A+': 'Leading', 'A': 'Strong', 'A-': 'Solid',
+    'B+': 'Well ahead', 'B': 'Ahead', 'B-': 'Slightly ahead',
+    'C+': 'Middle of the pack', 'C': 'Slightly behind', 'C-': 'Behind the pack', 'D': 'Weakest',
 }
 
 GRADE_TIERS = [
@@ -1221,7 +1222,7 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
     # Summary stats
     total       = len(cities)
     median_score = cities[total // 2]['score']
-    # B- is labelled "Below Average", so it is not counted as a healthy market.
+    # Counts B or better ("Ahead" or higher); B- sits just above the typical metro.
     ab_count    = sum(1 for c in cities if c['grade'] in ['A+','A','A-','B+','B'])
     strong_count = sum(1 for c in cities if c['scenario'] == 'STRONG')
     growing_count = sum(1 for c in cities if c['scenario'] in ['STRONG','GROWING'])
@@ -1341,7 +1342,7 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
   </div>
   <div class="snapshot-stat">
     <div class="snapshot-num">{ab_count}</div>
-    <div class="snapshot-label">Average or Better</div>
+    <div class="snapshot-label">Clearly Ahead</div>
     <div class="snapshot-sub">graded B or higher</div>
   </div>
   <div class="snapshot-stat">
@@ -1635,16 +1636,16 @@ def write_methodology(date: str, site_dir: Path):
 
     grade_rows = ''
     grade_thresholds = [
-        ('72+', 'A+', 'Excellent'),
-        ('68&ndash;71.9', 'A', 'Very Good'),
-        ('64&ndash;67.9', 'A-', 'Good'),
-        ('60&ndash;63.9', 'B+', 'Above Average'),
-        ('55&ndash;59.9', 'B', 'Average'),
-        ('50&ndash;54.9', 'B-', 'Below Average'),
-        ('44&ndash;49.9', 'C+', 'Fair'),
-        ('38&ndash;43.9', 'C', 'Very Poor'),
-        ('30&ndash;37.9', 'C-', 'Critical'),
-        ('Below 30', 'D', 'Emergency'),
+        ('72+', 'A+', GRADE_DESCRIPTIONS['A+']),
+        ('68&ndash;71.9', 'A', GRADE_DESCRIPTIONS['A']),
+        ('64&ndash;67.9', 'A-', GRADE_DESCRIPTIONS['A-']),
+        ('60&ndash;63.9', 'B+', GRADE_DESCRIPTIONS['B+']),
+        ('55&ndash;59.9', 'B', GRADE_DESCRIPTIONS['B']),
+        ('50&ndash;54.9', 'B-', GRADE_DESCRIPTIONS['B-']),
+        ('44&ndash;49.9', 'C+', GRADE_DESCRIPTIONS['C+']),
+        ('38&ndash;43.9', 'C', GRADE_DESCRIPTIONS['C']),
+        ('30&ndash;37.9', 'C-', GRADE_DESCRIPTIONS['C-']),
+        ('Below 30', 'D', GRADE_DESCRIPTIONS['D']),
     ]
     for threshold, grade, desc in grade_thresholds:
         color = GRADE_COLORS.get(grade, '#64748B')
