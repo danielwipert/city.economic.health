@@ -43,11 +43,22 @@ PDF_DIR      = SCRIPT_DIR / 'pdf_output'
 SITE_DIR     = SCRIPT_DIR / 'docs'
 
 # ─── CONSTANTS ────────────────────────────────────────────────────────────────
-GRADE_COLORS = {
-    'A+': '#059669', 'A':  '#0D9488', 'A-': '#0284C7',
-    'B+': '#2563EB', 'B':  '#4F46E5', 'B-': '#64748B',
-    'C+': '#D97706', 'C':  '#EA580C', 'C-': '#DC2626',
-    'D':  '#7C3AED',
+# One color scale for every grade on the site: deep teal (best) through
+# sand (middle) to terracotta (weakest). Decided 2026-12-05, see DECISIONS.md.
+GRADE_COLORS = {          # fills: badges, grid tiles, card borders
+    'A+': '#0B5563', 'A':  '#1C6E78', 'A-': '#2E878D',
+    'B+': '#4E9E9B', 'B':  '#77B5AD', 'B-': '#A3CBC1',
+    'C+': '#E3D3B0', 'C':  '#E2B98E', 'C-': '#D9926B',
+    'D':  '#B3412E',
+}
+GRADE_TEXT = {            # readable text on top of each fill
+    g: ('#FFFFFF' if g in ('A+', 'A', 'A-', 'D') else '#1C1C1A') for g in GRADE_COLORS
+}
+GRADE_INK = {             # darker versions for colored text on the page
+    'A+': '#0B5563', 'A':  '#1C6E78', 'A-': '#25747A',
+    'B+': '#2F7471', 'B':  '#3A706A', 'B-': '#4A6E66',
+    'C+': '#7A6230', 'C':  '#8A5A2B', 'C-': '#9A4E2C',
+    'D':  '#B3412E',
 }
 
 GRADE_DESCRIPTIONS = {
@@ -58,10 +69,10 @@ GRADE_DESCRIPTIONS = {
 }
 
 GRADE_TIERS = [
-    ('A Tier',  ['A+', 'A', 'A-'], '#0284C7', 'A+ / A / A-'),
-    ('B Tier',  ['B+', 'B', 'B-'], '#4F46E5', 'B+ / B / B-'),
-    ('C Tier',  ['C+', 'C', 'C-'], '#EA580C', 'C+ / C / C-'),
-    ('D',       ['D'],             '#7C3AED', 'D'),
+    ('A Tier',  ['A+', 'A', 'A-'], '#0B5563', 'A+ / A / A-'),
+    ('B Tier',  ['B+', 'B', 'B-'], '#3A706A', 'B+ / B / B-'),
+    ('C Tier',  ['C+', 'C', 'C-'], '#8A5A2B', 'C+ / C / C-'),
+    ('D',       ['D'],             '#B3412E', 'D'),
 ]
 
 METRICS = [
@@ -1069,6 +1080,8 @@ def prepare_city(metro: dict, rank: int) -> dict:
         'rank':              rank,
         'grade':             grade,
         'grade_color':       GRADE_COLORS.get(grade, '#64748B'),
+        'grade_text':        GRADE_TEXT.get(grade, '#FFFFFF'),
+        'grade_ink':         GRADE_INK.get(grade, '#1C1C1A'),
         'grade_description': GRADE_DESCRIPTIONS.get(grade, ''),
         'score':             metro['weighted_percentile'],
         'metrics':           metrics,
@@ -1259,10 +1272,22 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
   </div>
   <div class="perf-name">{city['primary_city']}</div>
   <div class="perf-score-row">
-    <span class="grade-badge" style="background:{city['grade_color']};">{city['grade']}</span>
+    <span class="grade-badge" style="background:{city['grade_color']};color:{city['grade_text']};">{city['grade']}</span>
     <span class="perf-score">{city['score']:.1f}</span>
   </div>
 </a>'''
+
+    # ── All 50 metros grid (colored by grade) ──
+    grid_tiles = ''.join(
+        f'<a class="mg-tile" href="metros/{c["slug"]}.html" '
+        f'style="background:{c["grade_color"]};color:{c["grade_text"]};">'
+        f'<span class="mg-rank">#{c["rank"]}</span>'
+        f'<span class="mg-city">{c["primary_city"]}</span>'
+        f'<span class="mg-grade">{c["grade"]}</span></a>'
+        for c in cities)
+    grid_legend = ''.join(
+        f'<span class="mg-key"><i style="background:{GRADE_COLORS[g]};"></i>{g}</span>'
+        for g in GRADE_COLORS)
 
     top_cards    = '\n'.join(perf_card(c) for c in top7)
     bottom_cards = '\n'.join(perf_card(c) for c in bottom7)
@@ -1327,6 +1352,19 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
     <div class="snapshot-num">{total}</div>
     <div class="snapshot-label">Metros Scored</div>
     <div class="snapshot-sub">largest U.S. metro areas</div>
+  </div>
+</div>
+
+<!-- ALL 50 METROS GRID -->
+<div class="mg-section">
+  <div class="content-wrap">
+    <div class="mg-head">
+      <h2>All 50 Metros at a Glance</h2>
+      <a class="perf-section-link" href="rankings.html">Full rankings &rarr;</a>
+    </div>
+    <p class="mg-sub">Every metro, best to weakest. Darker teal leads; terracotta trails. Click any city for its full report.</p>
+    <div class="mg-grid">{grid_tiles}</div>
+    <div class="mg-legend"><b>Grade</b>{grid_legend}</div>
   </div>
 </div>
 
@@ -1443,7 +1481,7 @@ def write_rankings(cities: list, date: str, site_dir: Path):
     </a>
     <span class="metro-secondary">{c['metro_name']}</span>
   </td>
-  <td><span class="grade-badge" style="background:{c['grade_color']};">{c['grade']}</span></td>
+  <td><span class="grade-badge" style="background:{c['grade_color']};color:{c['grade_text']};">{c['grade']}</span></td>
   <td class="score-val">{c['score']:.1f}</td>
   <td class="metric-val hide-mobile">{c['unemp']}</td>
   <td class="metric-val hide-mobile">{c['earnings']}</td>
@@ -1596,7 +1634,7 @@ def write_methodology(date: str, site_dir: Path):
         grade_rows += f'''\
 <tr>
   <td>{threshold}</td>
-  <td><span class="grade-badge" style="background:{color};">{grade}</span></td>
+  <td><span class="grade-badge" style="background:{color};color:{GRADE_TEXT[grade]};">{grade}</span></td>
   <td>{desc}</td>
 </tr>
 '''

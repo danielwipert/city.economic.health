@@ -284,7 +284,7 @@ def render_city_main(city: dict, total: int, date: str, brief: dict,
       <h1>{city['primary_city']}</h1>
       <div class="cp-metro">{city['metro_name']} metro area</div>
     </div>
-    <div class="cp-grade" style="--grade:{city['grade_color']}">
+    <div class="cp-grade" style="--grade:{city['grade_ink']}">
       <div class="cp-grade-letter">{city['grade']}</div>
       <div class="cp-grade-desc">{city['grade_description']}</div>
       <div class="cp-grade-score">Overall score {city['score']:.1f}/100</div>
