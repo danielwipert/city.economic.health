@@ -54,6 +54,14 @@ GRADE_COLORS = {          # fills: badges, grid tiles, card borders
 GRADE_TEXT = {            # readable text on top of each fill (dark on every pastel)
     g: '#1C1C1A' for g in GRADE_COLORS
 }
+# Small grade badges use medium shades of the same scale: pastel is too faint at
+# badge size (2026-12-05). Dark text passes WCAG AA on every shade.
+GRADE_BADGE = {
+    'A+': '#5A9098', 'A':  '#5F989E', 'A-': '#6CAAAD',
+    'B+': '#82BAB7', 'B':  '#9FCAC3', 'B-': '#BDD9D1',
+    'C+': '#EADFC5', 'C':  '#EACCAE', 'C-': '#E3B195',
+    'D':  '#C9786A',
+}
 GRADE_INK = {             # darker versions for colored text on the page
     'A+': '#0B5563', 'A':  '#1C6E78', 'A-': '#25747A',
     'B+': '#2F7471', 'B':  '#3A706A', 'B-': '#4A6E66',
@@ -1080,6 +1088,7 @@ def prepare_city(metro: dict, rank: int) -> dict:
         'rank':              rank,
         'grade':             grade,
         'grade_color':       GRADE_COLORS.get(grade, '#64748B'),
+        'grade_badge':       GRADE_BADGE.get(grade, '#64748B'),
         'grade_text':        GRADE_TEXT.get(grade, '#FFFFFF'),
         'grade_ink':         GRADE_INK.get(grade, '#1C1C1A'),
         'grade_description': GRADE_DESCRIPTIONS.get(grade, ''),
@@ -1266,13 +1275,13 @@ def write_homepage(cities: list, date: str, pdf_rel_path: str, site_dir: Path):
     # ── Performer cards ──
     def perf_card(city):
         return f'''\
-<a class="perf-card" href="metros/{city['slug']}.html" style="border-top-color:{city['grade_color']};">
+<a class="perf-card" href="metros/{city['slug']}.html" style="border-top-color:{city['grade_badge']};">
   <div class="perf-rank-row">
     <span class="perf-rank-num">#{city['rank']}</span>
   </div>
   <div class="perf-name">{city['primary_city']}</div>
   <div class="perf-score-row">
-    <span class="grade-badge" style="background:{city['grade_color']};color:{city['grade_text']};">{city['grade']}</span>
+    <span class="grade-badge" style="background:{city['grade_badge']};color:{city['grade_text']};">{city['grade']}</span>
     <span class="perf-score">{city['score']:.1f}</span>
   </div>
 </a>'''
@@ -1481,7 +1490,7 @@ def write_rankings(cities: list, date: str, site_dir: Path):
     </a>
     <span class="metro-secondary">{c['metro_name']}</span>
   </td>
-  <td><span class="grade-badge" style="background:{c['grade_color']};color:{c['grade_text']};">{c['grade']}</span></td>
+  <td><span class="grade-badge" style="background:{c['grade_badge']};color:{c['grade_text']};">{c['grade']}</span></td>
   <td class="score-val">{c['score']:.1f}</td>
   <td class="metric-val hide-mobile">{c['unemp']}</td>
   <td class="metric-val hide-mobile">{c['earnings']}</td>
@@ -1634,7 +1643,7 @@ def write_methodology(date: str, site_dir: Path):
         grade_rows += f'''\
 <tr>
   <td>{threshold}</td>
-  <td><span class="grade-badge" style="background:{color};color:{GRADE_TEXT[grade]};">{grade}</span></td>
+  <td><span class="grade-badge" style="background:{GRADE_BADGE[grade]};color:{GRADE_TEXT[grade]};">{grade}</span></td>
   <td>{desc}</td>
 </tr>
 '''
