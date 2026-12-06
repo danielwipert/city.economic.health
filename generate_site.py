@@ -43,16 +43,16 @@ PDF_DIR      = SCRIPT_DIR / 'pdf_output'
 SITE_DIR     = SCRIPT_DIR / 'docs'
 
 # ─── CONSTANTS ────────────────────────────────────────────────────────────────
-# One color scale for every grade on the site: deep teal (best) through
-# sand (middle) to terracotta (weakest). Decided 2026-12-05, see DECISIONS.md.
+# One pastel color scale for every grade on the site: soft teal (best) through
+# sand (middle) to soft terracotta (weakest). Decided 2026-12-05, see DECISIONS.md.
 GRADE_COLORS = {          # fills: badges, grid tiles, card borders
-    'A+': '#0B5563', 'A':  '#1C6E78', 'A-': '#2E878D',
-    'B+': '#4E9E9B', 'B':  '#77B5AD', 'B-': '#A3CBC1',
-    'C+': '#E3D3B0', 'C':  '#E2B98E', 'C-': '#D9926B',
-    'D':  '#B3412E',
+    'A+': '#8FB0B4', 'A':  '#97BBBE', 'A-': '#9FC6C7',
+    'B+': '#ADD1CE', 'B':  '#C0DBD6', 'B-': '#D3E5DF',
+    'C+': '#F0E8D7', 'C':  '#F0DDC8', 'C-': '#ECCBB8',
+    'D':  '#DBA79D',
 }
-GRADE_TEXT = {            # readable text on top of each fill
-    g: ('#FFFFFF' if g in ('A+', 'A', 'A-', 'D') else '#1C1C1A') for g in GRADE_COLORS
+GRADE_TEXT = {            # readable text on top of each fill (dark on every pastel)
+    g: '#1C1C1A' for g in GRADE_COLORS
 }
 GRADE_INK = {             # darker versions for colored text on the page
     'A+': '#0B5563', 'A':  '#1C6E78', 'A-': '#25747A',
