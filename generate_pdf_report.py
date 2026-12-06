@@ -24,6 +24,7 @@ from jinja2 import Environment, FileSystemLoader
 from playwright.sync_api import sync_playwright
 
 from report_dates import display_date
+from city_page import jobs_and_hours_text
 
 # ─── PATHS ────────────────────────────────────────────────────────────────────
 SCRIPT_DIR   = Path(__file__).parent
@@ -68,23 +69,6 @@ METRICS = [
     ('105C', 'Office Economy',   ' 3%'),
 ]
 
-# ─── SCENARIO CONFIG ───────────────────────────────────────────────────────────
-SCENARIO_COLORS = {
-    'STRONG':  '#059669',
-    'GROWING': '#0284C7',
-    'SQUEEZE': '#D97706',
-    'WEAK':    '#DC2626',
-    'N/A':     '#9CA3AF',
-}
-
-SCENARIO_DESCS = {
-    'STRONG':  'Employment and hours both above trend — genuine demand confirmation.',
-    'GROWING': 'Payrolls expanding; hours softening — healthy growth with some moderation.',
-    'SQUEEZE': 'Payrolls contracting while hours rise — survivor squeeze signal.',
-    'WEAK':    'Both employment and hours declining — broad contraction.',
-    'N/A':     'Insufficient data to determine labor market scenario.',
-}
-
 # ─── HELPERS ──────────────────────────────────────────────────────────────────
 
 def bar_color(score: float) -> str:
@@ -107,19 +91,6 @@ def fmt_val(val, decimals=2) -> str:
     if val is None:
         return 'N/A'
     return f'{val:.{decimals}f}'
-
-
-def get_scenario(emp_yoy, wh_dev) -> str:
-    if emp_yoy is None or wh_dev is None:
-        return 'N/A'
-    if emp_yoy >= 0 and wh_dev >= 0:
-        return 'STRONG'
-    elif emp_yoy >= 0 and wh_dev < 0:
-        return 'GROWING'
-    elif emp_yoy < 0 and wh_dev >= 0:
-        return 'SQUEEZE'
-    else:
-        return 'WEAK'
 
 
 def city_to_slug(primary_city: str) -> str:
@@ -184,7 +155,6 @@ def prepare_city(metro: dict, rank_display: int) -> dict:
 
     emp_yoy = raw.get('107E_employment_growth_yoy')
     wh_dev  = raw.get('107E_wh_trend_deviation_pct')
-    scenario = get_scenario(emp_yoy, wh_dev)
 
     # Metric bars
     metrics = []
@@ -223,9 +193,7 @@ def prepare_city(metro: dict, rank_display: int) -> dict:
         'score':           metro['weighted_percentile'],
         'metrics':         metrics,
         'stats':           stats,
-        'scenario':        scenario,
-        'scenario_color':  SCENARIO_COLORS[scenario],
-        'scenario_desc':   SCENARIO_DESCS[scenario],
+        'jobs_hours_text': jobs_and_hours_text(emp_yoy, wh_dev),
         'narrative':       load_narrative(metro['primary_city']),
         # Rankings table fields
         'unemp_fmt':       fmt_pct(raw.get('101A_unemployment'), plus=False),

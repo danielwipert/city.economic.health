@@ -459,7 +459,7 @@ body {
   margin-top: 1px;
 }
 
-/* scenario badge */
+/* jobs and hours line */
 .scenario-wrap {
   margin-bottom: 10px;
 }
@@ -472,19 +472,8 @@ body {
   margin-bottom: 4px;
 }
 
-.scenario-badge {
-  display: inline-block;
-  font-size: 8.5pt;
-  font-weight: 700;
-  letter-spacing: 1px;
-  padding: 4px 12px;
-  border-radius: 3px;
-  color: #fff;
-  text-transform: uppercase;
-}
-
 .scenario-desc {
-  font-size: 7pt;
+  font-size: 8pt;
   color: #64748B;
   margin-top: 4px;
   line-height: 1.4;
@@ -746,11 +735,12 @@ body {
         </div>
       </div>
 
+      {% if city.jobs_hours_text %}
       <div class="scenario-wrap">
-        <div class="scenario-label">Labor Market Signal</div>
-        <span class="scenario-badge" style="background:{{ city.scenario_color }}">{{ city.scenario }}</span>
-        <div class="scenario-desc">{{ city.scenario_desc }}</div>
+        <div class="scenario-label">Jobs and Hours</div>
+        <div class="scenario-desc">{{ city.jobs_hours_text }}</div>
       </div>
+      {% endif %}
     </div>
 
   </div><!-- /city-body -->
