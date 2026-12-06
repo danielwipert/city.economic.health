@@ -45,12 +45,26 @@ CITY_METRICS = [
 
 METRIC_EXPLAINERS = {name: text for _, name, _, text in CITY_METRICS}
 
-LABOR_SIGNAL_TEXT = {
-    'STRONG':  'Jobs and weekly hours are both rising.',
-    'GROWING': 'Jobs are growing while weekly hours ease a little.',
-    'SQUEEZE': 'Jobs are being cut while remaining workers put in more hours.',
-    'WEAK':    'Jobs and weekly hours are both falling.',
-}
+
+def jobs_and_hours_text(emp_yoy, wh_dev) -> str:
+    """Plain words for the two labor numbers, e.g.
+    'Jobs up 0.3% from a year ago; weekly hours 0.2% below this city's usual level.'"""
+    parts = []
+    if emp_yoy is not None:
+        if abs(emp_yoy) < 0.05:
+            parts.append('Job count about flat from a year ago')
+        else:
+            parts.append(f"Jobs {'up' if emp_yoy > 0 else 'down'} {abs(emp_yoy):.1f}% from a year ago")
+    if wh_dev is not None:
+        if abs(wh_dev) < 0.1:
+            parts.append("weekly hours right at this city&rsquo;s usual level")
+        else:
+            parts.append(f"weekly hours {abs(wh_dev):.1f}% {'above' if wh_dev > 0 else 'below'} "
+                         f"this city&rsquo;s usual level")
+    if not parts:
+        return ''
+    text = '; '.join(parts)
+    return text[0].upper() + text[1:] + '.'
 
 
 # ─── SMALL HELPERS ────────────────────────────────────────────────────────────
@@ -216,9 +230,10 @@ def _metric_section(code, name, weight, explainer, city, brief, numbers) -> str:
     big, what, detail = numbers.get(name, ('N/A', '', ''))
     text = brief['sections'].get(name, '')
     signal = ''
-    if name == 'Labor Demand' and city['scenario'] in LABOR_SIGNAL_TEXT:
-        signal = (f'<p class="cp-signal"><span class="cp-signal-tag">{city["scenario"].title()}</span> '
-                  f'{LABOR_SIGNAL_TEXT[city["scenario"]]}</p>')
+    if name == 'Labor Demand':
+        line = jobs_and_hours_text(city.get('emp_yoy_raw'), city.get('wh_dev_raw'))
+        if line:
+            signal = f'<p class="cp-signal">{line}</p>'
     detail_html = f'<div class="cp-num-detail">{detail}</div>' if detail else ''
     text_html = f'<p class="cp-text">{_esc(text)}</p>' if text else ''
     return f'''\
