@@ -1,10 +1,10 @@
 # Salt Lake City-Murray
 
-**Grade: A+ (Excellent) | 72.0th percentile | November 2026**
+**Grade: A (Strong) | 70.5th percentile | November 2026**
 
 ---
 
-Salt Lake City-Murray earns an A+ overall grade. The city's economy is defined by strong hiring, with 2.6% employment growth over the past year. This growth is a key strength, outpacing most metros.
+Salt Lake City-Murray earns an A overall grade. The city's economy is defined by strong hiring, with 2.6% employment growth over the past year. This growth is a key strength, outpacing most metros.
 
 **Labor Demand**
 The city sees 2.6% job growth and slightly fewer weekly hours, better than most metros. This means people looking for work have a strong chance of finding a job.

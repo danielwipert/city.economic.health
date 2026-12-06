@@ -1,10 +1,10 @@
 # Orlando-Kissimmee-Sanford
 
-**Grade: B+ (Above Average) | 61.8th percentile | November 2026**
+**Grade: B (Ahead) | 58.6th percentile | November 2026**
 
 ---
 
-Orlando-Kissimmee-Sanford earns a B+ grade. The city's economy is defined by strong hiring, with 1.6% job growth over the past year. This growth is a key strength.
+Orlando-Kissimmee-Sanford earns a B grade. The city's economy is defined by strong hiring, with 1.6% job growth over the past year. This growth is a key strength.
 
 **Labor Demand**
 The city added 1.6% more jobs over the past year, better than most metros. This means people looking for work have a good chance of finding a job.

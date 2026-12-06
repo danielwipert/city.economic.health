@@ -1,10 +1,10 @@
 # Richmond
 
-**Grade: D (Emergency) | 23.3th percentile | November 2026**
+**Grade: D (Weakest) | 24.7th percentile | November 2026**
 
 ---
 
-Richmond earns a D grade, with an overall score of 23.3. The city's economy is defined by slow job growth, with a -0.4% change over the past year. This weakness is a major concern for businesses and workers.
+Richmond earns a D grade, with an overall score of 24.7. The city's economy is defined by slow job growth, with a -0.4% change over the past year. This weakness is a major concern for businesses and workers.
 
 **Labor Demand**
 Job growth is -0.4% over the past year, weaker than most metros. This means people looking for work may struggle to find jobs.

@@ -1,11 +1,11 @@
 {
-  "calculation_timestamp": "2026-11-30T22:03:21.166111",
-  "calculation_date": "2026-11-30 22:03:21",
+  "calculation_timestamp": "2026-12-05T21:19:57.369676",
+  "calculation_date": "2026-12-05 21:19:57",
   "data_collection_date": "2026-11-30 22:03:20",
   "version": "5.0",
   "scoring_method": "Percentile-Based (Rank Order)",
   "rubric": "9-Metric Percentile System: 85% Employment / 15% Housing",
-  "note": "HPI and PSF YoY removed \u2014 housing price appreciation conflates supply constraints with genuine demand; payroll growth (107E) captures demand directly. 106D weekly hours scored as deviation from own 12-month trend to remove industry-composition bias. 104C COL: absolute affordability (3pts) + direction (4pts) + volatility (3pts). 105C OWR: YoY growth (3pts) + absolute % (2pts). 200B permits uses 3-month smoothed YoY.",
+  "note": "HPI and PSF YoY removed \u2014 housing price appreciation conflates supply constraints with genuine demand; payroll growth (107E) captures demand directly. 106D weekly hours scored as deviation from own 12-month trend to remove industry-composition bias. 104C COL: affordability level ranked (7pts) + one-year direction (3pts). 105C OWR: YoY growth (3pts) + absolute % (2pts). 200B permits uses 3-month smoothed YoY.",
   "weight_configuration": {
     "101A": 20,
     "102A": 10,
@@ -20,7 +20,7 @@
     "101A": "unemployment_rate (20)",
     "102A": "labor_force_participation (15)",
     "103B": "hourly_earnings_yoy (10)",
-    "104C": "cost_of_living_3component (10)",
+    "104C": "cost_of_living_2component (10)",
     "105C": "office_worker_ratio_2component (5)",
     "106D": "weekly_hours_trend_deviation_pct (10)",
     "107E": "total_nonfarm_employment_growth_yoy (15)",
@@ -38,7 +38,7 @@
         "101A_unemp_yoy_pp": -0.8,
         "102A_clf_yoy": -0.54,
         "103B_earnings_yoy": 1.79,
-        "104C_col": 5.42,
+        "104C_col": 7.22,
         "105C_owr": 2.37,
         "107E_ldc_composite": 4.57,
         "107E_employment_growth_yoy": 0.32,
@@ -52,7 +52,7 @@
         "101A": 56.0,
         "102A": 44.0,
         "103B": 18.0,
-        "104C": 6.1,
+        "104C": 4.1,
         "105C": 36.7,
         "107E": 18.0,
         "200B": 70.0,
@@ -62,18 +62,18 @@
         "101A": 56,
         "102A": 44,
         "103B": 18,
-        "104C": 6,
+        "104C": 4,
         "105C": 37,
         "107E": 18,
         "200B": 70,
         "204A": 22
       },
-      "weighted_percentile": 32.7,
-      "weighted_score": 33,
+      "weighted_percentile": 32.5,
+      "weighted_score": 32,
       "grade": {
         "letter": "C-",
         "description": "Behind the pack",
-        "percentile": 32.7
+        "percentile": 32.5
       },
       "grade_display": "C-"
     },
@@ -87,7 +87,7 @@
         "101A_unemp_yoy_pp": -1.1,
         "102A_clf_yoy": -1.27,
         "103B_earnings_yoy": 3.63,
-        "104C_col": 5.82,
+        "104C_col": 7.0,
         "105C_owr": 2.06,
         "107E_ldc_composite": 7.32,
         "107E_employment_growth_yoy": 1.83,
@@ -101,7 +101,7 @@
         "101A": 64.0,
         "102A": 24.0,
         "103B": 46.0,
-        "104C": 4.1,
+        "104C": 6.1,
         "105C": 26.5,
         "107E": 84.0,
         "200B": 82.0,
@@ -111,18 +111,18 @@
         "101A": 64,
         "102A": 24,
         "103B": 46,
-        "104C": 4,
+        "104C": 6,
         "105C": 27,
         "107E": 84,
         "200B": 82,
         "204A": 30
       },
-      "weighted_percentile": 54.1,
+      "weighted_percentile": 54.3,
       "weighted_score": 54,
       "grade": {
         "letter": "B-",
         "description": "Slightly ahead",
-        "percentile": 54.1
+        "percentile": 54.3
       },
       "grade_display": "B-"
     },
@@ -136,7 +136,7 @@
         "101A_unemp_yoy_pp": 0.2,
         "102A_clf_yoy": -2.01,
         "103B_earnings_yoy": 3.16,
-        "104C_col": 3.93,
+        "104C_col": 4.48,
         "105C_owr": 2.76,
         "107E_ldc_composite": 5.7,
         "107E_employment_growth_yoy": 0.57,
@@ -150,7 +150,7 @@
         "101A": 20.0,
         "102A": 12.0,
         "103B": 36.0,
-        "104C": 20.4,
+        "104C": 49.0,
         "105C": 65.3,
         "107E": 52.0,
         "200B": 72.0,
@@ -160,20 +160,20 @@
         "101A": 20,
         "102A": 12,
         "103B": 36,
-        "104C": 20,
+        "104C": 49,
         "105C": 65,
         "107E": 52,
         "200B": 72,
         "204A": 12
       },
-      "weighted_percentile": 35.8,
-      "weighted_score": 36,
+      "weighted_percentile": 39.2,
+      "weighted_score": 39,
       "grade": {
-        "letter": "C-",
-        "description": "Behind the pack",
-        "percentile": 35.8
+        "letter": "C",
+        "description": "Slightly behind",
+        "percentile": 39.2
       },
-      "grade_display": "C-"
+      "grade_display": "C"
     },
     {
       "metro_name": "Dallas-Fort Worth-Arlington",
@@ -185,7 +185,7 @@
         "101A_unemp_yoy_pp": -0.1,
         "102A_clf_yoy": 0.64,
         "103B_earnings_yoy": 4.17,
-        "104C_col": 1.28,
+        "104C_col": 1.6,
         "105C_owr": 4.39,
         "107E_ldc_composite": 6.97,
         "107E_employment_growth_yoy": 1.59,
@@ -234,7 +234,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": 0.69,
         "103B_earnings_yoy": 3.02,
-        "104C_col": 0.94,
+        "104C_col": 0.15,
         "105C_owr": 3.65,
         "107E_ldc_composite": 5.68,
         "107E_employment_growth_yoy": 1.18,
@@ -283,7 +283,7 @@
         "101A_unemp_yoy_pp": -0.4,
         "102A_clf_yoy": 0.9,
         "103B_earnings_yoy": 8.88,
-        "104C_col": 3.15,
+        "104C_col": 6.27,
         "105C_owr": 2.53,
         "107E_ldc_composite": 5.0,
         "107E_employment_growth_yoy": 0.48,
@@ -297,7 +297,7 @@
         "101A": 80.0,
         "102A": 78.0,
         "103B": 96.0,
-        "104C": 34.7,
+        "104C": 12.2,
         "105C": 46.9,
         "107E": 30.0,
         "200B": 74.0,
@@ -307,18 +307,18 @@
         "101A": 80,
         "102A": 78,
         "103B": 96,
-        "104C": 35,
+        "104C": 12,
         "105C": 47,
         "107E": 30,
         "200B": 74,
         "204A": 86
       },
-      "weighted_percentile": 63.0,
-      "weighted_score": 63,
+      "weighted_percentile": 60.3,
+      "weighted_score": 60,
       "grade": {
         "letter": "B+",
         "description": "Well ahead",
-        "percentile": 63.0
+        "percentile": 60.3
       },
       "grade_display": "B+"
     },
@@ -332,7 +332,7 @@
         "101A_unemp_yoy_pp": -0.4,
         "102A_clf_yoy": -2.24,
         "103B_earnings_yoy": 6.39,
-        "104C_col": 1.58,
+        "104C_col": 4.08,
         "105C_owr": 2.29,
         "107E_ldc_composite": 3.33,
         "107E_employment_growth_yoy": -0.69,
@@ -346,7 +346,7 @@
         "101A": 70.0,
         "102A": 8.0,
         "103B": 86.0,
-        "104C": 75.5,
+        "104C": 51.0,
         "105C": 32.7,
         "107E": 4.0,
         "200B": 86.0,
@@ -356,20 +356,20 @@
         "101A": 70,
         "102A": 8,
         "103B": 86,
-        "104C": 76,
+        "104C": 51,
         "105C": 33,
         "107E": 4,
         "200B": 86,
         "204A": 94
       },
-      "weighted_percentile": 52.0,
-      "weighted_score": 52,
+      "weighted_percentile": 49.1,
+      "weighted_score": 49,
       "grade": {
-        "letter": "B-",
-        "description": "Slightly ahead",
-        "percentile": 52.0
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 49.1
       },
-      "grade_display": "B-"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Atlanta-Sandy Springs-Roswell",
@@ -381,7 +381,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": 2.6,
         "103B_earnings_yoy": 2.22,
-        "104C_col": 2.59,
+        "104C_col": 2.66,
         "105C_owr": 2.18,
         "107E_ldc_composite": 5.02,
         "107E_employment_growth_yoy": 0.14,
@@ -395,7 +395,7 @@
         "101A": 60.0,
         "102A": 94.0,
         "103B": 22.0,
-        "104C": 46.9,
+        "104C": 69.4,
         "105C": 28.6,
         "107E": 32.0,
         "200B": 32.0,
@@ -405,20 +405,20 @@
         "101A": 60,
         "102A": 94,
         "103B": 22,
-        "104C": 47,
+        "104C": 69,
         "105C": 29,
         "107E": 32,
         "200B": 32,
         "204A": 28
       },
-      "weighted_percentile": 43.8,
-      "weighted_score": 44,
+      "weighted_percentile": 46.5,
+      "weighted_score": 46,
       "grade": {
-        "letter": "C",
-        "description": "Slightly behind",
-        "percentile": 43.8
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 46.5
       },
-      "grade_display": "C"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Philadelphia-Camden-Wilmington",
@@ -430,7 +430,7 @@
         "101A_unemp_yoy_pp": -1.2,
         "102A_clf_yoy": 1.03,
         "103B_earnings_yoy": 3.91,
-        "104C_col": 2.16,
+        "104C_col": 4.67,
         "105C_owr": 2.63,
         "107E_ldc_composite": 5.54,
         "107E_employment_growth_yoy": 0.5,
@@ -444,7 +444,7 @@
         "101A": 92.0,
         "102A": 84.0,
         "103B": 50.0,
-        "104C": 57.1,
+        "104C": 38.8,
         "105C": 53.1,
         "107E": 40.0,
         "200B": 68.0,
@@ -454,18 +454,18 @@
         "101A": 92,
         "102A": 84,
         "103B": 50,
-        "104C": 57,
+        "104C": 39,
         "105C": 53,
         "107E": 40,
         "200B": 68,
         "204A": 88
       },
-      "weighted_percentile": 63.9,
-      "weighted_score": 64,
+      "weighted_percentile": 61.7,
+      "weighted_score": 62,
       "grade": {
         "letter": "B+",
         "description": "Well ahead",
-        "percentile": 63.9
+        "percentile": 61.7
       },
       "grade_display": "B+"
     },
@@ -479,7 +479,7 @@
         "101A_unemp_yoy_pp": 0.0,
         "102A_clf_yoy": -2.95,
         "103B_earnings_yoy": 2.94,
-        "104C_col": 2.42,
+        "104C_col": 4.98,
         "105C_owr": 2.98,
         "107E_ldc_composite": 6.71,
         "107E_employment_growth_yoy": 1.1,
@@ -493,7 +493,7 @@
         "101A": 36.0,
         "102A": 2.0,
         "103B": 30.0,
-        "104C": 53.1,
+        "104C": 34.7,
         "105C": 73.5,
         "107E": 76.0,
         "200B": 44.0,
@@ -503,20 +503,20 @@
         "101A": 36,
         "102A": 2,
         "103B": 30,
-        "104C": 53,
+        "104C": 35,
         "105C": 73,
         "107E": 76,
         "200B": 44,
         "204A": 30
       },
-      "weighted_percentile": 45.4,
-      "weighted_score": 45,
+      "weighted_percentile": 43.2,
+      "weighted_score": 43,
       "grade": {
-        "letter": "C+",
-        "description": "Middle of the pack",
-        "percentile": 45.4
+        "letter": "C",
+        "description": "Slightly behind",
+        "percentile": 43.2
       },
-      "grade_display": "C+"
+      "grade_display": "C"
     },
     {
       "metro_name": "Boston-Cambridge-Newton",
@@ -528,7 +528,7 @@
         "101A_unemp_yoy_pp": 0.9,
         "102A_clf_yoy": 2.87,
         "103B_earnings_yoy": 3.31,
-        "104C_col": 3.4,
+        "104C_col": 6.12,
         "105C_owr": 2.53,
         "107E_ldc_composite": 4.85,
         "107E_employment_growth_yoy": 0.25,
@@ -542,7 +542,7 @@
         "101A": 12.0,
         "102A": 98.0,
         "103B": 42.0,
-        "104C": 28.6,
+        "104C": 16.3,
         "105C": 46.9,
         "107E": 24.0,
         "200B": 88.0,
@@ -552,18 +552,18 @@
         "101A": 12,
         "102A": 98,
         "103B": 42,
-        "104C": 29,
+        "104C": 16,
         "105C": 47,
         "107E": 24,
         "200B": 88,
         "204A": 62
       },
-      "weighted_percentile": 41.2,
-      "weighted_score": 41,
+      "weighted_percentile": 39.8,
+      "weighted_score": 40,
       "grade": {
         "letter": "C",
         "description": "Slightly behind",
-        "percentile": 41.2
+        "percentile": 39.8
       },
       "grade_display": "C"
     },
@@ -577,7 +577,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -0.92,
         "103B_earnings_yoy": 4.0,
-        "104C_col": 3.2,
+        "104C_col": 5.83,
         "105C_owr": 0.16,
         "107E_ldc_composite": 4.96,
         "107E_employment_growth_yoy": 0.56,
@@ -591,7 +591,7 @@
         "101A": 4.0,
         "102A": 30.0,
         "103B": 54.0,
-        "104C": 32.7,
+        "104C": 20.4,
         "105C": 0,
         "107E": 28.0,
         "200B": 38.0,
@@ -601,18 +601,18 @@
         "101A": 4,
         "102A": 30,
         "103B": 54,
-        "104C": 33,
+        "104C": 20,
         "105C": 0,
         "107E": 28,
         "200B": 38,
         "204A": 48
       },
-      "weighted_percentile": 29.0,
-      "weighted_score": 29,
+      "weighted_percentile": 27.5,
+      "weighted_score": 28,
       "grade": {
         "letter": "D",
         "description": "Weakest",
-        "percentile": 29.0
+        "percentile": 27.5
       },
       "grade_display": "D"
     },
@@ -626,7 +626,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -1.36,
         "103B_earnings_yoy": 6.47,
-        "104C_col": 4.06,
+        "104C_col": 6.42,
         "105C_owr": 2.37,
         "107E_ldc_composite": 5.99,
         "107E_employment_growth_yoy": 0.77,
@@ -640,7 +640,7 @@
         "101A": 36.0,
         "102A": 20.0,
         "103B": 88.0,
-        "104C": 16.3,
+        "104C": 10.2,
         "105C": 36.7,
         "107E": 62.0,
         "200B": 94.0,
@@ -650,20 +650,20 @@
         "101A": 36,
         "102A": 20,
         "103B": 88,
-        "104C": 16,
+        "104C": 10,
         "105C": 37,
         "107E": 62,
         "200B": 94,
         "204A": 2
       },
-      "weighted_percentile": 50.5,
+      "weighted_percentile": 49.7,
       "weighted_score": 50,
       "grade": {
-        "letter": "B-",
-        "description": "Slightly ahead",
-        "percentile": 50.5
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 49.7
       },
-      "grade_display": "B-"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Detroit-Warren-Dearborn",
@@ -675,7 +675,7 @@
         "101A_unemp_yoy_pp": 0.7,
         "102A_clf_yoy": 0.49,
         "103B_earnings_yoy": 2.56,
-        "104C_col": 3.58,
+        "104C_col": 2.89,
         "105C_owr": 2.47,
         "107E_ldc_composite": 5.37,
         "107E_employment_growth_yoy": 0.36,
@@ -689,7 +689,7 @@
         "101A": 2.0,
         "102A": 66.0,
         "103B": 28.0,
-        "104C": 24.5,
+        "104C": 67.3,
         "105C": 42.9,
         "107E": 34.0,
         "200B": 18.0,
@@ -699,20 +699,20 @@
         "101A": 2,
         "102A": 66,
         "103B": 28,
-        "104C": 24,
+        "104C": 67,
         "105C": 43,
         "107E": 34,
         "200B": 18,
         "204A": 82
       },
-      "weighted_percentile": 29.8,
-      "weighted_score": 30,
+      "weighted_percentile": 35.0,
+      "weighted_score": 35,
       "grade": {
-        "letter": "D",
-        "description": "Weakest",
-        "percentile": 29.8
+        "letter": "C-",
+        "description": "Behind the pack",
+        "percentile": 35.0
       },
-      "grade_display": "D"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Seattle-Tacoma-Bellevue",
@@ -724,7 +724,7 @@
         "101A_unemp_yoy_pp": 0.0,
         "102A_clf_yoy": 1.43,
         "103B_earnings_yoy": 5.28,
-        "104C_col": 2.69,
+        "104C_col": 5.69,
         "105C_owr": 2.8,
         "107E_ldc_composite": 6.15,
         "107E_employment_growth_yoy": 0.83,
@@ -738,7 +738,7 @@
         "101A": 10.0,
         "102A": 88.0,
         "103B": 78.0,
-        "104C": 40.8,
+        "104C": 22.4,
         "105C": 67.3,
         "107E": 64.0,
         "200B": 2.0,
@@ -748,18 +748,18 @@
         "101A": 10,
         "102A": 88,
         "103B": 78,
-        "104C": 41,
+        "104C": 22,
         "105C": 67,
         "107E": 64,
         "200B": 2,
         "204A": 70
       },
-      "weighted_percentile": 49.1,
-      "weighted_score": 49,
+      "weighted_percentile": 46.9,
+      "weighted_score": 47,
       "grade": {
         "letter": "C+",
         "description": "Middle of the pack",
-        "percentile": 49.1
+        "percentile": 46.9
       },
       "grade_display": "C+"
     },
@@ -773,7 +773,7 @@
         "101A_unemp_yoy_pp": 0.9,
         "102A_clf_yoy": -0.73,
         "103B_earnings_yoy": 1.89,
-        "104C_col": 1.27,
+        "104C_col": 0.88,
         "105C_owr": 2.24,
         "107E_ldc_composite": 5.63,
         "107E_employment_growth_yoy": 1.5,
@@ -787,7 +787,7 @@
         "101A": 6.0,
         "102A": 36.0,
         "103B": 20.0,
-        "104C": 81.6,
+        "104C": 89.8,
         "105C": 30.6,
         "107E": 46.0,
         "200B": 46.0,
@@ -797,18 +797,18 @@
         "101A": 6,
         "102A": 36,
         "103B": 20,
-        "104C": 82,
+        "104C": 90,
         "105C": 31,
         "107E": 46,
         "200B": 46,
         "204A": 74
       },
-      "weighted_percentile": 38.3,
-      "weighted_score": 38,
+      "weighted_percentile": 39.3,
+      "weighted_score": 39,
       "grade": {
         "letter": "C",
         "description": "Slightly behind",
-        "percentile": 38.3
+        "percentile": 39.3
       },
       "grade_display": "C"
     },
@@ -822,7 +822,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": 0.77,
         "103B_earnings_yoy": 2.25,
-        "104C_col": 1.78,
+        "104C_col": 3.65,
         "105C_owr": 3.73,
         "107E_ldc_composite": 6.24,
         "107E_employment_growth_yoy": 1.18,
@@ -836,7 +836,7 @@
         "101A": 26.0,
         "102A": 76.0,
         "103B": 24.0,
-        "104C": 71.4,
+        "104C": 57.1,
         "105C": 85.7,
         "107E": 70.0,
         "200B": 28.0,
@@ -846,20 +846,20 @@
         "101A": 26,
         "102A": 76,
         "103B": 24,
-        "104C": 71,
+        "104C": 57,
         "105C": 86,
         "107E": 70,
         "200B": 28,
         "204A": 58
       },
-      "weighted_percentile": 50.7,
-      "weighted_score": 51,
+      "weighted_percentile": 49.0,
+      "weighted_score": 49,
       "grade": {
-        "letter": "B-",
-        "description": "Slightly ahead",
-        "percentile": 50.7
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 49.0
       },
-      "grade_display": "B-"
+      "grade_display": "C+"
     },
     {
       "metro_name": "San Diego-Chula Vista-Carlsbad",
@@ -871,7 +871,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -0.76,
         "103B_earnings_yoy": 8.31,
-        "104C_col": 4.54,
+        "104C_col": 6.71,
         "105C_owr": 2.9,
         "107E_ldc_composite": 6.5,
         "107E_employment_growth_yoy": 1.46,
@@ -885,7 +885,7 @@
         "101A": 24.0,
         "102A": 32.0,
         "103B": 94.0,
-        "104C": 12.2,
+        "104C": 8.2,
         "105C": 71.4,
         "107E": 72.0,
         "200B": 60.0,
@@ -895,18 +895,18 @@
         "101A": 24,
         "102A": 32,
         "103B": 94,
-        "104C": 12,
+        "104C": 8,
         "105C": 71,
         "107E": 72,
         "200B": 60,
         "204A": 54
       },
-      "weighted_percentile": 52.4,
+      "weighted_percentile": 51.9,
       "weighted_score": 52,
       "grade": {
         "letter": "B-",
         "description": "Slightly ahead",
-        "percentile": 52.4
+        "percentile": 51.9
       },
       "grade_display": "B-"
     },
@@ -920,7 +920,7 @@
         "101A_unemp_yoy_pp": 0.5,
         "102A_clf_yoy": -2.37,
         "103B_earnings_yoy": 0.92,
-        "104C_col": 2.73,
+        "104C_col": 4.53,
         "105C_owr": 2.82,
         "107E_ldc_composite": 2.81,
         "107E_employment_growth_yoy": -0.02,
@@ -934,7 +934,7 @@
         "101A": 14.0,
         "102A": 4.0,
         "103B": 12.0,
-        "104C": 38.8,
+        "104C": 44.9,
         "105C": 69.4,
         "107E": 0,
         "200B": 0,
@@ -944,18 +944,18 @@
         "101A": 14,
         "102A": 4,
         "103B": 12,
-        "104C": 39,
+        "104C": 45,
         "105C": 69,
         "107E": 0,
         "200B": 0,
         "204A": 30
       },
-      "weighted_percentile": 13.2,
-      "weighted_score": 13,
+      "weighted_percentile": 14.0,
+      "weighted_score": 14,
       "grade": {
         "letter": "D",
         "description": "Weakest",
-        "percentile": 13.2
+        "percentile": 14.0
       },
       "grade_display": "D"
     },
@@ -969,7 +969,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": 0.69,
         "103B_earnings_yoy": 5.73,
-        "104C_col": 1.75,
+        "104C_col": 4.52,
         "105C_owr": 4.24,
         "107E_ldc_composite": 6.74,
         "107E_employment_growth_yoy": 1.64,
@@ -983,7 +983,7 @@
         "101A": 32.0,
         "102A": 70.0,
         "103B": 82.0,
-        "104C": 73.5,
+        "104C": 46.9,
         "105C": 91.8,
         "107E": 78.0,
         "200B": 16.0,
@@ -993,20 +993,20 @@
         "101A": 32,
         "102A": 70,
         "103B": 82,
-        "104C": 73,
+        "104C": 47,
         "105C": 92,
         "107E": 78,
         "200B": 16,
         "204A": 68
       },
-      "weighted_percentile": 61.8,
-      "weighted_score": 62,
+      "weighted_percentile": 58.6,
+      "weighted_score": 59,
       "grade": {
-        "letter": "B+",
-        "description": "Well ahead",
-        "percentile": 61.8
+        "letter": "B",
+        "description": "Ahead",
+        "percentile": 58.6
       },
-      "grade_display": "B+"
+      "grade_display": "B"
     },
     {
       "metro_name": "Charlotte-Concord-Gastonia",
@@ -1018,7 +1018,7 @@
         "101A_unemp_yoy_pp": -0.6,
         "102A_clf_yoy": 0.69,
         "103B_earnings_yoy": 4.12,
-        "104C_col": 1.99,
+        "104C_col": 2.64,
         "105C_owr": 3.88,
         "107E_ldc_composite": 8.44,
         "107E_employment_growth_yoy": 2.11,
@@ -1032,7 +1032,7 @@
         "101A": 84.0,
         "102A": 70.0,
         "103B": 60.0,
-        "104C": 61.2,
+        "104C": 71.4,
         "105C": 87.8,
         "107E": 96.0,
         "200B": 26.0,
@@ -1042,18 +1042,18 @@
         "101A": 84,
         "102A": 70,
         "103B": 60,
-        "104C": 61,
+        "104C": 71,
         "105C": 88,
         "107E": 96,
         "200B": 26,
         "204A": 10
       },
-      "weighted_percentile": 69.9,
-      "weighted_score": 70,
+      "weighted_percentile": 71.1,
+      "weighted_score": 71,
       "grade": {
         "letter": "A",
         "description": "Strong",
-        "percentile": 69.9
+        "percentile": 71.1
       },
       "grade_display": "A"
     },
@@ -1067,7 +1067,7 @@
         "101A_unemp_yoy_pp": -0.8,
         "102A_clf_yoy": 0.41,
         "103B_earnings_yoy": 6.75,
-        "104C_col": 1.12,
+        "104C_col": 2.19,
         "105C_owr": 2.39,
         "107E_ldc_composite": 5.41,
         "107E_employment_growth_yoy": 0.4,
@@ -1081,7 +1081,7 @@
         "101A": 84.0,
         "102A": 64.0,
         "103B": 90.0,
-        "104C": 87.8,
+        "104C": 75.5,
         "105C": 40.8,
         "107E": 36.0,
         "200B": 24.0,
@@ -1091,20 +1091,20 @@
         "101A": 84,
         "102A": 64,
         "103B": 90,
-        "104C": 88,
+        "104C": 76,
         "105C": 41,
         "107E": 36,
         "200B": 24,
         "204A": 92
       },
-      "weighted_percentile": 64.5,
-      "weighted_score": 64,
+      "weighted_percentile": 63.0,
+      "weighted_score": 63,
       "grade": {
-        "letter": "A-",
-        "description": "Solid",
-        "percentile": 64.5
+        "letter": "B+",
+        "description": "Well ahead",
+        "percentile": 63.0
       },
-      "grade_display": "A-"
+      "grade_display": "B+"
     },
     {
       "metro_name": "St. Louis",
@@ -1116,7 +1116,7 @@
         "101A_unemp_yoy_pp": -0.3,
         "102A_clf_yoy": -0.09,
         "103B_earnings_yoy": 5.35,
-        "104C_col": 0.68,
+        "104C_col": 0.0,
         "105C_owr": 2.47,
         "107E_ldc_composite": 7.48,
         "107E_employment_growth_yoy": 1.49,
@@ -1165,7 +1165,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": 0.19,
         "103B_earnings_yoy": 4.75,
-        "104C_col": 1.06,
+        "104C_col": 1.31,
         "105C_owr": 3.24,
         "107E_ldc_composite": 5.53,
         "107E_employment_growth_yoy": 1.14,
@@ -1179,7 +1179,7 @@
         "101A": 26.0,
         "102A": 56.0,
         "103B": 68.0,
-        "104C": 89.8,
+        "104C": 85.7,
         "105C": 77.6,
         "107E": 38.0,
         "200B": 84.0,
@@ -1189,18 +1189,18 @@
         "101A": 26,
         "102A": 56,
         "103B": 68,
-        "104C": 90,
+        "104C": 86,
         "105C": 78,
         "107E": 38,
         "200B": 84,
         "204A": 30
       },
-      "weighted_percentile": 53.5,
-      "weighted_score": 54,
+      "weighted_percentile": 53.0,
+      "weighted_score": 53,
       "grade": {
         "letter": "B-",
         "description": "Slightly ahead",
-        "percentile": 53.5
+        "percentile": 53.0
       },
       "grade_display": "B-"
     },
@@ -1214,7 +1214,7 @@
         "101A_unemp_yoy_pp": 0.0,
         "102A_clf_yoy": 0.97,
         "103B_earnings_yoy": 4.78,
-        "104C_col": 1.14,
+        "104C_col": 3.06,
         "105C_owr": 4.33,
         "107E_ldc_composite": 8.17,
         "107E_employment_growth_yoy": 1.81,
@@ -1228,7 +1228,7 @@
         "101A": 56.0,
         "102A": 82.0,
         "103B": 70.0,
-        "104C": 83.7,
+        "104C": 65.3,
         "105C": 93.9,
         "107E": 92.0,
         "200B": 76.0,
@@ -1238,20 +1238,20 @@
         "101A": 56,
         "102A": 82,
         "103B": 70,
-        "104C": 84,
+        "104C": 65,
         "105C": 94,
         "107E": 92,
         "200B": 76,
         "204A": 0
       },
-      "weighted_percentile": 73.4,
-      "weighted_score": 73,
+      "weighted_percentile": 71.2,
+      "weighted_score": 71,
       "grade": {
-        "letter": "A+",
-        "description": "Leading",
-        "percentile": 73.4
+        "letter": "A",
+        "description": "Strong",
+        "percentile": 71.2
       },
-      "grade_display": "A+"
+      "grade_display": "A"
     },
     {
       "metro_name": "Portland-Vancouver-Hillsboro",
@@ -1263,7 +1263,7 @@
         "101A_unemp_yoy_pp": -0.9,
         "102A_clf_yoy": -0.6,
         "103B_earnings_yoy": 5.85,
-        "104C_col": 1.98,
+        "104C_col": 4.96,
         "105C_owr": 1.0,
         "107E_ldc_composite": 2.92,
         "107E_employment_growth_yoy": -0.32,
@@ -1277,7 +1277,7 @@
         "101A": 74.0,
         "102A": 38.0,
         "103B": 84.0,
-        "104C": 63.3,
+        "104C": 36.7,
         "105C": 16.3,
         "107E": 2.0,
         "200B": 54.0,
@@ -1287,20 +1287,20 @@
         "101A": 74,
         "102A": 38,
         "103B": 84,
-        "104C": 63,
+        "104C": 37,
         "105C": 16,
         "107E": 2,
         "200B": 54,
         "204A": 30
       },
-      "weighted_percentile": 46.7,
-      "weighted_score": 47,
+      "weighted_percentile": 43.5,
+      "weighted_score": 43,
       "grade": {
-        "letter": "C+",
-        "description": "Middle of the pack",
-        "percentile": 46.7
+        "letter": "C",
+        "description": "Slightly behind",
+        "percentile": 43.5
       },
-      "grade_display": "C+"
+      "grade_display": "C"
     },
     {
       "metro_name": "Sacramento-Roseville-Folsom",
@@ -1312,7 +1312,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -1.29,
         "103B_earnings_yoy": 3.02,
-        "104C_col": 3.91,
+        "104C_col": 6.25,
         "105C_owr": 0.98,
         "107E_ldc_composite": 6.68,
         "107E_employment_growth_yoy": 1.01,
@@ -1326,7 +1326,7 @@
         "101A": 14.0,
         "102A": 22.0,
         "103B": 32.0,
-        "104C": 22.4,
+        "104C": 14.3,
         "105C": 12.2,
         "107E": 74.0,
         "200B": 36.0,
@@ -1336,18 +1336,18 @@
         "101A": 14,
         "102A": 22,
         "103B": 32,
-        "104C": 22,
+        "104C": 14,
         "105C": 12,
         "107E": 74,
         "200B": 36,
         "204A": 6
       },
-      "weighted_percentile": 35.3,
-      "weighted_score": 35,
+      "weighted_percentile": 34.3,
+      "weighted_score": 34,
       "grade": {
         "letter": "C-",
         "description": "Behind the pack",
-        "percentile": 35.3
+        "percentile": 34.3
       },
       "grade_display": "C-"
     },
@@ -1361,7 +1361,7 @@
         "101A_unemp_yoy_pp": -1.1,
         "102A_clf_yoy": 0.22,
         "103B_earnings_yoy": 4.18,
-        "104C_col": 1.13,
+        "104C_col": 0.73,
         "105C_owr": 1.33,
         "107E_ldc_composite": 3.36,
         "107E_employment_growth_yoy": -0.53,
@@ -1375,7 +1375,7 @@
         "101A": 96.0,
         "102A": 58.0,
         "103B": 64.0,
-        "104C": 85.7,
+        "104C": 91.8,
         "105C": 18.4,
         "107E": 6.0,
         "200B": 78.0,
@@ -1385,18 +1385,18 @@
         "101A": 96,
         "102A": 58,
         "103B": 64,
-        "104C": 86,
+        "104C": 92,
         "105C": 18,
         "107E": 6,
         "200B": 78,
         "204A": 52
       },
-      "weighted_percentile": 57.3,
-      "weighted_score": 57,
+      "weighted_percentile": 58.1,
+      "weighted_score": 58,
       "grade": {
         "letter": "B",
         "description": "Ahead",
-        "percentile": 57.3
+        "percentile": 58.1
       },
       "grade_display": "B"
     },
@@ -1410,7 +1410,7 @@
         "101A_unemp_yoy_pp": -0.9,
         "102A_clf_yoy": -0.59,
         "103B_earnings_yoy": 3.41,
-        "104C_col": 2.51,
+        "104C_col": 5.4,
         "105C_owr": 3.67,
         "107E_ldc_composite": 7.84,
         "107E_employment_growth_yoy": 1.87,
@@ -1424,7 +1424,7 @@
         "101A": 48.0,
         "102A": 40.0,
         "103B": 44.0,
-        "104C": 49.0,
+        "104C": 26.5,
         "105C": 83.7,
         "107E": 90.0,
         "200B": 10.0,
@@ -1434,18 +1434,18 @@
         "101A": 48,
         "102A": 40,
         "103B": 44,
-        "104C": 49,
+        "104C": 27,
         "105C": 84,
         "107E": 90,
         "200B": 10,
         "204A": 46
       },
-      "weighted_percentile": 54.4,
-      "weighted_score": 54,
+      "weighted_percentile": 51.7,
+      "weighted_score": 52,
       "grade": {
         "letter": "B-",
         "description": "Slightly ahead",
-        "percentile": 54.4
+        "percentile": 51.7
       },
       "grade_display": "B-"
     },
@@ -1459,7 +1459,7 @@
         "101A_unemp_yoy_pp": -0.4,
         "102A_clf_yoy": -1.16,
         "103B_earnings_yoy": 9.35,
-        "104C_col": 0.97,
+        "104C_col": 1.46,
         "105C_owr": 2.33,
         "107E_ldc_composite": 4.39,
         "107E_employment_growth_yoy": 0.31,
@@ -1473,7 +1473,7 @@
         "101A": 74.0,
         "102A": 26.0,
         "103B": 98.0,
-        "104C": 93.9,
+        "104C": 81.6,
         "105C": 34.7,
         "107E": 14.0,
         "200B": 22.0,
@@ -1483,20 +1483,20 @@
         "101A": 74,
         "102A": 26,
         "103B": 98,
-        "104C": 94,
+        "104C": 82,
         "105C": 35,
         "107E": 14,
         "200B": 22,
         "204A": 98
       },
-      "weighted_percentile": 55.0,
-      "weighted_score": 55,
+      "weighted_percentile": 53.5,
+      "weighted_score": 54,
       "grade": {
-        "letter": "B",
-        "description": "Ahead",
-        "percentile": 55.0
+        "letter": "B-",
+        "description": "Slightly ahead",
+        "percentile": 53.5
       },
-      "grade_display": "B"
+      "grade_display": "B-"
     },
     {
       "metro_name": "Kansas City",
@@ -1508,7 +1508,7 @@
         "101A_unemp_yoy_pp": -0.1,
         "102A_clf_yoy": -2.12,
         "103B_earnings_yoy": 7.03,
-        "104C_col": 1.87,
+        "104C_col": 2.2,
         "105C_owr": 2.71,
         "107E_ldc_composite": 5.79,
         "107E_employment_growth_yoy": 1.26,
@@ -1522,7 +1522,7 @@
         "101A": 70.0,
         "102A": 10.0,
         "103B": 92.0,
-        "104C": 67.3,
+        "104C": 73.5,
         "105C": 61.2,
         "107E": 58.0,
         "200B": 98.0,
@@ -1532,18 +1532,18 @@
         "101A": 70,
         "102A": 10,
         "103B": 92,
-        "104C": 67,
+        "104C": 73,
         "105C": 61,
         "107E": 58,
         "200B": 98,
         "204A": 50
       },
-      "weighted_percentile": 65.5,
+      "weighted_percentile": 66.3,
       "weighted_score": 66,
       "grade": {
         "letter": "A-",
         "description": "Solid",
-        "percentile": 65.5
+        "percentile": 66.3
       },
       "grade_display": "A-"
     },
@@ -1557,7 +1557,7 @@
         "101A_unemp_yoy_pp": -0.6,
         "102A_clf_yoy": -2.01,
         "103B_earnings_yoy": 4.98,
-        "104C_col": 2.04,
+        "104C_col": 3.16,
         "105C_owr": 0.82,
         "107E_ldc_composite": 5.69,
         "107E_employment_growth_yoy": 0.29,
@@ -1571,7 +1571,7 @@
         "101A": 84.0,
         "102A": 12.0,
         "103B": 74.0,
-        "104C": 59.2,
+        "104C": 61.2,
         "105C": 8.2,
         "107E": 50.0,
         "200B": 52.0,
@@ -1581,18 +1581,18 @@
         "101A": 84,
         "102A": 12,
         "103B": 74,
-        "104C": 59,
+        "104C": 61,
         "105C": 8,
         "107E": 50,
         "200B": 52,
         "204A": 72
       },
-      "weighted_percentile": 57.7,
+      "weighted_percentile": 58.0,
       "weighted_score": 58,
       "grade": {
         "letter": "B",
         "description": "Ahead",
-        "percentile": 57.7
+        "percentile": 58.0
       },
       "grade_display": "B"
     },
@@ -1606,7 +1606,7 @@
         "101A_unemp_yoy_pp": 0.0,
         "102A_clf_yoy": -1.13,
         "103B_earnings_yoy": 0.79,
-        "104C_col": 4.62,
+        "104C_col": 3.13,
         "105C_owr": 0.84,
         "107E_ldc_composite": 5.78,
         "107E_employment_growth_yoy": 0.53,
@@ -1620,7 +1620,7 @@
         "101A": 64.0,
         "102A": 28.0,
         "103B": 10.0,
-        "104C": 10.2,
+        "104C": 63.3,
         "105C": 10.2,
         "107E": 56.0,
         "200B": 56.0,
@@ -1630,20 +1630,20 @@
         "101A": 64,
         "102A": 28,
         "103B": 10,
-        "104C": 10,
+        "104C": 63,
         "105C": 10,
         "107E": 56,
         "200B": 56,
         "204A": 66
       },
-      "weighted_percentile": 41.5,
-      "weighted_score": 42,
+      "weighted_percentile": 47.9,
+      "weighted_score": 48,
       "grade": {
-        "letter": "C",
-        "description": "Slightly behind",
-        "percentile": 41.5
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 47.9
       },
-      "grade_display": "C"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Cleveland",
@@ -1704,7 +1704,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -0.59,
         "103B_earnings_yoy": 3.73,
-        "104C_col": 2.61,
+        "104C_col": 5.36,
         "105C_owr": 3.06,
         "107E_ldc_composite": 5.57,
         "107E_employment_growth_yoy": 1.36,
@@ -1718,7 +1718,7 @@
         "101A": 84.0,
         "102A": 40.0,
         "103B": 48.0,
-        "104C": 44.9,
+        "104C": 32.7,
         "105C": 75.5,
         "107E": 44.0,
         "200B": 62.0,
@@ -1728,18 +1728,18 @@
         "101A": 84,
         "102A": 40,
         "103B": 48,
-        "104C": 45,
+        "104C": 33,
         "105C": 76,
         "107E": 44,
         "200B": 62,
         "204A": 24
       },
-      "weighted_percentile": 54.1,
-      "weighted_score": 54,
+      "weighted_percentile": 52.6,
+      "weighted_score": 53,
       "grade": {
         "letter": "B-",
         "description": "Slightly ahead",
-        "percentile": 54.1
+        "percentile": 52.6
       },
       "grade_display": "B-"
     },
@@ -1753,7 +1753,7 @@
         "101A_unemp_yoy_pp": -0.3,
         "102A_clf_yoy": -0.34,
         "103B_earnings_yoy": 0.04,
-        "104C_col": 7.08,
+        "104C_col": 7.76,
         "105C_owr": 3.24,
         "107E_ldc_composite": 8.47,
         "107E_employment_growth_yoy": 2.03,
@@ -1802,7 +1802,7 @@
         "101A_unemp_yoy_pp": 0.3,
         "102A_clf_yoy": -1.37,
         "103B_earnings_yoy": 4.0,
-        "104C_col": 3.32,
+        "104C_col": 4.6,
         "105C_owr": 1.76,
         "107E_ldc_composite": 4.77,
         "107E_employment_growth_yoy": 0.41,
@@ -1816,7 +1816,7 @@
         "101A": 42.0,
         "102A": 18.0,
         "103B": 54.0,
-        "104C": 30.6,
+        "104C": 40.8,
         "105C": 20.4,
         "107E": 20.0,
         "200B": 48.0,
@@ -1826,18 +1826,18 @@
         "101A": 42,
         "102A": 18,
         "103B": 54,
-        "104C": 31,
+        "104C": 41,
         "105C": 20,
         "107E": 20,
         "200B": 48,
         "204A": 56
       },
-      "weighted_percentile": 35.2,
-      "weighted_score": 35,
+      "weighted_percentile": 36.4,
+      "weighted_score": 36,
       "grade": {
         "letter": "C-",
         "description": "Behind the pack",
-        "percentile": 35.2
+        "percentile": 36.4
       },
       "grade_display": "C-"
     },
@@ -1851,7 +1851,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": -0.12,
         "103B_earnings_yoy": 0.3,
-        "104C_col": 3.52,
+        "104C_col": 4.04,
         "105C_owr": 2.57,
         "107E_ldc_composite": 4.8,
         "107E_employment_growth_yoy": 0.64,
@@ -1865,7 +1865,7 @@
         "101A": 20.0,
         "102A": 52.0,
         "103B": 4.0,
-        "104C": 26.5,
+        "104C": 53.1,
         "105C": 51.0,
         "107E": 22.0,
         "200B": 50.0,
@@ -1875,20 +1875,20 @@
         "101A": 20,
         "102A": 52,
         "103B": 4,
-        "104C": 27,
+        "104C": 53,
         "105C": 51,
         "107E": 22,
         "200B": 50,
         "204A": 78
       },
-      "weighted_percentile": 28.9,
-      "weighted_score": 29,
+      "weighted_percentile": 32.1,
+      "weighted_score": 32,
       "grade": {
-        "letter": "D",
-        "description": "Weakest",
-        "percentile": 28.9
+        "letter": "C-",
+        "description": "Behind the pack",
+        "percentile": 32.1
       },
-      "grade_display": "D"
+      "grade_display": "C-"
     },
     {
       "metro_name": "Providence-Warwick",
@@ -1900,7 +1900,7 @@
         "101A_unemp_yoy_pp": 0.8,
         "102A_clf_yoy": 1.69,
         "103B_earnings_yoy": 3.2,
-        "104C_col": 7.35,
+        "104C_col": 8.94,
         "105C_owr": 2.67,
         "107E_ldc_composite": 5.54,
         "107E_employment_growth_yoy": 0.6,
@@ -1949,7 +1949,7 @@
         "101A_unemp_yoy_pp": 0.1,
         "102A_clf_yoy": 0.39,
         "103B_earnings_yoy": -0.35,
-        "104C_col": 4.71,
+        "104C_col": 5.5,
         "105C_owr": 2.71,
         "107E_ldc_composite": 3.67,
         "107E_employment_growth_yoy": 0.62,
@@ -1963,7 +1963,7 @@
         "101A": 68.0,
         "102A": 62.0,
         "103B": 0,
-        "104C": 8.2,
+        "104C": 24.5,
         "105C": 61.2,
         "107E": 10.0,
         "200B": 92.0,
@@ -1973,18 +1973,18 @@
         "101A": 68,
         "102A": 62,
         "103B": 0,
-        "104C": 8,
+        "104C": 24,
         "105C": 61,
         "107E": 10,
         "200B": 92,
         "204A": 96
       },
-      "weighted_percentile": 39.1,
-      "weighted_score": 39,
+      "weighted_percentile": 41.1,
+      "weighted_score": 41,
       "grade": {
         "letter": "C",
         "description": "Slightly behind",
-        "percentile": 39.1
+        "percentile": 41.1
       },
       "grade_display": "C"
     },
@@ -1998,7 +1998,7 @@
         "101A_unemp_yoy_pp": -0.5,
         "102A_clf_yoy": 0.92,
         "103B_earnings_yoy": 3.29,
-        "104C_col": 1.46,
+        "104C_col": 2.04,
         "105C_owr": 4.47,
         "107E_ldc_composite": 8.4,
         "107E_employment_growth_yoy": 2.51,
@@ -2047,7 +2047,7 @@
         "101A_unemp_yoy_pp": 0.3,
         "102A_clf_yoy": -0.23,
         "103B_earnings_yoy": 4.09,
-        "104C_col": 1.86,
+        "104C_col": 1.45,
         "105C_owr": null,
         "107E_ldc_composite": 4.37,
         "107E_employment_growth_yoy": 1.12,
@@ -2061,7 +2061,7 @@
         "101A": 44.0,
         "102A": 50.0,
         "103B": 58.0,
-        "104C": 69.4,
+        "104C": 83.7,
         "105C": 50,
         "107E": 12.0,
         "200B": 66.0,
@@ -2071,20 +2071,20 @@
         "101A": 44,
         "102A": 50,
         "103B": 58,
-        "104C": 69,
+        "104C": 84,
         "105C": 50,
         "107E": 12,
         "200B": 66,
         "204A": 30
       },
-      "weighted_percentile": 43.4,
-      "weighted_score": 43,
+      "weighted_percentile": 45.1,
+      "weighted_score": 45,
       "grade": {
-        "letter": "C",
-        "description": "Slightly behind",
-        "percentile": 43.4
+        "letter": "C+",
+        "description": "Middle of the pack",
+        "percentile": 45.1
       },
-      "grade_display": "C"
+      "grade_display": "C+"
     },
     {
       "metro_name": "Louisville-Jefferson County",
@@ -2096,7 +2096,7 @@
         "101A_unemp_yoy_pp": 0.4,
         "102A_clf_yoy": 0.22,
         "103B_earnings_yoy": 1.08,
-        "104C_col": 2.85,
+        "104C_col": 3.42,
         "105C_owr": 0.33,
         "107E_ldc_composite": 6.23,
         "107E_employment_growth_yoy": 0.31,
@@ -2110,7 +2110,7 @@
         "101A": 14.0,
         "102A": 58.0,
         "103B": 14.0,
-        "104C": 36.7,
+        "104C": 59.2,
         "105C": 4.1,
         "107E": 68.0,
         "200B": 14.0,
@@ -2120,18 +2120,18 @@
         "101A": 14,
         "102A": 58,
         "103B": 14,
-        "104C": 37,
+        "104C": 59,
         "105C": 4,
         "107E": 68,
         "200B": 14,
         "204A": 90
       },
-      "weighted_percentile": 38.1,
-      "weighted_score": 38,
+      "weighted_percentile": 40.8,
+      "weighted_score": 41,
       "grade": {
         "letter": "C",
         "description": "Slightly behind",
-        "percentile": 38.1
+        "percentile": 40.8
       },
       "grade_display": "C"
     },
@@ -2145,7 +2145,7 @@
         "101A_unemp_yoy_pp": 0.5,
         "102A_clf_yoy": -2.25,
         "103B_earnings_yoy": 0.76,
-        "104C_col": 3.98,
+        "104C_col": 5.37,
         "105C_owr": 1.8,
         "107E_ldc_composite": 3.62,
         "107E_employment_growth_yoy": -0.38,
@@ -2159,7 +2159,7 @@
         "101A": 34.0,
         "102A": 6.0,
         "103B": 8.0,
-        "104C": 18.4,
+        "104C": 30.6,
         "105C": 22.4,
         "107E": 8.0,
         "200B": 90.0,
@@ -2169,18 +2169,18 @@
         "101A": 34,
         "102A": 6,
         "103B": 8,
-        "104C": 18,
+        "104C": 31,
         "105C": 22,
         "107E": 8,
         "200B": 90,
         "204A": 16
       },
-      "weighted_percentile": 23.3,
-      "weighted_score": 23,
+      "weighted_percentile": 24.7,
+      "weighted_score": 25,
       "grade": {
         "letter": "D",
         "description": "Weakest",
-        "percentile": 23.3
+        "percentile": 24.7
       },
       "grade_display": "D"
     },
@@ -2194,7 +2194,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -1.73,
         "103B_earnings_yoy": 3.91,
-        "104C_col": 1.05,
+        "104C_col": 0.29,
         "105C_owr": 0.22,
         "107E_ldc_composite": 4.91,
         "107E_employment_growth_yoy": 0.06,
@@ -2208,7 +2208,7 @@
         "101A": 48.0,
         "102A": 16.0,
         "103B": 50.0,
-        "104C": 91.8,
+        "104C": 93.9,
         "105C": 2.0,
         "107E": 26.0,
         "200B": 96.0,
@@ -2218,18 +2218,18 @@
         "101A": 48,
         "102A": 16,
         "103B": 50,
-        "104C": 92,
+        "104C": 94,
         "105C": 2,
         "107E": 26,
         "200B": 96,
         "204A": 4
       },
-      "weighted_percentile": 46.1,
+      "weighted_percentile": 46.3,
       "weighted_score": 46,
       "grade": {
         "letter": "C+",
         "description": "Middle of the pack",
-        "percentile": 46.1
+        "percentile": 46.3
       },
       "grade_display": "C+"
     },
@@ -2243,7 +2243,7 @@
         "101A_unemp_yoy_pp": -0.4,
         "102A_clf_yoy": 1.18,
         "103B_earnings_yoy": 4.82,
-        "104C_col": 2.24,
+        "104C_col": 4.57,
         "105C_owr": 4.16,
         "107E_ldc_composite": 7.15,
         "107E_employment_growth_yoy": 2.64,
@@ -2257,7 +2257,7 @@
         "101A": 80.0,
         "102A": 86.0,
         "103B": 72.0,
-        "104C": 55.1,
+        "104C": 42.9,
         "105C": 89.8,
         "107E": 82.0,
         "200B": 58.0,
@@ -2267,20 +2267,20 @@
         "101A": 80,
         "102A": 86,
         "103B": 72,
-        "104C": 55,
+        "104C": 43,
         "105C": 90,
         "107E": 82,
         "200B": 58,
         "204A": 20
       },
-      "weighted_percentile": 72.0,
-      "weighted_score": 72,
+      "weighted_percentile": 70.5,
+      "weighted_score": 71,
       "grade": {
-        "letter": "A+",
-        "description": "Leading",
-        "percentile": 72.0
+        "letter": "A",
+        "description": "Strong",
+        "percentile": 70.5
       },
-      "grade_display": "A+"
+      "grade_display": "A"
     },
     {
       "metro_name": "Birmingham",
@@ -2292,7 +2292,7 @@
         "101A_unemp_yoy_pp": 0.7,
         "102A_clf_yoy": -0.74,
         "103B_earnings_yoy": 0.56,
-        "104C_col": 1.94,
+        "104C_col": 1.03,
         "105C_owr": 2.65,
         "107E_ldc_composite": 5.72,
         "107E_employment_growth_yoy": 1.23,
@@ -2306,7 +2306,7 @@
         "101A": 36.0,
         "102A": 34.0,
         "103B": 6.0,
-        "104C": 65.3,
+        "104C": 87.8,
         "105C": 55.1,
         "107E": 54.0,
         "200B": 12.0,
@@ -2316,20 +2316,20 @@
         "101A": 36,
         "102A": 34,
         "103B": 6,
-        "104C": 65,
+        "104C": 88,
         "105C": 55,
         "107E": 54,
         "200B": 12,
         "204A": 8
       },
-      "weighted_percentile": 36.1,
-      "weighted_score": 36,
+      "weighted_percentile": 38.8,
+      "weighted_score": 39,
       "grade": {
-        "letter": "C-",
-        "description": "Behind the pack",
-        "percentile": 36.1
+        "letter": "C",
+        "description": "Slightly behind",
+        "percentile": 38.8
       },
-      "grade_display": "C-"
+      "grade_display": "C"
     },
     {
       "metro_name": "Fresno",
@@ -2341,7 +2341,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -0.53,
         "103B_earnings_yoy": 4.55,
-        "104C_col": 2.63,
+        "104C_col": 5.39,
         "105C_owr": 0.98,
         "107E_ldc_composite": 5.89,
         "107E_employment_growth_yoy": 2.11,
@@ -2355,7 +2355,7 @@
         "101A": 0,
         "102A": 46.0,
         "103B": 66.0,
-        "104C": 42.9,
+        "104C": 28.6,
         "105C": 12.2,
         "107E": 60.0,
         "200B": 40.0,
@@ -2365,18 +2365,18 @@
         "101A": 0,
         "102A": 46,
         "103B": 66,
-        "104C": 43,
+        "104C": 29,
         "105C": 12,
         "107E": 60,
         "200B": 40,
         "204A": 26
       },
-      "weighted_percentile": 40.3,
-      "weighted_score": 40,
+      "weighted_percentile": 38.6,
+      "weighted_score": 39,
       "grade": {
         "letter": "C",
         "description": "Slightly behind",
-        "percentile": 40.3
+        "percentile": 38.6
       },
       "grade_display": "C"
     },
@@ -2390,7 +2390,7 @@
         "101A_unemp_yoy_pp": -0.2,
         "102A_clf_yoy": -8.53,
         "103B_earnings_yoy": 1.35,
-        "104C_col": 4.18,
+        "104C_col": 5.89,
         "105C_owr": 0.67,
         "107E_ldc_composite": 4.51,
         "107E_employment_growth_yoy": 0.62,
@@ -2404,7 +2404,7 @@
         "101A": 62.0,
         "102A": 0,
         "103B": 16.0,
-        "104C": 14.3,
+        "104C": 18.4,
         "105C": 6.1,
         "107E": 16.0,
         "200B": 8.0,
@@ -2414,18 +2414,18 @@
         "101A": 62,
         "102A": 0,
         "103B": 16,
-        "104C": 14,
+        "104C": 18,
         "105C": 6,
         "107E": 16,
         "200B": 8,
         "204A": 74
       },
-      "weighted_percentile": 25.2,
-      "weighted_score": 25,
+      "weighted_percentile": 25.7,
+      "weighted_score": 26,
       "grade": {
         "letter": "D",
         "description": "Weakest",
-        "percentile": 25.2
+        "percentile": 25.7
       },
       "grade_display": "D"
     },
@@ -2439,7 +2439,7 @@
         "101A_unemp_yoy_pp": -1.3,
         "102A_clf_yoy": 2.77,
         "103B_earnings_yoy": 5.18,
-        "104C_col": 2.49,
+        "104C_col": 3.74,
         "105C_owr": 1.8,
         "107E_ldc_composite": 7.4,
         "107E_employment_growth_yoy": 1.88,
@@ -2453,7 +2453,7 @@
         "101A": 98.0,
         "102A": 96.0,
         "103B": 76.0,
-        "104C": 51.0,
+        "104C": 55.1,
         "105C": 24.5,
         "107E": 86.0,
         "200B": 4.0,
@@ -2463,18 +2463,18 @@
         "101A": 98,
         "102A": 96,
         "103B": 76,
-        "104C": 51,
+        "104C": 55,
         "105C": 24,
         "107E": 86,
         "200B": 4,
         "204A": 64
       },
-      "weighted_percentile": 72.6,
+      "weighted_percentile": 73.0,
       "weighted_score": 73,
       "grade": {
         "letter": "A+",
         "description": "Leading",
-        "percentile": 72.6
+        "percentile": 73.0
       },
       "grade_display": "A+"
     }

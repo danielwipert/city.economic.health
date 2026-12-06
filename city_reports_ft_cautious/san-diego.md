@@ -1,6 +1,6 @@
 # San Diego-Chula Vista-Carlsbad
 
-**Grade: B- (Below Average) | 52.4th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 51.9th percentile | November 2026**
 
 ---
 

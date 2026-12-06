@@ -1,10 +1,10 @@
 # Kansas City
 
-**Grade: A- (Good) | 65.5th percentile | November 2026**
+**Grade: A- (Solid) | 66.3th percentile | November 2026**
 
 ---
 
-Kansas City earns an overall grade of A-, with a score of 65.5 out of 100. The city's economy is defined by strong wage growth, with hourly earnings rising 7.0% over the past year. This growth is a key factor in the city's attractiveness to businesses and workers.
+Kansas City earns an overall grade of A-, with a score of 66.3 out of 100. The city's economy is defined by strong wage growth, with hourly earnings rising 7.0% over the past year. This growth is a key factor in the city's attractiveness to businesses and workers.
 
 **Labor Demand**
 Job growth is 1.3% over the past year, about average for US metros. This means employers can find workers, but may face some competition.

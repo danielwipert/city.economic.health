@@ -1,10 +1,10 @@
 # Hartford-West Hartford-East Hartford
 
-**Grade: A+ (Excellent) | 72.6th percentile | November 2026**
+**Grade: A+ (Leading) | 73.0th percentile | November 2026**
 
 ---
 
-The Hartford-West Hartford-East Hartford metro area earns an overall grade of A+, with a score of 72.6 out of 100. This city's economy is defined by strong hiring, with 1.9% employment growth over the past year. The unemployment rate is also notably low, at 2.7%.
+The Hartford-West Hartford-East Hartford metro area earns an overall grade of A+, with a score of 73.0 out of 100. This city's economy is defined by strong hiring, with 1.9% employment growth over the past year. The unemployment rate is also notably low, at 2.7%.
 
 **Labor Demand**
 The city sees 1.9% job growth and 0.5% more weekly hours, better than most metros. This means people looking for work have a strong chance of finding a job.

@@ -1,10 +1,10 @@
 # Riverside-San Bernardino-Ontario
 
-**Grade: D (Emergency) | 29.0th percentile | November 2026**
+**Grade: D (Weakest) | 27.5th percentile | November 2026**
 
 ---
 
-The Riverside-San Bernardino-Ontario metro area has an overall grade of D, with a score of 29.0 out of 100. This city's economy is defined by weak hiring, with employment growth at 0.6% over the past year. The unemployment rate is 5.7%, higher than most metros.
+The Riverside-San Bernardino-Ontario metro area has an overall grade of D, with a score of 27.5 out of 100. This city's economy is defined by weak hiring, with employment growth at 0.6% over the past year. The unemployment rate is 5.7%, higher than most metros.
 
 **Labor Demand**
 The city's job growth is 0.6% over the past year, weaker than most metros. This means people looking for work may struggle to find jobs.

@@ -1,10 +1,10 @@
 # Cincinnati
 
-**Grade: B (Average) | 55.0th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 53.5th percentile | November 2026**
 
 ---
 
-Cincinnati earns a B grade, with an overall score of 55.0. The city's economy is defined by its low unemployment rate of 3.6% and strong wage growth of 9.3% over the past year. This suggests a competitive job market with rising pay.
+Cincinnati earns a B- grade, with an overall score of 53.5. The city's economy is defined by its low unemployment rate of 3.6% and strong wage growth of 9.3% over the past year. This suggests a competitive job market with rising pay.
 
 **Labor Demand**
 The city's job growth is 0.3% over the past year, weaker than most metros. This means it may be harder for people to find new job opportunities.

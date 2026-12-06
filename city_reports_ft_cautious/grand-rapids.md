@@ -1,10 +1,10 @@
 # Grand Rapids-Wyoming-Kentwood
 
-**Grade: D (Emergency) | 25.2th percentile | November 2026**
+**Grade: D (Weakest) | 25.7th percentile | November 2026**
 
 ---
 
-The city of Grand Rapids-Wyoming-Kentwood has an overall grade of D, with a score of 25.2 out of 100. This city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. The unemployment rate is 3.7%, lower than most metros.
+The city of Grand Rapids-Wyoming-Kentwood has an overall grade of D, with a score of 25.7 out of 100. This city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. The unemployment rate is 3.7%, lower than most metros.
 
 **Labor Demand**
 The city added 0.6% more jobs over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.

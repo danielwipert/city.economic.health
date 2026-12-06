@@ -1,10 +1,10 @@
 # Tampa-St. Petersburg-Clearwater
 
-**Grade: B- (Below Average) | 50.7th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 49.0th percentile | November 2026**
 
 ---
 
-The Tampa-St. Petersburg-Clearwater metro area has a below-average overall grade of B-. The city's economy is defined by its strong labor demand, with 1.2% job growth over the past year. This growth is a notable strength.
+The Tampa-St. Petersburg-Clearwater metro area has a below-average overall grade of C+. The city's economy is defined by its strong labor demand, with 1.2% job growth over the past year. This growth is a notable strength.
 
 **Labor Demand**
 The city has 1.2% job growth and rising weekly hours, better than most metros. This means people looking for work have a good chance of finding a job.

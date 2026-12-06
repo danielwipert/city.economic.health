@@ -1,10 +1,10 @@
 # Minneapolis-St. Paul-Bloomington
 
-**Grade: C (Very Poor) | 38.3th percentile | November 2026**
+**Grade: C (Slightly behind) | 39.3th percentile | November 2026**
 
 ---
 
-Minneapolis-St. Paul-Bloomington has a C grade, with an overall score of 38.3. The city's economy is defined by its slow job growth and high unemployment rate, with 4.5% of the labor force unemployed. This makes it harder for businesses to find workers.
+Minneapolis-St. Paul-Bloomington has a C grade, with an overall score of 39.3. The city's economy is defined by its slow job growth and high unemployment rate, with 4.5% of the labor force unemployed. This makes it harder for businesses to find workers.
 
 **Labor Demand**
 The city added 1.5% more jobs over the past year, with weekly hours 0.8% below average, ranking near the middle. This means employers may struggle to find workers with the right skills.

@@ -1,10 +1,10 @@
 # Chicago-Naperville-Elgin
 
-**Grade: C- (Critical) | 35.8th percentile | November 2026**
+**Grade: C (Slightly behind) | 39.2th percentile | November 2026**
 
 ---
 
-Chicago-Naperville-Elgin has a C- overall grade, with 35.8 out of 100. The city's economy is defined by slower job growth, at 0.6% over the past year. This is near the middle compared to other metros.
+Chicago-Naperville-Elgin has a C overall grade, with 39.2 out of 100. The city's economy is defined by slower job growth, at 0.6% over the past year. This is near the middle compared to other metros.
 
 **Labor Demand**
 The city added 0.6% more jobs over the past year, with weekly hours also rising 0.6%. This means employers are hiring, but at a moderate pace.
@@ -16,7 +16,7 @@ The unemployment rate is 4.4%, higher than most metros. This makes it easier for
 Hourly earnings rose 3.2% over the past year, slower than most metros. This means lower labor costs for employers, but also weaker paychecks for workers.
 
 **Cost of Living**
-It takes 5.8 hours of pay to buy one square foot of home, at $219 per square foot and $37.80 per hour. This is less affordable than most metros, making it harder to attract and keep workers.
+It takes 5.8 hours of pay to buy one square foot of home, at $219 per square foot and $37.80 per hour. This is about average for the 50 metros, making it neither a major draw nor a deterrent for workers.
 
 **Labor Force Growth**
 The workforce shrank 2.0% over the past year, slower than most metros. This means employers face a shrinking labor pool, making hiring harder.

@@ -1,10 +1,10 @@
 # Baltimore-Columbia-Towson
 
-**Grade: A- (Good) | 64.5th percentile | November 2026**
+**Grade: B+ (Well ahead) | 63.0th percentile | November 2026**
 
 ---
 
-Baltimore-Columbia-Towson earns an A- grade. The city's economy is defined by low unemployment and strong wage growth. Wage growth is 6.8% over the past year.
+Baltimore-Columbia-Towson earns a B+ grade. The city's economy is defined by low unemployment and strong wage growth. Wage growth is 6.8% over the past year.
 
 **Labor Demand**
 The city added 0.4% more jobs over the past year, weaker than most metros. This means people looking for work may face tougher competition.

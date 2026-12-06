@@ -1,6 +1,6 @@
 # St. Louis
 
-**Grade: A+ (Excellent) | 80.2th percentile | November 2026**
+**Grade: A+ (Leading) | 80.2th percentile | November 2026**
 
 ---
 

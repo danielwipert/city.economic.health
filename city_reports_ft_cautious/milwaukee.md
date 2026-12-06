@@ -1,10 +1,10 @@
 # Milwaukee-Waukesha
 
-**Grade: C (Very Poor) | 39.1th percentile | November 2026**
+**Grade: C (Slightly behind) | 41.1th percentile | November 2026**
 
 ---
 
-The city of Milwaukee-Waukesha earns a C grade, with an overall score of 39.1. This city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. The unemployment rate is 3.2%, lower than most metros.
+The city of Milwaukee-Waukesha earns a C grade, with an overall score of 41.1. This city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. The unemployment rate is 3.2%, lower than most metros.
 
 **Labor Demand**
 The city added 0.6% more jobs over the past year, with weekly hours falling 1.9%. This means people looking for work may face a tough job market, and employers may not be hiring as aggressively.

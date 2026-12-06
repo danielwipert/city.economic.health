@@ -1,10 +1,10 @@
 # Washington-Arlington-Alexandria
 
-**Grade: B- (Below Average) | 52.0th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 49.1th percentile | November 2026**
 
 ---
 
-The Washington-Arlington-Alexandria metro area has a below-average overall grade of B-, with a score of 52.0. The city's economy is defined by its low unemployment rate of 3.7% and strong wage growth of 6.4% over the past year. This suggests a tight labor market with rising pay.
+The Washington-Arlington-Alexandria metro area has a below-average overall grade of C+, with a score of 49.1. The city's economy is defined by its low unemployment rate of 3.7% and strong wage growth of 6.4% over the past year. This suggests a tight labor market with rising pay.
 
 **Labor Demand**
 Job growth is -0.7% over the past year, weaker than most metros. This means fewer job openings for people looking for work.

@@ -1,10 +1,10 @@
 # Austin-Round Rock-San Marcos
 
-**Grade: A+ (Excellent) | 73.4th percentile | November 2026**
+**Grade: A (Strong) | 71.2th percentile | November 2026**
 
 ---
 
-Austin-Round Rock-San Marcos earns an A+ grade with a score of 73.4. The city's economy is defined by strong hiring, with 1.8% job growth over the past year. Weekly hours are also up 1.3%, indicating genuine demand.
+Austin-Round Rock-San Marcos earns an A grade with a score of 71.2. The city's economy is defined by strong hiring, with 1.8% job growth over the past year. Weekly hours are also up 1.3%, indicating genuine demand.
 
 **Labor Demand**
 The city sees 1.8% job growth, better than most metros. This means people looking for work have a strong chance of finding a job.

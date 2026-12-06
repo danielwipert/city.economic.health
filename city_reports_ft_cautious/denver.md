@@ -1,10 +1,10 @@
 # Denver-Aurora-Centennial
 
-**Grade: D (Emergency) | 13.2th percentile | November 2026**
+**Grade: D (Weakest) | 14.0th percentile | November 2026**
 
 ---
 
-Denver-Aurora-Centennial has an overall grade of D, with a score of 13.2/100. The city's economy is defined by weak hiring, with employment growth at 0.0% over the past year. This slow growth is a major concern for the city's economy.
+Denver-Aurora-Centennial has an overall grade of D, with a score of 14.0/100. The city's economy is defined by weak hiring, with employment growth at 0.0% over the past year. This slow growth is a major concern for the city's economy.
 
 **Labor Demand**
 The city has 0.0% employment growth and +1.5% weekly hours. This means people looking for work face a tough job market.

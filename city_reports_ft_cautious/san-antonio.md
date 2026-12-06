@@ -1,6 +1,6 @@
 # San Antonio-New Braunfels
 
-**Grade: B- (Below Average) | 53.5th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 53.0th percentile | November 2026**
 
 ---
 

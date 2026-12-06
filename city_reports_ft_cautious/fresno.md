@@ -1,10 +1,10 @@
 # Fresno
 
-**Grade: C (Very Poor) | 40.3th percentile | November 2026**
+**Grade: C (Slightly behind) | 38.6th percentile | November 2026**
 
 ---
 
-Fresno has a C grade, with an overall score of 40.3. The city's economy is defined by its high unemployment rate of 7.3%. Job growth is 2.1% over the past year.
+Fresno has a C grade, with an overall score of 38.6. The city's economy is defined by its high unemployment rate of 7.3%. Job growth is 2.1% over the past year.
 
 **Labor Demand**
 The city has 2.1% job growth and weekly hours are down 1.4%, better than most metros. This means employers are hiring, but workers are putting in fewer hours.

@@ -1,6 +1,6 @@
 # San Jose-Sunnyvale-Santa Clara
 
-**Grade: C (Very Poor) | 43.0th percentile | November 2026**
+**Grade: C (Slightly behind) | 43.0th percentile | November 2026**
 
 ---
 

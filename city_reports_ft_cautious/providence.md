@@ -1,6 +1,6 @@
 # Providence-Warwick
 
-**Grade: C (Very Poor) | 38.9th percentile | November 2026**
+**Grade: C (Slightly behind) | 38.9th percentile | November 2026**
 
 ---
 

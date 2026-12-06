@@ -1,10 +1,10 @@
 # Los Angeles-Long Beach-Anaheim
 
-**Grade: B- (Below Average) | 54.1th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 54.3th percentile | November 2026**
 
 ---
 
-The Los Angeles-Long Beach-Anaheim metro area has an overall grade of B-, with a score of 54.1 out of 100. The city's economy is defined by strong hiring, with 1.8% employment growth over the past year. Weekly hours are also up 0.5%.
+The Los Angeles-Long Beach-Anaheim metro area has an overall grade of B-, with a score of 54.3 out of 100. The city's economy is defined by strong hiring, with 1.8% employment growth over the past year. Weekly hours are also up 0.5%.
 
 **Labor Demand**
 The city has 1.8% job growth, better than most metros. This means people looking for work have a good chance of finding a job.

@@ -1,10 +1,10 @@
 # San Francisco-Oakland-Fremont
 
-**Grade: B- (Below Average) | 50.5th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 49.7th percentile | November 2026**
 
 ---
 
-The San Francisco-Oakland-Fremont metro area has an overall grade of B-, scoring 50.5 out of 100. This city's economy is defined by strong job growth, with a 0.8% increase over the past year. The city also sees weekly hours 0.6% above its 12-month average.
+The San Francisco-Oakland-Fremont metro area has an overall grade of C+, scoring 49.7 out of 100. This city's economy is defined by strong job growth, with a 0.8% increase over the past year. The city also sees weekly hours 0.6% above its 12-month average.
 
 **Labor Demand**
 The city has 0.8% job growth, better than most metros. This means people looking for work have a good chance of finding a job.

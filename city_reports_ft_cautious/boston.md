@@ -1,10 +1,10 @@
 # Boston-Cambridge-Newton
 
-**Grade: C (Very Poor) | 41.2th percentile | November 2026**
+**Grade: C (Slightly behind) | 39.8th percentile | November 2026**
 
 ---
 
-Boston-Cambridge-Newton has a C grade, with an overall score of 41.2. The city's economy is defined by slow job growth, with only 0.2% more jobs added over the past year. This slow growth is a major concern for the local economy.
+Boston-Cambridge-Newton has a C grade, with an overall score of 39.8. The city's economy is defined by slow job growth, with only 0.2% more jobs added over the past year. This slow growth is a major concern for the local economy.
 
 **Labor Demand**
 The city added 0.2% more jobs over the past year, weaker than most metros. This means people looking for work may face tough competition for limited job openings.

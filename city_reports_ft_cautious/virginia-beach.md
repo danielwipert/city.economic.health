@@ -1,10 +1,10 @@
 # Virginia Beach-Chesapeake-Norfolk
 
-**Grade: C- (Critical) | 35.2th percentile | November 2026**
+**Grade: C- (Behind the pack) | 36.4th percentile | November 2026**
 
 ---
 
-The Virginia Beach-Chesapeake-Norfolk metro area has a C- overall grade, with 35.2 out of 100. The city's economy is defined by slow job growth, at 0.4% over the past year. This slow growth is a major concern for the local economy.
+The Virginia Beach-Chesapeake-Norfolk metro area has a C- overall grade, with 36.4 out of 100. The city's economy is defined by slow job growth, at 0.4% over the past year. This slow growth is a major concern for the local economy.
 
 **Labor Demand**
 The city's job growth is weaker than most metros. This means people looking for work may struggle to find jobs.

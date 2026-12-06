@@ -1,10 +1,10 @@
 # Indianapolis-Carmel-Greenwood
 
-**Grade: C (Very Poor) | 41.5th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 47.9th percentile | November 2026**
 
 ---
 
-The city of Indianapolis-Carmel-Greenwood has an overall grade of C, with a score of 41.5 out of 100. This city's economy is defined by slow wage growth, with pay rising only 0.8% over the past year. The unemployment rate is 3.4%, lower than most metros.
+The city of Indianapolis-Carmel-Greenwood has an overall grade of C+, with a score of 47.9 out of 100. This city's economy is defined by slow wage growth, with pay rising only 0.8% over the past year. The unemployment rate is 3.4%, lower than most metros.
 
 **Labor Demand**
 Job growth is 0.5% over the past year, about average for the 50 metros. This means employers are hiring, but not at a rapid pace.
