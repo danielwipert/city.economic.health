@@ -1,10 +1,10 @@
 # New York Newark-Jersey City
 
-**Grade: C- (Critical) | 32.7th percentile | November 2026**
+**Grade: C- (Behind the pack) | 32.5th percentile | November 2026**
 
 ---
 
-The New York Newark-Jersey City metro area has an overall grade of C-, with a score of 32.7 out of 100. This city's economy is defined by slow job growth, with only 0.3% more jobs added over the past year. The unemployment rate is 4.5%, which is about average for the 50 metros.
+The New York Newark-Jersey City metro area has an overall grade of C-, with a score of 32.5 out of 100. This city's economy is defined by slow job growth, with only 0.3% more jobs added over the past year. The unemployment rate is 4.5%, which is about average for the 50 metros.
 
 **Labor Demand**
 The city added 0.3% more jobs over the past year, weaker than most metros. This means people looking for work may face a tough job market.

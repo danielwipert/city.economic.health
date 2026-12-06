@@ -1,10 +1,10 @@
 # Pittsburgh
 
-**Grade: B (Average) | 57.3th percentile | November 2026**
+**Grade: B (Ahead) | 58.1th percentile | November 2026**
 
 ---
 
-Pittsburgh earns a B grade, with an overall score of 57.3. The city's economy is defined by low unemployment, at 3.0%. Wage growth is also a highlight, at 4.2% over the past year.
+Pittsburgh earns a B grade, with an overall score of 58.1. The city's economy is defined by low unemployment, at 3.0%. Wage growth is also a highlight, at 4.2% over the past year.
 
 **Labor Demand**
 Job growth is -0.5% over the past year, weaker than most metros. This means fewer job openings for people looking for work.

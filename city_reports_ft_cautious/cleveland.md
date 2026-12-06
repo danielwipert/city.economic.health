@@ -1,6 +1,6 @@
 # Cleveland
 
-**Grade: B- (Below Average) | 54.6th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 54.6th percentile | November 2026**
 
 ---
 

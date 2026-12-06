@@ -168,7 +168,7 @@ Free FRED API key: https://fred.stlouisfed.org/docs/api/api_key.html
 | 107E | Labor Demand Composite (employment growth + hours deviation) | 25% | higher = better |
 | 101A | Unemployment Rate Composite (level + YoY direction) | 20% | higher = better |
 | 103B | Hourly Earnings YoY (3-month avg) | 15% | higher = better |
-| 104C | Cost of Living Composite (3-component) | 12% | lower = better |
+| 104C | Cost of Living Composite (2-component) | 12% | lower = better |
 | 102A | Civilian Labor Force YoY % change | 10% | higher = better |
 | 200B | Building Permits YoY (3-month avg) | 10% | higher = better |
 | 204A | Days on Market Composite (2-component) | 5% | higher = better |
@@ -192,10 +192,10 @@ YoY % change in the raw FRED LAUS civilian labor force count. Replaced the forme
 Uses 3-month average YoY rather than point-to-point. Earnings data has no missing-value gaps across the 50-metro dataset, so the 3-month average is always available. Smooths single-month noise (year-end bonus mix, seasonal staffing) that causes >1pp swings in ~40% of metros.
 
 ### 104C — Cost of Living Composite
-Three-component composite scored 0–10 (lower = better penalty), then inverted for percentile ranking.
-- **c1 (50%):** PSF ÷ hourly earnings ratio, min-max normalized across all metros with valid data.
-- **c2 (30%):** YoY % change in the ratio. ≤−5% (improving) → 0pts penalty; ≥+5% (worsening) → 3pts.
-- **c3 (20%):** Deviation from median YoY across all metros. ±10pp range.
+Two-component composite scored 0–10 (lower = better penalty), then inverted for percentile ranking. (Changed 2026-12-05; see DECISIONS.md.)
+- **Level (70%, 0–7 pts):** PSF ÷ hourly earnings ratio, **ranked** among all metros with valid data (most affordable → 0, least → 7). Replaces min-max scaling, which let a few coastal outliers squeeze ~40 metros into the same score.
+- **Direction (30%, 0–3 pts):** YoY % change in the ratio. ≤−5% (improving) → 0pts penalty; ≥+5% (worsening) → 3pts.
+- The former peer-relative trend component was removed: it reused the same YoY number, so the trend was counted twice.
 
 **Staleness guard:** if PSF latest date lags earnings latest date by more than 9 months, PSF is treated as missing and the metro receives a neutral 50th percentile score. Prevents stale housing data (e.g., a series discontinued mid-year) from producing misleading affordability trends.
 

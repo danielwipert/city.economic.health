@@ -180,77 +180,55 @@ def calculate_col_component3(metro_data: Dict) -> float:
     return calculate_col_component2(metro_data)
 
 
-def calculate_col_final_score(metro_data: Dict, all_metros: List[Dict], 
-                             col_component2_all: Dict, col_component3_all: Dict) -> float:
+def calculate_col_final_score(metro_data: Dict, all_metros: List[Dict],
+                             col_component2_all: Dict, col_component3_all: Dict = None) -> float:
     """
-    Combine 3 COL components into final 0-10 score (lower = better affordability):
-    - Component 1 (absolute affordability): 0-5 pts — min-max normalized PSF/earnings ratio.
-        Dominates at 50% so expensive cities can't escape their absolute cost via trend credit alone.
-    - Component 2 (direction, graduated): 0-3 pts — YoY % change in COL ratio;
-        ≤ -5% (improving) → 0, flat → 1.5, ≥ +5% (worsening) → 3
-    - Component 3 (peer-relative trend): 0-2 pts — deviation from national median YoY%;
-        improving much faster than peers → 0, in line → 1, worsening much faster → 2
+    Combine 2 COL components into a final 0-10 score (lower = better affordability):
+
+    - Level (0-7 pts, 70%): where this metro's hours-of-pay-per-sq-ft ratio ranks
+        among all metros with current data. Most affordable -> 0, least -> 7.
+        Ranked, not min-max scaled, so a few very expensive coastal metros can't
+        squeeze everyone else into the same score.
+    - Direction (0-3 pts, 30%): YoY % change in the ratio;
+        <= -5% (improving) -> 0, flat -> 1.5, >= +5% (worsening) -> 3.
+
+    Changed 2026-12-05 (see DECISIONS.md). The old version min-max scaled the level
+    and counted the one-year trend twice (direction + peer comparison), so the trend
+    decided the ranking: Detroit, 9th most affordable, scored 24/100.
+    col_component3_all is accepted for compatibility and no longer used.
     """
     metro_name = metro_data['metro_name']
-    
-    # Component 1: Absolute affordability (0-3 points)
+
+    # Level: rank of this metro's ratio among all metros with current data
     col_index = calculate_col_component1(metro_data)
     if col_index is None:
         return None
-    
-    # Find where this metro ranks in affordability
+
     col_indices = []
     for metro in all_metros:
         idx = calculate_col_component1(metro)
         if idx is not None:
             col_indices.append(idx)
-    
-    if not col_indices:
+
+    if len(col_indices) < 2:
         return None
-    
-    # Normalize to 0-3 scale (higher is worse affordability)
-    min_col = min(col_indices)
-    max_col = max(col_indices)
-    
-    if max_col > min_col:
-        c1_score = ((col_index - min_col) / (max_col - min_col)) * 5.0
-    else:
-        c1_score = 2.5
-    
-    # Component 2: Direction of change (0-4 points) — graduated, not binary.
-    # Uses YoY % change in COL ratio. Neutral at 0%, full penalty at ±5%.
-    # Old binary cliff (any positive → 4.0) wrongly gave max penalty to cities
-    # with tiny upticks while still being far more affordable than coastal metros.
+
+    # Share of other metros that are more affordable (lower ratio); ties count half.
+    more_affordable = sum(1 for v in col_indices if v < col_index)
+    ties = sum(1 for v in col_indices if v == col_index) - 1
+    level_share = (more_affordable + 0.5 * ties) / (len(col_indices) - 1)
+    level_score = level_share * 7.0
+
+    # Direction: graduated, neutral at 0%, full effect at +/-5%
     col_yoy_pct = col_component2_all.get(metro_name, 0)
     if col_yoy_pct <= -5:
-        c2_score = 0.0   # Strong improvement → lowest penalty
+        direction_score = 0.0   # Strong improvement -> lowest penalty
     elif col_yoy_pct >= 5:
-        c2_score = 3.0   # Strong worsening  → highest penalty
+        direction_score = 3.0   # Strong worsening  -> highest penalty
     else:
-        c2_score = (col_yoy_pct + 5) / 10.0 * 3.0  # Linear -5%→0→+5% maps to 0→1.5→3
+        direction_score = (col_yoy_pct + 5) / 10.0 * 3.0
 
-    # Component 3: Peer-relative trend (0-3 points).
-    # Measures how this city's affordability trend compares to the national median.
-    # A city worsening much faster than peers is penalized; improving faster is rewarded.
-    # This replaces the old "volatility" proxy (avg of |PSF_YoY%| + |earnings_YoY%|)
-    # which double-counted c2 and wrongly penalized all cities with any price movement.
-    all_yoy_pcts = [v for v in col_component3_all.values() if v is not None]
-    if all_yoy_pcts:
-        sorted_pcts = sorted(all_yoy_pcts)
-        n = len(sorted_pcts)
-        median_yoy = (sorted_pcts[n // 2 - 1] + sorted_pcts[n // 2]) / 2 if n % 2 == 0 else sorted_pcts[n // 2]
-    else:
-        median_yoy = 0
-
-    deviation = col_yoy_pct - median_yoy  # positive = worsening vs peers
-    if deviation <= -10:
-        c3_score = 0.0   # Improving much faster than peers → lowest penalty
-    elif deviation >= 10:
-        c3_score = 2.0   # Worsening much faster than peers → highest penalty
-    else:
-        c3_score = (deviation + 10) / 20.0 * 2.0  # Linear ±10% range maps to 0→1→2
-    
-    total = c1_score + c2_score + c3_score
+    total = level_score + direction_score
     return min(10.0, max(0.0, total))
 
 
@@ -721,7 +699,7 @@ def calculate_metrics(allow_stale=False):
             '101A': calculate_percentile_score(unemp_composite, metrics_data['101A'], invert=False),
             '102A': calculate_percentile_score(clf_yoy, metrics_data['102A'], invert=False) if clf_yoy is not None else 50,
             '103B': calculate_percentile_score(earnings_yoy, metrics_data['103B'], invert=False) if earnings_yoy is not None else 50,
-            '104C': calculate_percentile_score(col_score, metrics_data['104C'], invert=True) if col_score else 50,
+            '104C': calculate_percentile_score(col_score, metrics_data['104C'], invert=True) if col_score is not None else 50,
             '105C': calculate_percentile_score(owr, metrics_data['105C'], invert=False) if owr is not None else 50,
             '107E': calculate_percentile_score(ldc, metrics_data['107E'], invert=False),
             '200B': calculate_percentile_score(permits_yoy, metrics_data['200B'], invert=False) if permits_yoy is not None else 50,
@@ -745,7 +723,7 @@ def calculate_metrics(allow_stale=False):
                 "101A_unemp_yoy_pp": round(unemp_yoy_pp, 2) if unemp_yoy_pp is not None else None,
                 "102A_clf_yoy": round(clf_yoy, 2) if clf_yoy is not None else None,
                 "103B_earnings_yoy": round(earnings_yoy, 2) if earnings_yoy is not None else None,
-                "104C_col": round(col_score, 2) if col_score else None,
+                "104C_col": round(col_score, 2) if col_score is not None else None,
                 "105C_owr": round(owr, 2) if owr is not None else None,
                 "107E_ldc_composite": round(ldc, 2),
                 "107E_employment_growth_yoy": round(emp_yoy, 2) if emp_yoy is not None else None,
@@ -780,13 +758,13 @@ def calculate_metrics(allow_stale=False):
         "version": "5.0",
         "scoring_method": "Percentile-Based (Rank Order)",
         "rubric": "9-Metric Percentile System: 85% Employment / 15% Housing",
-        "note": "HPI and PSF YoY removed — housing price appreciation conflates supply constraints with genuine demand; payroll growth (107E) captures demand directly. 106D weekly hours scored as deviation from own 12-month trend to remove industry-composition bias. 104C COL: absolute affordability (3pts) + direction (4pts) + volatility (3pts). 105C OWR: YoY growth (3pts) + absolute % (2pts). 200B permits uses 3-month smoothed YoY.",
+        "note": "HPI and PSF YoY removed — housing price appreciation conflates supply constraints with genuine demand; payroll growth (107E) captures demand directly. 106D weekly hours scored as deviation from own 12-month trend to remove industry-composition bias. 104C COL: affordability level ranked (7pts) + one-year direction (3pts). 105C OWR: YoY growth (3pts) + absolute % (2pts). 200B permits uses 3-month smoothed YoY.",
         "weight_configuration": weights,
         "score_codes": {
             "101A": "unemployment_rate (20)",
             "102A": "labor_force_participation (15)",
             "103B": "hourly_earnings_yoy (10)",
-            "104C": "cost_of_living_3component (10)",
+            "104C": "cost_of_living_2component (10)",
             "105C": "office_worker_ratio_2component (5)",
             "106D": "weekly_hours_trend_deviation_pct (10)",
             "107E": "total_nonfarm_employment_growth_yoy (15)",

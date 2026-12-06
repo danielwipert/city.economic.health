@@ -1,10 +1,10 @@
 # Jacksonville
 
-**Grade: D (Emergency) | 28.9th percentile | November 2026**
+**Grade: C- (Behind the pack) | 32.1th percentile | November 2026**
 
 ---
 
-Jacksonville has an overall grade of D, with a score of 28.9 out of 100. The city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. This weakness is a major concern for the local economy.
+Jacksonville has an overall grade of C-, with a score of 32.1 out of 100. The city's economy is defined by slow job growth, with only 0.6% more jobs added over the past year. This weakness is a major concern for the local economy.
 
 **Labor Demand**
 The city added 0.6% more jobs over the past year, weaker than most metros. This means people looking for work may struggle to find new opportunities.

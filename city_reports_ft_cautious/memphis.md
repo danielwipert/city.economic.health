@@ -1,10 +1,10 @@
 # Memphis
 
-**Grade: C+ (Fair) | 46.1th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 46.3th percentile | November 2026**
 
 ---
 
-Memphis has a C+ overall grade, with a score of 46.1 out of 100. The city's economy is defined by its slow job growth, with only 0.1% increase over the past year. Housing is relatively affordable, with homes costing $152 per square foot, equivalent to 4.5 hours of local pay.
+Memphis has a C+ overall grade, with a score of 46.3 out of 100. The city's economy is defined by its slow job growth, with only 0.1% increase over the past year. Housing is relatively affordable, with homes costing $152 per square foot, equivalent to 4.5 hours of local pay.
 
 **Labor Demand**
 The city's job growth is 0.1% over the past year, weaker than most metros. This means people looking for work may face challenges finding a job.

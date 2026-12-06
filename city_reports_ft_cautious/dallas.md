@@ -1,6 +1,6 @@
 # Dallas-Fort Worth-Arlington
 
-**Grade: B+ (Above Average) | 63.0th percentile | November 2026**
+**Grade: B+ (Well ahead) | 63.0th percentile | November 2026**
 
 ---
 

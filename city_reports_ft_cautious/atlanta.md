@@ -1,10 +1,10 @@
 # Atlanta-Sandy Springs-Roswell
 
-**Grade: C (Very Poor) | 43.8th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 46.5th percentile | November 2026**
 
 ---
 
-Atlanta-Sandy Springs-Roswell has a C grade, with an overall score of 43.8. The city's economy is defined by slow employment growth, at 0.1% over the past year. This slow growth is a significant challenge.
+Atlanta-Sandy Springs-Roswell has a C+ grade, with an overall score of 46.5. The city's economy is defined by slow employment growth, at 0.1% over the past year. This slow growth is a significant challenge.
 
 **Labor Demand**
 The city added 0.1% more jobs over the past year, weaker than most metros. This means it is harder for people to find work and for employers to hire.
@@ -16,7 +16,7 @@ The unemployment rate is 3.5%, lower than most metros. This makes it harder for 
 Pay grew 2.2% over the past year, slower than most metros. This means employers have lower labor costs, but workers have less bargaining power.
 
 **Cost of Living**
-It takes 5.2 hours of pay to buy one square foot of home, at $193 per square foot and $37.40 per hour, about average for most metros. This means the city has an average cost of living, making it neither a major draw nor a deterrent for workers.
+It takes 5.2 hours of pay to buy one square foot of home, at $193 per square foot and $37.40 per hour, making it more affordable than most metros. This helps the city attract and keep workers.
 
 **Labor Force Growth**
 The workforce grew 2.6% over the past year, faster than most metros. This means employers have a growing pool of potential workers to hire from.

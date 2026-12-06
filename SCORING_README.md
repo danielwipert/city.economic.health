@@ -63,7 +63,7 @@ This approach has several deliberate advantages over z-scores or absolute thresh
 
 ### 104C — Cost of Living Composite (Weight: 12%)
 
-**What it measures:** A 3-component composite assessing housing cost burden relative to local wages, including the current level, the trend direction, and how that trend compares to other metros.
+**What it measures:** A 2-component composite assessing housing cost burden relative to local wages: the current level (70%) and the one-year direction (30%). Changed 2026-12-05; see DECISIONS.md.
 
 **Underlying data:** `Price Per Square Foot / Average Hourly Earnings` — a ratio measuring how many hours of local work it takes to buy one square foot of housing. This normalizes housing costs against local wage levels rather than using a national price index.
 
@@ -71,49 +71,31 @@ This approach has several deliberate advantages over z-scores or absolute thresh
 
 **Why 12% weight:** The cost of living environment is a critical factor in business location decisions — it determines how far wages stretch for workers and directly affects recruitment and retention. Weight increased from 10% to 12% (2% redistributed from 105C) to reflect its importance as a location signal alongside labor metrics.
 
-#### Component 1 — Absolute Affordability (0-5 points, 50% of composite)
+#### Component 1 — Affordability Level (0-7 points, 70% of composite)
 
-Normalizes each metro's PSF/earnings ratio across the full 50-city range using min-max scaling:
+Ranks each metro's PSF/earnings ratio among all metros with current data:
 
 ```
-c1 = (city_ratio - min_ratio) / (max_ratio - min_ratio) * 5.0
+level = (share of other metros with a lower ratio) * 7.0     # ties count half
 ```
 
-The absolute level anchors 50% of the composite score. This prevents expensive cities with improving trends from outscoring genuinely affordable cities. Without this anchor, a housing price correction in an expensive market (e.g., Austin post-2022) could generate enough trend credit to outscore a Midwest city that has always been cheap.
+The most affordable metro gets 0, the least affordable gets 7. Ranking replaced min-max scaling: with Los Angeles, San Jose and San Diego far above everyone else, min-max squeezed about 40 metros into the bottom fifth of the scale, so the level barely separated them and the one-year trend decided the ranking (Detroit, 9th most affordable, scored 24/100; Boston scored higher).
 
 #### Component 2 — Direction of Change (0-3 points, 30% of composite)
 
-Uses the YoY percent change in the PSF/earnings ratio, scored on a **graduated linear scale**:
-
-| YoY Change | c2 Score | Interpretation |
-|------------|----------|----------------|
-| -5% or better | 0.0 | Strongly improving affordability |
-| 0% (flat) | 1.5 | Neutral |
-| +5% or worse | 3.0 | Strongly worsening affordability |
-
-Values between -5% and +5% are interpolated linearly.
-
-The graduated scale replaced a previous binary design (any positive = 4.0 max penalty, any negative = 0.0). The binary version gave the same maximum penalty to a city whose ratio rose 0.01% as to one that rose 15%, which incorrectly hammered affordable Midwest cities with tiny upticks.
-
-#### Component 3 — Peer-Relative Trend (0-2 points, 20% of composite)
-
-Compares each city's YoY affordability change to the **national median** across all 50 metros:
+YoY % change in the PSF/earnings ratio, on a graduated scale:
 
 ```
-deviation = city_yoy_pct - median_yoy_pct
+<= -5% (improving)  -> 0.0
+    0% (flat)       -> 1.5
+>= +5% (worsening)  -> 3.0
 ```
 
-Scored on a ±10% deviation range:
+Graduated rather than binary, so tiny upticks aren't treated like big jumps.
 
-| Deviation from Median | c3 Score |
-|----------------------|----------|
-| -10% or better (improving much faster than peers) | 0.0 |
-| 0% (in line with peers) | 1.0 |
-| +10% or worse (worsening much faster than peers) | 2.0 |
+#### Removed — Peer-Relative Trend (was 0-2 points)
 
-This component answers a different question than c2: not "is affordability improving?" but "is it improving faster or slower than everywhere else?" A city that's worsening when the national trend is also worsening is less alarming than one bucking a broad national improvement.
-
----
+Compared each metro's YoY change with the median. It reused the same YoY number as Component 2, so the trend was counted twice. Removed 2026-12-05.
 
 ### 105C — Office Worker Ratio Composite (Weight: 3%)
 

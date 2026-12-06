@@ -1,10 +1,10 @@
 # Portland-Vancouver-Hillsboro
 
-**Grade: C+ (Fair) | 46.7th percentile | November 2026**
+**Grade: C (Slightly behind) | 43.5th percentile | November 2026**
 
 ---
 
-The city earns a C+ grade, with an overall score of 46.7. Employment growth is a weakness, at -0.3% over the past year. Weekly hours are up 0.9%, but this is still weaker than most metros.
+The city earns a C grade, with an overall score of 43.5. Employment growth is a weakness, at -0.3% over the past year. Weekly hours are up 0.9%, but this is still weaker than most metros.
 
 **Labor Demand**
 Job growth is -0.3% over the past year. This means people looking for work may struggle to find jobs.

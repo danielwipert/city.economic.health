@@ -1,10 +1,10 @@
 # Birmingham
 
-**Grade: C- (Critical) | 36.1th percentile | November 2026**
+**Grade: C (Slightly behind) | 38.8th percentile | November 2026**
 
 ---
 
-Birmingham has a C- overall grade, with 36.1 out of 100. The city's economy is defined by slow wage growth, at 0.6% over the past year. This is among the weakest in the country.
+Birmingham has a C overall grade, with 38.8 out of 100. The city's economy is defined by slow wage growth, at 0.6% over the past year. This is among the weakest in the country.
 
 **Labor Demand**
 The city added 1.2% more jobs over the past year, with weekly hours 0.3% below average. This means job seekers have average prospects, while employers face typical hiring conditions.

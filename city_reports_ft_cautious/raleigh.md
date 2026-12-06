@@ -1,6 +1,6 @@
 # Raleigh-Cary
 
-**Grade: A+ (Excellent) | 72.4th percentile | November 2026**
+**Grade: A+ (Leading) | 72.4th percentile | November 2026**
 
 ---
 

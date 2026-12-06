@@ -1,10 +1,10 @@
 # Sacramento-Roseville-Folsom
 
-**Grade: C- (Critical) | 35.3th percentile | November 2026**
+**Grade: C- (Behind the pack) | 34.3th percentile | November 2026**
 
 ---
 
-The city of Sacramento-Roseville-Folsom has an overall grade of C-, with a score of 35.3 out of 100. This city's economy is defined by slower hiring and a higher unemployment rate, with 5.0% of the labor force unemployed. Employment growth is 1.0% over the past year.
+The city of Sacramento-Roseville-Folsom has an overall grade of C-, with a score of 34.3 out of 100. This city's economy is defined by slower hiring and a higher unemployment rate, with 5.0% of the labor force unemployed. Employment growth is 1.0% over the past year.
 
 **Labor Demand**
 The city has 1.0% job growth over the past year, better than most metros. This means people looking for work have a relatively good chance of finding a job.

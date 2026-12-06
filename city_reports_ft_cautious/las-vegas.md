@@ -1,6 +1,6 @@
 # Las Vegas-Henderson-North Las Vegas
 
-**Grade: B- (Below Average) | 54.4th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 51.7th percentile | November 2026**
 
 ---
 

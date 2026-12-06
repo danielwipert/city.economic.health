@@ -1,10 +1,10 @@
 # Louisville-Jefferson County
 
-**Grade: C (Very Poor) | 38.1th percentile | November 2026**
+**Grade: C (Slightly behind) | 40.8th percentile | November 2026**
 
 ---
 
-The city of Louisville-Jefferson County has an overall grade of C, with a score of 38.1 out of 100. This city's economy is defined by slow employment growth, with only 0.3% more jobs added over the past year. The unemployment rate is 4.4%, higher than most metros.
+The city of Louisville-Jefferson County has an overall grade of C, with a score of 40.8 out of 100. This city's economy is defined by slow employment growth, with only 0.3% more jobs added over the past year. The unemployment rate is 4.4%, higher than most metros.
 
 **Labor Demand**
 The city added 0.3% more jobs over the past year, with weekly hours rising 1.7%, better than most metros. This means people looking for work have a decent chance of finding a job with decent hours.

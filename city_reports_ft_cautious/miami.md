@@ -1,6 +1,6 @@
 # Miami-Fort Lauderdale-West Palm Beach
 
-**Grade: B+ (Above Average) | 63.0th percentile | November 2026**
+**Grade: B+ (Well ahead) | 60.3th percentile | November 2026**
 
 ---
 

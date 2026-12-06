@@ -1,6 +1,6 @@
 # Charlotte-Concord-Gastonia
 
-**Grade: A (Very Good) | 69.9th percentile | November 2026**
+**Grade: A (Strong) | 71.1th percentile | November 2026**
 
 ---
 

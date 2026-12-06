@@ -1,10 +1,10 @@
 # Oklahoma City
 
-**Grade: C (Very Poor) | 43.4th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 45.1th percentile | November 2026**
 
 ---
 
-Oklahoma City has a C grade, with an overall score of 43.4. The city's economy is defined by slow job growth, with only 1.1% more jobs added over the past year. This slow growth is a significant challenge.
+Oklahoma City has a C+ grade, with an overall score of 45.1. The city's economy is defined by slow job growth, with only 1.1% more jobs added over the past year. This slow growth is a significant challenge.
 
 **Labor Demand**
 The city added 1.1% more jobs over the past year, weaker than most metros. This means people looking for work may face tough competition.

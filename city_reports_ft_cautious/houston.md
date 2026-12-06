@@ -1,6 +1,6 @@
 # Houston-Pasadena-The Woodlands
 
-**Grade: C+ (Fair) | 47.3th percentile | November 2026**
+**Grade: C+ (Middle of the pack) | 47.3th percentile | November 2026**
 
 ---
 

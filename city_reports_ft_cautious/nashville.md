@@ -1,10 +1,10 @@
 # Nashville-Davidson--Murfreesboro--Franklin
 
-**Grade: B- (Below Average) | 54.1th percentile | November 2026**
+**Grade: B- (Slightly ahead) | 52.6th percentile | November 2026**
 
 ---
 
-Nashville-Davidson--Murfreesboro--Franklin has a B- overall grade, with a score of 54.1. The city's economy is defined by its low unemployment rate of 2.9%. This is a major strength, making it harder for businesses to hire.
+Nashville-Davidson--Murfreesboro--Franklin has a B- overall grade, with a score of 52.6. The city's economy is defined by its low unemployment rate of 2.9%. This is a major strength, making it harder for businesses to hire.
 
 **Labor Demand**
 The city has 1.4% job growth over the past year, with weekly hours falling 0.6%, placing it near the middle. This means employers may face some challenges finding workers with the right skills.

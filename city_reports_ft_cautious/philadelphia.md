@@ -1,6 +1,6 @@
 # Philadelphia-Camden-Wilmington
 
-**Grade: B+ (Above Average) | 63.9th percentile | November 2026**
+**Grade: B+ (Well ahead) | 61.7th percentile | November 2026**
 
 ---
 
@@ -16,7 +16,7 @@ The unemployment rate is 3.6%, lower than most metros. This makes hiring harder 
 Pay growth is 3.9% over the past year, about average for most metros. This means employers' labor costs are rising, but not excessively.
 
 **Cost of Living**
-It takes 6.9 hours of pay to buy one square foot of home, with prices at $227/sqft and pay at $32.80/hr, making it about average for most metros. This means the city is neither a strong attractor nor a deterrent for workers due to its affordability.
+It takes 6.9 hours of pay to buy one square foot of home, with prices at $227/sqft and pay at $32.80/hr, making it less affordable than most metros. Because local pay is relatively low, housing takes a bigger bite, which can make it harder to attract and keep workers.
 
 **Labor Force Growth**
 The workforce is growing 1.0% over the past year, faster than most metros. This means employers have a growing pool of potential workers to hire from.

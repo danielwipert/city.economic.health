@@ -1,10 +1,10 @@
 # Columbus
 
-**Grade: B (Average) | 57.7th percentile | November 2026**
+**Grade: B (Ahead) | 58.0th percentile | November 2026**
 
 ---
 
-Columbus earns a B grade, with an overall score of 57.7. The city's economy is defined by its low unemployment rate of 3.3% and faster pay growth of 5.0% over the past year. This suggests a strong labor market.
+Columbus earns a B grade, with an overall score of 58.0. The city's economy is defined by its low unemployment rate of 3.3% and faster pay growth of 5.0% over the past year. This suggests a strong labor market.
 
 **Labor Demand**
 Job growth is 0.3% over the past year, with weekly hours rising 1.0%, about average for most metros. This means employers are hiring, but not at a rapid pace.
